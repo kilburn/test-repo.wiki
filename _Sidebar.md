@@ -4,7 +4,7 @@
   * [Herramientas](https://github.com/kilburn/test-repo/wiki/Herramientas)
   * [Home](https://github.com/kilburn/test-repo/wiki/Home)
     * [Ficha](https://github.com/kilburn/test-repo/wiki/Introducción--Ficha)
-    * [Hechizos_y_habilidades](https://github.com/kilburn/test-repo/wiki/Introducción--Hechizos_y_habilidades)
+    * [Hechizos y habilidades](https://github.com/kilburn/test-repo/wiki/Introducción--Hechizos y habilidades)
     * [Movimiento](https://github.com/kilburn/test-repo/wiki/Introducción--Movimiento)
   * [Introducción](https://github.com/kilburn/test-repo/wiki/Introducción)
   * [Razas](https://github.com/kilburn/test-repo/wiki/Razas)
