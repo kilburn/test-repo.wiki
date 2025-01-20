@@ -2,9 +2,13 @@
 import path from "path";
 import * as fs from "fs/promises"
 
+const BASE_URL = 'https://github.com/kilburn/test-repo/wiki'
+
 async function fetchToC(contentDir) {
   const files = await fs.readdir(contentDir);
-  return files.filter((file) => path.extname(file) === ".md")
+  return files
+    .filter((file) => path.extname(file) === ".md")
+    .filter((file) => !file.startsWith('_'))
 }
 
 function generateSidebarContents(baseUrl) {
@@ -29,7 +33,7 @@ function saveSidebarFile(sidebarFilename) {
 async function main() {
   // Collect the ToC and generate the sidebar with it
   return fetchToC(process.cwd())
-    .then(generateSidebarContents("https://example.org/wiki"))
+    .then(generateSidebarContents(BASE_URL))
     .then(saveSidebarFile("_Sidebar.md"));
 }
 
