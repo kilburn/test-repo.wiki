@@ -14,10 +14,11 @@ async function fetchToC(contentDir) {
 function generateSidebarContents(baseUrl) {
   return async (toc) => {
     const filenameToMarkdown = (filename) => {
-      const parts = filename.split("--");
+      const target = path.basename(filename, path.extname(filename));
+      const parts = target.split("--");
       const padding = "  ".repeat(parts.length);
-      const pageName = parts.pop().replace(".md", "");
-      return `${padding}* [${pageName}](${baseUrl}/${filename})`;
+      const pageName = parts.pop();
+      return `${padding}* [${pageName}](${baseUrl}/${target})`;
     };
     return toc.map(filenameToMarkdown).join("\n");
   };
