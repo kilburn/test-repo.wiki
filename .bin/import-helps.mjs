@@ -77,11 +77,15 @@ async function parseHelpFile(helpFile) {
 function formatDetails(help) {
   return `## ${help.commands.map(capitalizeFirstLetter).join(", ")}
 
-${help.examples.length ? `\`\`\`syntax
+${
+  help.examples.length
+    ? `\`\`\`syntax
 ${help.examples}
 \`\`\`
 
-` : ``}${help.doc}`;
+`
+    : ``
+}${help.doc}`;
 }
 
 async function main() {
@@ -92,7 +96,10 @@ async function main() {
       const index = helps
         .map((help) => {
           const firstCommand = capitalizeFirstLetter(help.commands[0]);
-          return `[${firstCommand}](${indexFile}#${firstCommand})`;
+          return `[${firstCommand}](${indexFile}#${firstCommand.replaceAll(
+            /\s+/g,
+            "-"
+          )})`;
         })
         .join("\n| ");
       const contents =
