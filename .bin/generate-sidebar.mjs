@@ -19,7 +19,7 @@ function generateSidebarContents(baseUrl) {
       const parts = target.split("--");
       const padding = "  ".repeat(parts.length);
       const pageName = parts.pop();
-      return `${padding}* [${pageName}](${baseUrl}/${target})`;
+      return `${padding}* [${pageName}](${baseUrl}/${encodeURI(target)})`;
     };
     return toc.map(filenameToMarkdown).join("\n");
   };
