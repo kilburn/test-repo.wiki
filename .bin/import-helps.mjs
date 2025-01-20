@@ -33,7 +33,7 @@ function parseHelpContents(contents) {
 
     lines.forEach((line) => {
       if (line.endsWith("~")) {
-        const commandMatch = line.match(/'([^']+)'|(\b\w+\b)/g);
+        const commandMatch = line.match(/'([^']+)'|(\b(\p{L}|[0-9_])+\b)/gu);
         if (commandMatch) {
           commandMatch.forEach((command) => {
             commands.push(command.replace(/'/g, "").toUpperCase());

@@ -43,7 +43,7 @@ de afilar y el arma tiene que estar en el inventario.
 {CS{cólo se puede usar en armas de filo.{x
 
 
-## Apunyalar, Apu, Alar
+## Apunyalar, Apuñalar
 
 ```syntax
 {CS{cintaxis:{w apunyalar <personaje o mob>
