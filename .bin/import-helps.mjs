@@ -1,0 +1,106 @@
+#!/usr/bin/env node
+import path from "path";
+import * as fs from "fs/promises";
+
+const HELPS_PATH = `${process.cwd()}/helps`;
+
+const helpsMap = {
+  "HelpSkill.txt": "Comandos",
+};
+
+function capitalizeFirstLetter(string) {
+  return string[0].toUpperCase() + string.slice(1).toLowerCase();
+}
+
+/**
+ * Parses the contents of a help file into an array of objects
+ * @param {string} contents
+ * @returns {Array<{commands: string[], examples: string, doc: string}>}
+ */
+function parseHelpContents(contents) {
+  // Remove the #HELPS string at the beginning
+  contents = contents.replace(/^#HELPS[\s\r\n]*/, "");
+
+  const sections = contents.split(/^~\s*\r?\n/m); // Split by tilde followed by newline to separate sections
+  console.log("Number of sections:", sections.length);
+  const result = [];
+
+  sections.forEach((section) => {
+    const lines = section.split(/\r?\n/);
+    const commands = [];
+    const examples = [];
+    let doc = "";
+
+    lines.forEach((line) => {
+      if (line.endsWith("~")) {
+        const commandMatch = line.match(/'([^']+)'|(\b\w+\b)/g);
+        if (commandMatch) {
+          commandMatch.forEach((command) => {
+            commands.push(command.replace(/'/g, "").toUpperCase());
+          });
+          commands.shift();
+        }
+      } else if (line.startsWith("{CS{cintaxis:{w ")) {
+        examples.push(line);
+      } else {
+        doc += line + "\n";
+      }
+    });
+
+    if (commands.length > 0) {
+      result.push({
+        commands,
+        examples: examples.join("\n"),
+        doc: doc.trim(),
+      });
+    } else {
+      console.log("Warn: No commands found in section:", section);
+    }
+  });
+
+  return result;
+}
+
+async function parseHelpFile(helpFile) {
+  const filename = path.join(HELPS_PATH, helpFile);
+  const contents = await fs.readFile(filename, "utf-8");
+  return parseHelpContents(contents).sort((a, b) =>
+    a.commands[0].localeCompare(b.commands[0])
+  );
+}
+
+/**
+ *
+ * @param {Array<{commands: string[], examples: string, doc: string}>} help
+ * @returns {string}
+ */
+function formatDetails(help) {
+  return `## ${help.commands.map(capitalizeFirstLetter).join(", ")}
+
+${help.examples.length ? `\`\`\`syntax
+${help.examples}
+\`\`\`
+
+` : ``}${help.doc}`;
+}
+
+async function main() {
+  await Promise.all(
+    Object.keys(helpsMap).map(async (helpFile) => {
+      const helps = await parseHelpFile(helpFile);
+      const indexFile = helpsMap[helpFile];
+      const index = helps
+        .map((help) => {
+          const firstCommand = capitalizeFirstLetter(help.commands[0]);
+          return `[${firstCommand}](${indexFile}#${firstCommand})`;
+        })
+        .join("\n| ");
+      const contents =
+        `${index}\n\n` +
+        helps.map((help) => formatDetails(help)).join("\n\n\n");
+      await fs.writeFile(`${indexFile}.md`, contents);
+    })
+  );
+}
+
+await main().catch(console.error);

@@ -2,7 +2,7 @@
 import path from "path";
 import * as fs from "fs/promises"
 
-const BASE_URL = 'https://github.com/kilburn/test-repo/wiki'
+const BASE_URL = ''
 
 async function fetchToC(contentDir) {
   const files = await fs.readdir(contentDir);
@@ -19,7 +19,7 @@ function generateSidebarContents(baseUrl) {
       const parts = target.split("--");
       const padding = "  ".repeat(parts.length);
       const pageName = parts.pop();
-      return `${padding}* [${pageName}](${baseUrl}/${encodeURI(target)})`;
+      return `${padding}* [${pageName}](${baseUrl}${encodeURI(target)})`;
     };
     return toc.map(filenameToMarkdown).join("\n");
   };
