@@ -1,0 +1,3834 @@
+#HELPS
+0 !~
+{CS{cintaxis:{w !
+
+
+{C! {crepite el ultimo comando tecleado.{x
+~
+
+0 'ADRENALINA' 'NERVIOS' 'NERVIO'~
+{CE{cs un estado en el que te encuentras luego de combatir contra cualquier oponente seamob o pj. {Y{c por tratarse de un estado de extrema alerta de batalla mientras dure no 
+podras concentrarte para lanzar algunos hechizos como compuerta, encantar y otros, y no
+te permitira regresar a tu clan (si perteneces a uno). {CE{cste estado dura solo un momento,
+por lo que no te desesperes...{x
+~
+
+10 'AJUSTICIAR'~
+                                                                                                                                               
+{CP{cara terminar con la vida de una víctima con cualquier arma, mientras que está moribunda.
+{CS{colo se puede ajusticiar estando en modo de combate {wJUSTICIERO{c y en {wPK{c.
+{CS{ce activa con {wQuest de Familia{c.
+
+
+{CC{comando asociado {wJUSTICIERO{c.{x
+~
+
+0 'ALIENTO ACIDO' ALIENTO FOGOSO' 'ALIENTO HELADO' 'ALIENTO GASEOSO' 'ALIENTO TORMENTOSO'~
+{CS{cintaxis:{w conjurar 'aliento acido' <víctima>
+{CS{cintaxis:{w conjurar 'aliento fogoso' <víctima>
+{CS{cintaxis:{w conjurar 'aliento helado' <víctima>
+{CS{cintaxis:{w conjurar 'aliento gaseoso'
+{CS{cintaxis:{w conjurar 'aliento tormentoso' <víctima>
+
+
+{CE{cstos hechizos se usan imitando a los dragones. {CT{cen cuidado cuando uses {wAliento 
+gaseoso{c porque afectara a todos los jugadores que haya en ese momento en
+la habitacion.
+{wAliento fogoso {cy {wAliento helado{c pueden romper objetos, {wAliento acido
+{cpuede danyar la proteccion.{x
+~
+
+0 'APOSTAR'~
+
+
+{CS{cintaxis:{w apostar <personaje> <cantidad de oro>.
+
+
+{CS{colo se podrá apostar si hay un combate en el coliseo con normas
+de Torneo y los luchadores estén en la sala de preparación de
+gladiadores, al salir cualquiera de estos de esa sala, las apuestas
+se cerrarán.
+{cL{cas apuestas podrán ser desde {w500 {ca{w 5000{c.
+{CC{cualquier personaje (que no sean los propios luchadores) podrá realizar
+{wuna{c sola apuesta por combate y lo podrá hacer desde cualquier lugar 
+de Petria, aunque si no realiza la apuesta desde la zona de las Gradas
+se le cobrará un pequeño {wimpuesto{c por el envío de la apuesta hasta
+el cobrador que está en las Gradas.
+{CA{cl terminar el combate, el ganador de la lucha se llevará un % del
+total apostado y el resto se repartirá a los ganadores de las apuestas,
+el reparto será de forma proporcional a lo apostado (el que más 
+dinero apuesta más ganancias podrá tener).
+
+
+{CN{cota: {CS{ci todos apuestan por el {wmismo{c contendiente también se les
+deducirá de las ganancias la parte que va a luchador, con lo que 
+en este caso perderán coins.
+{x
+~
+
+0 'BENDITA NIEBLA' 'FAERIE FOG'~
+{CS{cintaxis:{w conjurar 'bendita niebla'
+
+
+{CE{cste hechizo te revela quienes son todos los personajes ocultos, escondidos o invisibles, que haya en la habitación.{x
+~
+
+0 'BUEN AURA' 'FAERIE FIRE'~
+{CS{cintaxis:{w conjurar 'buen aura' <víctima>
+
+
+{CE{cste hechizo incrementa (o disminuye) el {w"armor class"{c de la víctima. 
+{CP{cor cada nivel del personaje que lanza el hechizo, el armor class de la víctima es incrementado en dos puntos.{x
+~
+
+-1 'CANALES DEL MUD:' GRITAR SUBASTAR MÚSICA PREGUNTAR DECLAMAR CHILLAR BERREAR GCONTAR~
+{CC{cANALES DEL MUD
+
+
+{CE{cn Petria existen varios canales a través de los cuales es posible
+comunicarse con los demás jugadores.
+{CH{cay algunos que son específicos de determinados jugadores y otros que son comunes a todos. 
+{CA{cntes de nivel 3 solo se podrá usar el canal {w"preguntar"{c,{w "gcontar"{c y
+la orden {w"decir"{c.
+
+
+{CS{cintaxis:  {wcanal <mensaje>
+{CE{cjemplo:   {wgritar Hola :){x
+
+
+{CC{canales comunes:
+{Cgritar{c        - con esta orden te oirán en toda Petria. (.)
+{wchillar{c       - canal similar al gritar.
+{Ccontestar{c     - canal similar al gritar.
+{wsubastar{c      - canal para ofrecer a los demás artículos con los que comerciar.
+{Cmusica{c        - para cuando te creas todo un Federico Mercurio.
+{wpreguntar{c     - canal a través del cual se pueden hacer consultas a los demás.
+{Cdeclamar{c      - este canal también es para cuando te sientas un poeta.
+{wberrear{c       - canal reservado para las peleas entre clanes. Hay que utilizar
+                    este canal en vez del "gritar" en dichas situaciones.
+
+
+{CNota: S{ci no se quiere recibir mensajes por alguna de estas vías, basta con
+desactivarlas (modo off). 
+{CP{cara desactivar o activar un canal, solo hay que escribir el nombre del mismo.
+
+
+{CC{cANALES ESPECÍFICOS:
+{Cclan{c          - canal que te permite hablar con los miembros de tu clan.
+{wgcontar{c       - sirve para comunicarse con lo demás componentes del grupo.
+{Cimmtalk{c       - este es el canal de comunicación exclusivo de los inmortales.
+{wtpareja{c       - para comunicarte exclusivamente con tu pareja.
+~
+
+0 'CAUSAR LEVE' 'CAUSAR SERIO' 'CAUSAR CRITICO' 'PORRAZO' 'CAUSE LIGHT' 'CAUSE SERIOUS' 'CAUSE CRITICAL' HARM~
+{CS{cintaxis:{w conjurar 'causar leve'   <víctima>
+{CS{cintaxis:{w conjurar 'causar serio'  <víctima>
+{CS{cintaxis:{w conjurar 'causar critico'<víctima>
+{CS{cintaxis:{w conjurar 'porrazo'       <víctima>
+
+
+{CE{cstos hechizos {Rdañan{c a la víctima, entre más nivel tenga el hechizo, su efecto es mas dañino.{x
+~
+
+0 'CHUPAR ENERGIA' 'ENERGY DRAIN'~
+{CS{cintaxis:{w conjurar 'chupar energia' <víctima>
+
+
+{CE{cste hechizo extrae los puntos de experiencia, mana y movimiento de la víctima. Debes cuidar que este hechizo te vuelve un poco mas malo cada vez que lo usas.
+{x
+~
+
+0 'CLAN BOYULLOS' 'BOYULLOS'~
+Para tener una primera idea sobre el Clan Boyullos diremos que es uno de los
+clanes de Petria que se autodenominan neutrales, con unas peculiaridades.
+Esto significa que devolveremos un ataque venga de quien venga, y que nunca
+comenzaremos deliberadamente un combate. Cualquiera personaje que respete las normas de los Boyullos puede ser un miembro del Clan. Los actuales Principes de los Boyullos son Darkmoon e Hyperion.
+
+
+Para mayor información: Clan_Boyullos@LatinMail.com o una nota a los principes.
+~
+
+0 'CLAN BRUJAH' 'BRUJAH'~
+Desde la Caída del Gran Meteorito que trajo a Petria el caos,
+el mal siempre fue combatido contra seres sin mente libre, de corazones
+reprimidos y esclavos de su propio destino. En aquellos días el mal fue
+vencido, pasados los años la paz regreso a Petria y todo una vez más 
+se convirtió en leyenda. Nunca se pensó que algún otro mal tan grande 
+y devastador pudiera volver a amenazar la paz de este mundo.
+Pero los gloriosos héroes que destruyeron a los enemigos del confuso
+Bosque Oscuro y a los terribles habitantes de la Catedral de Caos 
+jamás pensaron que el mal pudiera mutar y abrirse camino por 
+la sangre de su propia estirpe. Así es como nacieron los BRUJAH, héroes de 
+tiempos ANTIGUOS corrompidos por el caos contra el que una vez lucharon, 
+seres oscuros que han aparecido desde las sombras, hoy se dejan ver y con ellos no solo aparece un temible ejército de vampiros y demonios liderados por los ANTIGUOS, con ellos nace un nuevo reino de caos, un reinado de muerte y desolación.
+Son almas venidas de las catacumbas del infierno para acabar con la paz de todos los Mortales.
+ 
+      "En nombre de los Antiguos y del Caos mancharemos nuestras                          armas con la sangre de los mortales."
+~
+
+0 'CLAN CONCILIO' 'CONCILIO'~
+En un principio fuimos creados por gente que amaba la neutralidad, y basamos
+nuestra forma de vida en ello por mucho tiempo. El Concilio trataba de recuperar la paz mediante la no agresión y solo defendiéndose de estas agresiones. Sin embargo, tal confianza en los Clanes que se decían Amigos nos llevó a caer en una Traición por parte de los demás Clanes neutrales o buenos, liderados por el Clan Paladine. El Gran Primer Conclave de Concilio decidió declarar la guerra a los demás clanes para así poder restablecer el equilibrio y orden perdido en Petria. Así, somos lo que siempre hemos sido, un clan nacido para el PK, entre nuestras filas han salido grandes guerreros que han dejado huella en el mundo de Petria. Ahora nuestra guerra no tiene fin, tenemos años viviendo gracias a la sangre de nuestros enemigos y así perduraremos por siempre.
+~
+
+0 'CLAN FAROTH'~
+Vida, muerte, gloria y honor, venganza e ira dictan la fuerza de nuestro coro que se alza en medio de la batalla. Esto hijos míos, es la verdad, la era de la larga noche ha comenzado, esta es una era de tinieblas y como tal deben olvidar.  
+Carne comerán y sangre beberán no importa quién sea vuestro adversario 
+Someteos a la maldición de la sangre! 
+Aquí en los bosques de FAROTH despertarás, descubrirás como tomar prestada la fuerza de la tierra sentirás como te unes a las sombras para esconderte de tu enemigo aprenderás a moverte como el viento..serás uno mas de nosotros.
+
+
+Bajo la luna existimos bajo su amparo luchamos? Y a ella volverás al momento de morir ... Aun con más fuerza y valor que antes.
+~
+
+0 'CLAN PALADIN' 'PALADINE' 'CLAN PALADINE'~
+Somos el Clan Paladin. Luchamos por el honor y la justicia. Somos una familia
+de aventureros de diversos orígenes que nos mantenemos muy unidos por el ideal de que al ayudar a los demas y destruir el mal, todos nos beneficiaremos de un mundo mejor. Ayudar al que lo necesita es un deber del clan. Destruir a los clanes malvados de Petria es algo que todo Paladin cumple con gusto, para
+nosotros no es un desastre caer en nuestra lucha contra el mal. Potenciamos la
+individualidad y la libertad de pensamiento de nuestros hermanos, así como el
+trabajo en equipo. Nuestra familia existe sobre la reputación y la buena
+voluntad, así que dependemos de cada miembro para que actúe con discreción -
+porque no somos esclavos ni ayudantes de ninguno de los gusanos que quieran abusar de nuestra buena voluntad.
+Ser incluido en nuestra Familia no es tarea fácil, pero vale la pena si eres
+noble, sin ambiciones y lleno del 'espíritu de Paladine'. Es nuestro deseo más
+profundo que si eliges ser paladin lo hagas de por vida.
+~
+
+0 'CLAN PETRIA'~
+{CE{cl {wClan Petria{c está integralmente compuesto por los inmortales de Petria, y solo es accesible voluntariamente para los inmortales y dioses. 
+{CE{cn ocasiones se reclutan jugadores como forma de castigo, ya que quien este en este clan podra ser atacado por cualquier rango de nivel.{x
+
+
+~
+
+0 'CLAN ROSANEGRA' 'ROSANEGRA'~
+Al inicio de los tiempos, el clan RosaNegra fue creado para mantener el orden 
+en las calles, Gominola es nuestra Diosa protectora, a la cual esperamos 
+algunos con gran paciencia, sabiendo que volverá y restaurará la paz en Petria.
+Preocupados por el bienestar de los demás, hemos participado, tanto directamente como indirectamente en las guerras que se han dado en Petria, y sabemos que esas guerras no llevan a nada, son guerras eternas como las que siempre han existido.
+Dice la leyenda, que los demonios volverán a salir de su encierro y azotarán a 
+Petria, y para esto, estaremos ahí, esperamos el regreso de los demonios a la 
+tierra, para regresarlos a donde pertenecen...
+~
+
+0 'CONDES' 'CONDE' 'SALTO'~
+{CC{conde es el título que obtiene aquel personaje perteneciente a algún Clan que luego
+de lograr algunos requisitos puede obtener este galardón y con ello beneficios para su clan.
+
+
+{CL{cos requisitos para lograr este nombramiento son las siguientes:
+
+
+{CE{cstar en la zona de rango PK de {rnivel 3{c o superior ({w"ayuda zona pk"){c
+{CQ{cue su Clan tenga el Condado {RD{rominado
+{CE{cstar dentro de los niveles del Condado
+{CT{cener dinero suficiente como para que se otorgue ese galardón.
+
+
+{CE{cn los Condados que exista un Conde se irán reuniendo automáticamente {wpuntos de quest de clan{c que se pueden ir recogiendo.
+
+
+{CL{cos comandos asociados a este Título son los siguientes:
+{CC{condado {wInfo {cdará información específica del condado en el que se esta.
+{CC{condado {wConde {csi se cumplen las condiciones anteriormente descritas, el Pj sera nombrado Conde.
+{CC{condado {wPuntos {cel Conde recogerá los puntos de quest de condado asociados a ese condado.
+{CC{condado {wDimitir{c con este comando el Conde podrá renunciar a su cargo.
+{CC{condado {wSalto {ccon este comando el Conde podrá llegar "de un salto" al condado Dominado
+                    {ccostara 1 punto de quest de clan activarla y será por tiempo limitado (dependiendo de si 
+                    {cel conde recoge periódicamente los puntos acumulados del condado).
+{CC{condado {wMejorar{c con este comando el Conde podrá mejorar el Peso de Conquista (max 50).
+{CC{condado {wCurar{c el conde puede curar las diferentes afecciones que puede hacer bajar el Peso del Condado
+                    {c<Hb> Hambruna, <Pg> Plaga o <PN> Peste Negra.
+{CS{caltar {wlista{c para ver los posibles saltos (primero tiene que estar activada la opción de salto)
+{CS{caltar {w(nombre del condado) {cpara llegar a el de un salto (Como para poder dar un salto de esas dimensiones, el coste de los saltos será de una cuarta parte del movimiento total que tenga el jugador).
+
+
+{x
+~
+
+0 'CONTROL ANIMAL'~
+{CS{cintaxis:{w conjurar 'control animal' <animal>
+
+
+{CE{cste hechizo permite controlar a cualquier mob del tipo animal, que no 
+te supere por mas de 5 niveles.{x
+~
+
+0 'CONTROL TIEMPO' 'CONTROL WEATHER'~
+{CS{cintaxis:{w conjurar 'control tiempo' mejor
+{CS{cintaxis:{w conjurar 'control tiempo' peor
+
+
+{CE{cste hechizo hace que el tiempo mejore o empeore.{x
+~
+
+0 'CREAR AGUA' 'CREATE WATER'~
+{CS{cintaxis:{w conjurar 'crear agua' <contenedor de liquidos>
+
+
+{CE{cste hechizo llena de agua un contenedor.{x
+~
+
+0 'CREAR COMIDA' 'CREATE FOOD'~
+{CS{cintaxis:{w conjurar 'crear comida'
+
+
+{CE{cste hechizo crea un champiñón mágico (seta) para comer.{x
+~
+
+0 'CREAR FUENTE' 'CREATE SPRING'~
+{CS{cintaxis:{w conjurar 'crear fuente'
+
+
+{CE{cste hechizo hace surgir del suelo un pozo mágico con las mismas propiedades que una fuente de agua.{x
+~
+
+0 'CREAR ZOMBIE'~
+{CS{cintaxis:{w conjurar 'crear zombie' <objeto>
+
+
+{CE{cste hechizo insufla vida a un cadaver, convirtiendole en un zombie
+que obedecera ciegamente a su creador. {CN{co funciona con ciertos cadaveres
+como los de jugadores o los de mobs que tengan mucho mas nivel que el
+que lanza el conjuro.{x
+~
+
+0 'CURAR DESLUMBRAR' 'CURE BLINDNESS'~
+{CS{cintaxis:{w conjurar 'curar deslumbrar' <personaje>
+
+
+{CC{con este hechizo devolverás la visión al jugador que quedo cegado con
+el hechizo {w"deslumbrar"{c.{x
+~
+
+0 'CURAR ENFERMO'~
+{CS{cintaxis:{w conjurar 'curar enfermo' <personaje>
+
+
+{CE{cste hechizo cura al personaje que ha sido infectado por terribles plagas.
+
+
+{x
+~
+
+0 'CURAR LEVE' 'CURAR CRITICO' 'SANAR' 'CURE LIGHT' 'CURE CRITICAL' HEAL~
+{CS{cintaxis:{w conjurar 'curar leve'    <personaje>
+{CS{cintaxis:{w conjurar 'curar critico' <personaje>
+{CS{cintaxis:{w conjurar 'sanar'         <personaje>
+
+
+{CE{cstos hechizos curan el daño causado a los personajes. 
+{CS{ci son de mayor nivel los efectos curativos también son mayores.
+
+
+{x
+~
+
+0 'CURAR VENENO' 'CURE POISON'~
+{CS{cintaxis:{w conjurar 'curar veneno' <personaje>
+
+
+{CE{cste hechizo cura al personaje que ha sido envenenado.{x
+~
+
+10 'DECAPITAR'~
+                                                                                
+                                                                                
+{CP{cara cortar la cabeza de una víctima con un {wHacha{c, mientras que está moribunda.
+{CS{colo se puede decapitar estando en modo de combate {wJUSTICIERO{c y en {wPK{c.
+{CS{ce activa con {wQuest de Familia{c.
+                                                                                
+{CC{comando asociado {wJUSTICIERO{c.{x
+~
+
+10 'DEGOLLAR'~
+                                                                                                                                               
+{CP{cara cortar el cuello de una víctima con una Daga, mientras que está moribunda.
+{CS{colo se puede degollar estando en modo de combate {wJUSTICIERO{c y en {wPK{c.
+{CS{ce activa con {wQuest de Familia{c.
+
+
+{CC{comando asociado {wJUSTICIERO{c.{x
+~
+
+0 'DESTRUIR BONDAD'~
+{CS{cintaxis:{w conjurar 'destruir bondad' <víctima>
+
+
+{CH{cechizo de ataque, muy parecido al disipar bondad, pero mas potente.
+{CH{cace mas daño cuanto mas buena sea la víctima, pero no nunca a
+matarla. {CS{colo se puede lanzar si se tiene alineamiento malo o mas 
+bajo.{x
+~
+
+0 'DESTRUIR MALDAD'~
+{CS{cintaxis:{w conjurar 'destruir maldad' <víctima>
+
+
+{CH{cechizo de ataque, muy parecido al disipar maldad, pero mas potente.
+{CH{cace mas daño cuanto mas maligna sea la víctima, pero no llega nunca
+a matarla. {CS{colo se puede lanzar si se tiene alineamiento bueno o 
+mas alto.{x
+~
+
+0 'DESTRUIR NOMUERTO'~
+{CS{cintaxis:{w conjurar 'destruir nomuerto' <víctima>
+
+
+{CH{cechizo de ataque contra criaturas nomuertas, como vampiros o zombies.{x
+~
+
+0 'DETECTAR INVISIBILIDAD' 'DETECT INVIS'~
+{CS{cintaxis:{w conjurar 'detectar invisibilidad'
+
+
+{CE{cste hechizo te permite ver los objetos y personajes invisibles.{x
+~
+
+0 'DETECTAR MAGIA' 'DETECT MAGIC'~
+{CS{cintaxis:{w conjurar 'detectar magia'
+
+
+{CE{cste objeto te capacita para detectar los objetos magicos.{x
+~
+
+0 'DETECTAR MAL' 'DETECT EVIL'~
+{CS{cintaxis:{w conjurar 'detectar mal'
+
+
+{CE{cste hechizo te capacita para detectar a los personajes {Rmalos{c, serás 
+capaz de ver el {r(aura roja){c que les rodea.{x
+~
+
+0 'DETECTAR OCULTO' 'DETECT HIDDEN'~
+{CS{cintaxis:{w conjurar 'detectar oculto'
+
+
+{CE{cste hechizo te capacita para detectar a las criaturas ocultas.{x
+~
+
+0 'DETECTAR VENENO' 'DETECT POISON'~
+{CS{cintaxis:{w conjurar 'detectar veneno' <objeto>
+
+
+{CE{cste hechizo te avisa sobre la presencia de veneno en la comida o bebida.{x
+~
+
+0 'DISIPAR MAGIA' CANCELACION 'DISPEL MAGIC' CANCELLATION~
+{CS{cintaxis:{w conjurar 'disipar magia' <personaje>
+          conjurar 'cancelacion' <personaje>
+
+
+{CC{cualquiera de estos dos hechizos anulan los efectos mágicos que existen
+sobre un personaje determinado. {wDisipar magia {ces más limitado, y es un 
+hechizo de {wataque{c. {wCancelacion {cse puede usar con aliados, y es 
+mucho más efectivo y {Cno{c da lugar a un ataque. {CD{cesafortunadamente, anula los efectos tanto de los hechizos buenos como de los malos.
+
+
+{CL{ca posibilidad de disipar el hechizo depende del nivel de este, los hechizos
+permanentes, son muy difíciles de anular, y existen otros, como {Gv{geneno{c y {Dplaga{c, con los que no hay nada que hacer.{x 
+~
+
+0 'DISIPAR MALDAD' 'DISPEL EVIL'~
+{CS{cintaxis:{w conjurar 'disipar maldad' <víctima>
+
+
+{CE{cste hechizo invoca la ira de Mota sobre una víctima {rdemoniaca{c. {CP{cuede resultar peligroso para personajes que no son puros de corazon.{x
+~
+
+0 'ELIMINAR MALDECIR' 'REMOVE CURSE'~
+{CS{cintaxis:{w conjurar 'eliminar maldecir' <personaje>
+{CS{cintaxis:{w conjurar 'eliminar maldecir' <objeto>
+
+
+{CE{cste hechizo anula la maldicion que recae sobre algun personaje u objeto.{x
+~
+
+0 'ENCANTAR ARMA' 'ENCHANT WEAPON'~
+{CS{cintaxis:{w conjurar 'encantar arma' <arma>
+
+
+{CE{cste hechizo sirve para encantar armas e incrementar el golpe, el daño
+y por consiguiente el nivel del arma.
+{CE{cl hechizo se puede utilizar varias veces sobre el mismo objeto, pero 
+ten cuidado porque lo puedes destruir. {CS{ci la diferencia de nivel con respecto al objeto es superior a 10, este explotara al instante :(.{x
+~
+
+-1 'ENCANTAR EQUIPO' 'ENCHANT ARMOR'~
+{CS{cintaxis:{w conjurar 'encantar equipo' <objeto>
+
+
+{CE{cste hechizo proporciona una poderosa proteccion magica, el incremento por
+cada conjuro es de uno o dos puntos. {CS{colo es valido si la diferencia de nivel no es superior a 10, de lo contrario el objeto explotara :(.{x
+~
+
+0 'ENCANTAR GENTE' 'CHARM PERSON'~
+{CS{cintaxis:{w conjurar 'encantar gente' <víctima>
+
+
+{CC{con este hechizo conseguirás, si tienes éxito, que tu víctima te siga fielmente y haga todo lo que le ordenes. 
+{CU{ctiliza el comando {wOrdenar{c para ese fin.
+{CT{ce convertirás, obviamente, en el {Cresponsable{c de todas las acciones de tus esclavos. 
+{CS{ci otro jugador ataca a alguno, el efecto es como si te atacara a ti
+personalmente.
+{CP{cara más información teclea {w"ayuda ordenar"{c.{x
+~
+
+1 'ENGARZAR'~
+
+
+{CE{cngarzar es una de las habilidades asociadas a la Orfebrería, y consiste en
+engarzar una gema (ya pulida) en una anillo/collar creado con Orfebrería.{x
+{CC{con ello se consigue sumar las mejoras del objeto creado con Orfebrería con las mejoras de la gema engarzada.{x
+{CS{colo se puede engarzar Gemas en objetos de material Oro o Plata.{x
+
+
+{CC{comando: {wengarzar <gema> <objeto>{x
+
+
+~
+
+10 'ENTERRAR' 'EXCAVAR'~
+
+
+{CC{con la habilidad de enterrar se podrán enterrar salidas o/y enterrar objetos.
+{CY{c con la habilidad de excavar se podran desenterrar las salidas, objetos y minas.
+
+
+{CC{comandos:{c
+  {wENTERRAR {y<dirección>{c
+  {wENTERRAR {y<objeto>{c
+
+
+  {wEXCAVAR{c (excava en la habitación para desenterrar objetos>
+  {wEXCAVAR {y<dirección>{c
+
+
+  {wEXCAVAR mina{c
+
+
+{CL{ca habilidad de enterrar solo se puede conseguir mediante {wQuest de Familia{c.{x
+                                                                                
+~
+
+0 'ESCUDO DE FE'~
+{CS{cintaxis:{w conjurar 'escudo de fe'
+
+
+{CA{cdalid del bien y la fe, un paladin puede usar el poder de su fe para
+usarlo en el combate. {CM{cientras se encuentre rodeado por el {C(escudo de fe){c,
+cada vez que el paladin reciba un ataque fisico, devolvera un ataque magico
+proporcional.
+{CT{cienes que tener en cuenta, que este "escudo de fe" ira consumiendo tu mana
+cada vez que sea utilizado, asimismo, si ya no tienes mana este no podra continuar
+defendiendote y se disipara.{x
+~
+
+0 'ESCUDO LUZ'~
+{CS{cintaxis:{w conjurar 'escudo luz'
+
+
+{CH{cechizo de proteccion que levanta un escudo de energia blanca alrededor
+tuyo. {CD{ca 25 puntos de armadura.{x
+~
+
+0 'ESCUDO NEGRO'~
+{CS{cintaxis:{w conjurar 'escudo negro' <víctima>
+
+
+{CH{cechizo de proteccion que levanta un escudo de energia negra alrededor
+tuyo.{C D{ca 15 puntos de armadura.{x
+~
+
+0 'ESPIRITU ANIMAL'~
+{CS{cintaxis:{w conjurar 'espiritu animal'
+
+
+{CE{cste hechizo conjura a las fuerzas de la naturaleza, las cuales
+brindaran mayor poder, entrega y arrojo en el combate a quien este
+bajo su influencia.{x
+~
+
+0 'EXPERTO'~
+{CE{cxperto
+{cexperto en daga
+{wexperto en maza
+{cexperto en hacha
+{wexperto en látigo
+{cexperto en lanza
+{wexperto en armas a dos manos
+
+
+{CU{cn personaje que tenga una especialización en alguna de las armas, hará más {rdaño{c a su víctima al utilizar esta arma como arma {wprincipal{c.
+{CT{cambien en combate contra más de un personaje podrá lanzar algún golpe al adversario que no es su víctima principal. (los ladrones recibirán menos daño y los asesinos sabrán esquivar estos golpes desviándolos a su compañero).
+{CL{ca experiencia se consigue mediante {wquest de mundo por razas{c.
+{CL{cos {whumanos{c solo pueden conseguir {wexperto en espadas{c pero con un {wquest de Familia.{x
+~
+
+0 'FAMILIA' 'CASAS'~
+
+
+{CS{cólo se permite una Casa o Familia por Persona.
+En la familia los jugadores irán metiendo todos sus personajes con la opción Ingresar.
+                                                                                                                                               
+{wComandos{c:
+          {wFamilia {cingresar {y<nombre_de_la familia> <password>
+          {wFamilia {cestadísticas 
+          {wFamilia {cmail {y<mail>
+          {wFamilia {cweb {y<web>
+          {wFamilia {cpassword {y<password>
+          {wFamilia {cregresar {y<crear>
+          {wFamilia {cbanco crear{c
+          {wFamilia {cquest
+                  {cquest pedir {y<tipo>
+          {wFamilia {caprender {y<habilidad>
+          {wFamilia {croom lista{c
+                  {croom crear {y<direccion>
+                  {croom nombre {y<nombre de la habitación>
+                  {croom descripción {y-
+                       {cdescripcion {y+ <descripción a anyadir>
+                  {croom conectar {y<dirección> <vnum habitación a conectar>
+                  {croom desconectar {y<dirección>
+                  {croom invitar {ytodos
+                       {cinvitar {ynadie
+                       {cinvitar {y<clan|familia|player|raza|profesión>
+          {wFamilia {ccanje{c
+
+
+{CP{cara usar los comandos de Familia Room se tienen que terminar varios Quest de Familia hasta conseguir superar el Rango de Inicial y estar dentro de una Habitación propia de la Familia.{x
+{CP{cara aprender una habilidad de Familia, primero se ha de completar un quest de familia de habilidad, y puede ser aprendida por cualquier personaje de la familia que cumpla los requisitos de la habilidad. {x
+{CL{cos costes de construccion de las casas son:{x
+   {ycrear{c   = 1000        {ydescripcion{c = 50
+   {ynombre{c  = 200         {yconectar{c    = 100
+   {yinvitar{c = 10          {ydesconectar{c = 100{x
+{CE{cn la Ciudad de New Thalos hay disponibles varios terrenos para empezar a construir las Casas. (Consultar con Imp){x
+{CP{cara poder Crear un punto de regreso a la Casa (FRegresar) se ha de poseer una Casa de un mínimo de tres Habitaciones y el coste de creación es de 3.500 puntos de Familia. {CP{cara crearlo usar el comando {wfamilia regresar crear{c en la habitación de dentro de la Casa que querais que sea el punto de regreso con el comando {wfregresar{c.{x
+{CP{cara poder generar un Banco Familiar se ha de poseer una Casa de un mínimo de tres Habitaciones y el coste de creación es de 5.000 puntos de Familia.{x
+{CE{cl Banco Familiar pueden usarlo todos los miembros de la Familia. {CL{ca cuenta la lleva el Banquero de Midggard sin coste alguno, aunque se puede hacer cualquier operación en el Banco Familiar desde cualquier punto de Petria (con un coste mínimo de 1 puntos de Familia).{x
+
+
+{CL{cos comandos para usar el Banco Familiar:
+          {wFSaldo{c para saber el Saldo del Banco Familiar.{x
+          {wFDepositar{c para depositar coins de oro en el Banco de la Familia.{x
+          {wFReintegrar{c reintegrar oro del Banco la la familia.{x
+
+
+{WF{wamilia canje{c canjea 1000 puntos de familia por 100 cupones del probador 
+(a partir de rango Dragón irá dando más puntos de canje), es preciso tener un 
+Banco y una Tienda (no canjea por cupones si el resultado del canje deja por
+debajo de 3000 puntos de familia).{x
+
+
+~
+
+0 'FUERZA OSCURA'~
+{CS{cintaxis:{w conjurar 'fuerza oscura'
+
+
+{CH{cechizo que aumenta la fuerza desde 1 hasta 6, dependiendo del nivel
+del jugador que lo lanza/recive. {CS{colo se puede usar si se tiene alineamiento
+malo o mas bajo, y sobre uno mismo.{x
+~
+
+0 'GOLPE ACIDO' TOQUE ARDIENTE' 'SPRAY' 'METEORITO' 'RAYO PODEROSO' 'MISIL MAGICO' 'GOLPE DE AGARRE' 'RAYO LETAL'~
+{CS{cintaxis:{w conjurar 'golpe acido'    <víctima>
+{CS{cintaxis:{w conjurar 'toque ardiente  <víctima>
+{CS{cintaxis:{w conjurar 'spray'          <víctima>
+{CS{cintaxis:{w conjurar 'meteorito'      <víctima>
+{CS{cintaxis:{w conjurar 'rayo poderoso'  <víctima>
+{CS{cintaxis:{w conjurar 'misil magico'   <víctima>
+{CS{cintaxis:{w conjurar 'golpe de agarre'<víctima>
+{CS{cintaxis:{w conjurar 'rayo letal'     <víctima>
+
+
+{CE{cstos son hechizos {wofensivos{c, que {Rdañan{c a la víctima. {CC{cuanto mayor sea el nivel del hechizo, mayor es el daño que produce.
+Algunos tienen efectos devastadores extras, por ejemplo con {w"spray"{c además de dañar podrás deslumbrar a tu oponente.
+{CE{cntre más inteligente es tu persona, es mayor el daño que produce cada uno de estos hechizos.
+{x
+~
+
+0 'GOLPE MORTAL'~
+{CE{csta habilidad {wautomática{c, permite a los asesinos, maestros del arte de
+matar, realizar un golpe a las partes vitales de su adversario de manera que
+le provoca la muerte inmediata. {CD{cebido a los lances del combate, solamente uno de cada muchos golpes del asesino son mortales.{x
+~
+
+0 'INSPIRACION DEMONIACA'~
+{CS{cintaxis:{w conjurar 'inspiracion demoniaca'
+
+
+{CH{cechizo que da mas hitroll a quien lo lance. {CS{colo se puede lanzar si
+se tiene alineamiento malo o mas bajo, y sobre uno mismo.{x
+~
+
+0 'INSPIRACION DIVINA'~
+{CS{cintaxis:{w conjurar 'inspiracion divina'
+
+
+{CH{cechizo que da mas hitroll a quien lo lance. {CS{colo se puede lanzar si
+se tiene alineamiento bueno o mas alto y sobre uno mismo.{x
+~
+
+0 'INVOCAR RAYO' 'CALL LIGHTNING'~
+{CS{cintaxis:{w conjurar 'invocar rayo'
+
+
+{CE{cste hechizo únicamente funciona en lugares abiertos (en habitaciones cerradas no), y solo cuando hace mal tiempo.
+{CI{cnvoca a Mota para que lance poderosos relámpagos.
+
+
+
+
+{x
+~
+
+0 'IRA DEMONIACA'~
+{CS{cintaxis:{w conjurar 'ira demoniaca'
+
+
+{CH{cechizo de ataque. {CM{cuy parecido al destruir bondad, pero hace mas daño
+y tiene efecto de area. {CS{colo se puede lanzar si se tiene alineamiento
+malo o mas bajo.{x
+~
+
+0 'IRA DIVINA'~
+{CS{cintaxis:{w conjurar 'ira divina'
+
+
+{CH{cechizo de ataque. {CM{cuy parecido al destruir maldad, pero hace mas daño
+y tiene efecto de area. {CS{colo se puede lanzar si se tiene alineamiento
+bueno o mas alto.{x
+~
+
+10 'JUSTICIERO'~
+                                                                                                                                               
+{CP{cara activar/desactivar el {wModo de Combate Justiciero{c.
+{CE{cstando en este modo de combate, las víctimas de combate pk se quedan moribundas para poder ser más tarde {wdegolladas{c o {wdecapitadas{c.
+{CS{colo se activa este modo con {wQuest de Familia{c.
+
+
+{CC{comandos asociados {wDEGOLLAR{c y {wDECAPITAR{c.{x
+~
+
+0 'LOCALIZAR OBJETO' 'LOCATE OBJECT'~
+{CS{cintaxis:{w conjurar 'localizar objeto' <objeto>
+
+
+{CE{cste hechizo revela el lugar donde está un objeto o los personajes 
+y mobs que lo lleven.{x
+~
+
+0 'LUZ CONTINUA' 'CONTINUAL LIGHT'~
+{CS{cintaxis:{w conjurar 'luz continua'
+{CS{cintaxis:{w conjurar 'luz continua' <objeto>
+
+
+{CE{cste hechizo crea una bola de luz, la cual puedes llevar como fuente de
+iluminacion, que durara indefinidamente. 
+{CE{cste objeto es susceptible de ser encantado.{x
+~
+
+0 'LUZ PROTECTORA'~
+{CS{cintaxis:{w conjurar 'luz protectora'
+
+
+{CH{cechizo de proteccion que te envuelve en luz semisolida,
+dandote una proteccion extra contra los golpes.{C D{ca 20 puntos de
+armadura.{x
+~
+
+0 'MAESTRO ARMERO'~
+{CC{con este grupo adquieres la habilidad de usar todo tipo de armas.{x
+~
+
+0 'MENTE FUERTE'~
+{CS{cintaxis:{w conjurar 'mente fuerte'
+
+
+{CH{cechizo que te protege contra los efectos del grupo mental de los Runk (dormir,
+encantar gente, miedo y distraccion), y en un 20% del hechizo mute de los Runk.
+{CE{cste conjuro no se puede cancelar.{x
+~
+
+10 'MINERIA' 'EXCAVAR' 'MINA' 'FUNDIR' 'ALQUIMIA' 'FORJAR'~
+
+
+{CL{ca minería es la conjunción de varias habilidades cuyo fin es conseguir hacer armas más poderosas.
+{CL{cas habilidades asociadas son: {wexcavar mina{c, {wfundir{c, {walquima{c y {wforjar{c.
+
+
+  {CE{cXCAVAR MINA - Para poder excavar una mina primero hay que comprar la habilidad {wexcavar{c, localizar una {wMina{c y para excavarla hay que hacer EXCAVAR MINA. Solo excavando minas se pueden conseguir los {wORES{c.
+
+
+  {CF{cUNDIR - Es la habilidad de fundir ores para conseguir {wMINERALES{c, que más tarde se usaran o bien para fundir o para la alquimia. También se podrán fundir dos minerales para conseguir un mineral distinto que será más poderoso.
+
+
+  {CA{cLQUIMIA - Es la habilidad de transformar los minerales fundidos en otros {wMINERALES MÁS RAROS{c que no se puede conseguir de otra forma, y que cuando sean forjados en algún arma la hará mucho más poderosa.
+
+
+  {CF{cORJAR - Es la habilidad de forjar minerales en las armas, para ello se ha de tener la cantidad exacta del mineral y el arma que se quiera forjar. La mejoras de las armas serán en {wHIT{c y {wDAM{c con minerales básicos y minerales mezclados, y con minerales raros podrá subir la {wMedia del Arma{c también.
+
+
+{CC{comandos:
+  {wExcavar  {y<mina>
+  {wFundir   {y<cantidad> <ore> 
+  {co {wFundir {y<cantidad> <mineral> <cantidad> <mineral>
+  {wAlquimia {y<cantidad> <mineral> <cantidad> <mineral>
+  {wForjar   {y<cantidad> <mineral> <arma>{x
+
+
+{CS{colo se podrán conseguir las habilidades de fundir, alquimia y forjar mediante {wQuest de Familias{c.
+
+
+{CL{ca habilidad excavar también se puede usar para {wexcavar salidas{c enterradas, o {wexcavar objetos{c enterrados.{x
+
+
+~
+
+0 'OPERACION SEXUAL' 'CHANGE SEX'~
+{CS{cintaxis:{w conjurar 'operacion sexual' <víctima>
+
+
+{CE{cste hechizo cambia temporalmente de {Ms{Ye{Cx{Ro {ca la víctima.{x
+~
+
+0 'ORFEBRERIA'~
+
+
+{CL{ca habilidad de Orfebrería es la capacidad de moldear minerales fundidos para hacer pequenyos objetos valiosos como pueden ser anillos y collares.{x
+
+
+{CP{cara poder crear un buen objeto, lo ideal es engarzarle una gema previamente pulida.{x
+
+
+{CC{comando: {worfebrería <anillo|sortija|collar|colgante|pulsera> <mineral> (descrip){x
+
+
+{CO{ctros comados asociados:{x
+         {wpulir <gema>{x
+         {wengarzar <gema> <objeto>{x
+
+
+~
+
+0 'PALABRAS DE REGRESAR' 'WORD OF RECALL'~
+{CS{cintaxis:{w conjurar 'palabras de regresar'
+
+
+{CE{cste hechizo duplica el exito que tiene la habilidad de {wRegresar{c,
+y tiene su mismo efecto.{x
+~
+
+0 'PIEL DE CORTEZA'~
+{CS{cintaxis:{w conjurar 'piel de corteza'
+
+
+{CC{como los arboles que usan su corteza para defenderse, este hechizo
+brindara proteccion a quien lo use.{x
+~
+
+0 'PIEL DEMONIACA'~
+{CS{cintaxis:{w conjurar 'piel demoniaca'
+
+
+{CH{cechizo de proteccion que convierte tu piel en una piel de
+demonio muy resistente a los golpes. {CD{ca 15 puntos de armadura.{x
+~
+
+0 'PIZARRA' 'PIZARRAS'~
+{CS{cintaxis:   {wconsultar {rranking_arena
+                {wconsultar {rcombates_arena
+                {wconsultar {rranking_pk
+                {wconsultar {rmi_ranking
+                {wconsultar {rclanes_lista
+                {wconsultar {rzonas
+                {wconsultar {rcondados
+
+
+{CL{ca pizarra se encuentra en {w"La Sala de los Rankings"{c y es de valiosa utilidad para cualquier jugador que quiera ver estadísticas o resultados. 
+{CE{cs este el lugar en donde puedes revisar quien va ganando en las batallas PK, que Reino es el que lleva la delantera y muchas otras cosas.
+
+
+{CL{cos datos de los rankings se {Re{rliminarán {cde las pizarras si el jugador no hace pk en 45 días,
+si pasado ese tiempo el jugador vuelve a hacer pk se actualizarán las pizarras con el ranking que tenga dicho personaje.{x
+~
+
+0 'PROTECCION SAGRADA'~
+{CS{cintaxis:{w conjurar 'proteccion sagrada'
+
+
+{CH{cechizo de proteccion muy poderoso que te da una armadura extra
+bendecida por los propios dioses. {CD{ca 45 puntos de armadura.{x
+~
+
+1 'PULIENDO'~
+
+
+-               {CDiamante    Rubi     Zafiro   Esmeralda Amatista  Turquesa{x 
+-              ----------,---------,---------,---------,---------,---------
+{yFuerza         {x|    X    |         |    X    |    X    |    X    |         |
+{yDestreza       {x|    X    |         |    X    |    X    |         |    X    |
+{yInteligencia   {x|    X    |    X    |    X    |    X    |         |         |
+{ySabiduria      {x|    X    |    X    |         |    X    |    X    |         |
+{yConstitucion   {x|    X    |         |    X    |         |    X    |    X    |
+{yHit Point      {x|    X    |         |    X    |    X    |         |    X    |
+{yMana           {x|    X    |    X    |         |    X    |    X    |         |
+{yMove           {x|    X    |         |    X    |         |    X    |    X    |
+{ySave           {x|         |    X    |    X    |         |    X    |         |
+{ySave vs Rod    {x|         |    X    |         |         |         |         |
+{ySave vs Petri  {x|         |    X    |         |         |         |         |
+{ySave vs Breath {x|         |    X    |         |         |         |         |
+{ySave vs Spell  {x|         |    X    |         |         |         |         |
+{yProtec Class   {x|    X    |    X    |         |    X    |    X    |         |
+{yHit Roll       {x|    X    |         |    X    |    X    |    X    |         |
+{yDam Roll       {x|    X    |         |    X    |    X    |    X    |         |
+{yElement Agua   {x|         |         |         |         |         |    X    |
+{yElement Fuego  {x|         |         |         |         |         |    X    |
+{yElement Tierra {x|         |         |         |         |         |    X    |
+{yElement Aire   {x|         |         |         |         |         |    X    |
+
+
+~
+
+1 'PULIR'~
+
+
+{CP{culir es una de las habilidades asociadas a la Orfebrería, puliendo una de las Gemas que se pueden minar, se pueden llegar a conseguir ponerles determinadas características que las hacen únicas.{x
+
+
+{CL{cas gemas que se pueden pulir son Diamante, Rubi, Zafiro, Esmeralda, Amatista y Turquesas. {x
+{CC{cada una de las gemas tiene características especiales que las hacen
+aptas para determinadas mejoras. Siendo el diamante el que puede tener más posibilidades de diferentes mejoras. {wayuda puliendo{c para más información.{x
+
+
+{CC{cada gema se puede llegar a Pulir hasta tres veces, acumulando las mejoras cada vez que se pule.{x
+
+
+{CC{comando: {wpulir <gema>{x
+
+
+{CA{cyuda puliendo para ver la tabla de caracteristicas de las Gemas.{x
+~
+
+0 'RAYO DE CORRUPCION'~
+{CS{cintaxis:{w conjurar 'rayo de corrupcion' <víctima>
+
+
+{CC{con este conjuro se crea una puerta a un plano de energía negativa, y el
+chorro de energía será tal que dañará a los seres bondadosos, aunque no afectara a los malvados.
+
+
+{x
+~
+
+0 'RAYO NEGRO' 'BOLA NEGRA' 'SOMBRAS ASESINAS' 'TENTACULOS AVERNO'~
+{CS{cintaxis:{w conjurar 'rayo negro' <víctima>
+{CS{cintaxis:{w conjurar 'bola negra' <víctima>
+{CS{cintaxis:{w conjurar 'sombras asesinas' <víctima>
+{CS{cintaxis:{w conjurar 'tentaculos averno' <víctima>
+
+
+{CH{cechizos de ataque, ordenados de menor a mayor daño.
+{CA{cl ir subiendo de nivel iras ganando tentaculos hasta alcanzar
+los cuatro debastadores del averno.{x
+~
+
+0 'SACRIFICIO RITUAL'~
+{CS{cintaxis:{w conjurar 'sacrificio ritual' <objeto>
+
+
+{CE{cste hechizo permite al conjurador recuperar mana haciendo un sacrificio
+ritual con los cadaveres que encuentre.{x
+~
+
+0 'SOMBRA ENVOLVENTE'~
+{CS{cintaxis:{w conjurar 'sombra envolvente'
+
+
+{CH{cechizo de proteccion que te envuelve en sombras semisolidas.
+{CD{ca 30 puntos de armadura.{x
+~
+
+119 'TIENDA ESPECIAL' 'FAMILIA TIENDA' 'CASAS TIENDA'~
+
+
+Nivel 119 -> tienda alquilar reiniciar -> pone el tiempo de alquiler de una tienda en 1 segundo para que se resetee el alquiler de la tienda correctamente la próxima vez que se intente usar la tienda, se ha de estar dentro de la tienda. Se actualiza tanto los valores de la tienda como que quita la opción de Tienda SI a la familia que la tuviera alquilada. (también se puede usar tienda realquilar reiniciar).
+
+
+~
+
+1 'TIENDA ESPECIAL'~
+
+
+{CLas tiendas especiales, son las que están controladas por los jugadores que pertenecen a alguna Familia/Casa, son de carácter arrendatario (o sea que pueden ser alquiladas por un tiempo determinado).{x
+
+
+{wTienda lista{C - para listar los objetos que hay en la tienda especial.{x
+
+
+{wTienda ver <{yobjeto{w>{C - para identificar un objeto que hay en la tienda.{x
+
+
+{wTienda comprar <{yobjeto{w>{C - para comprar un objeto que está a la venta, el precio del objeto lo determina el arrendatario, y puede ser en Plata, Cupones del Probador o Puntos de Familia.{x
+
+
+{wTienda alquilar{C - para alquilar una tienda que está libre. El alquiler será por 60 días. El rango mínimo que ha de poseer la casa es de Hacendado. El coste de alquilar una tienda es de 3000 puntos de familia. Para confirmar el alquiler se usa el comando {wtienda alquilar SI{C.{x
+
+
+{wTienda vender <{yobjeto{w>{C - para poner a la venta un objeto, solo puede hacerlo el miembro de la Casa que tiene el alquiler de la tienda en ese momento.{x
+
+
+{wTienda valorar <{yobjeto{w> <{yvalor{w> <{rtipo{w>{C - Para cambiar el valor de venta de un objeto y el {rtipo{C de valor puede ser en {yPlata{C, {yCupones{C del probador o {yPuntos{C de Familia.{x
+
+
+{wTienda retirar <{yobjeto{w>{C - para retirar un objeto que está en venta, solo puede hacerlo un miembro de la casa que tenga el alquiler en ese momento.{x
+
+
+{wTienda saldo{C - para ver el saldo que tiene la tienda. Para recoger las ganancias de la tienda se usa el comando {wTienda saldo recaudar{C.{x
+
+
+{wTienda realquilar{C - para realquilar una tienda que aún no ha cumplido el plazo de los 60 días de arrendamiento. Si se tiene alquilada una tienda se puede hacer en cualquier momento y si se quiere prolongar el plazo hasta el máximo otra vez, se usará el comando {wTienda realquilar SI{C. El coste de realquilar una tienda es de 5 puntos de familia por día (el coste máximo de alquilar una tienda es de 3000 puntos, el de realquilar es de 300).{x
+
+
+
+
+~
+
+1 'TIENDAS'~
+
+
+{CHay dos tipos de tiendas las tiendas proporcionadas por el mud y las tiendas controladas por los Jugadores.{x
+
+
+{C- Las tiendas del Mud, tienen los comandos Lista (para ver la lista de objetos que se venden en la tienda) y comprar <objeto> (para comprar un objeto de la tienda), si se quiere comprar más de un objeto se puede hacer con comprar 5*objeto y si la tienda tiene mas de un objeto con el mismo nombre se puede conseguir con comprar 5.objeto. La primera compra 5 objetos iguales y con la segunda se compra el objeto que esta en la posicion 5 del mismo nombre.{x
+
+
+{C- Las tiendas especiales, son las que están controladas por los jugadores que pertenecen a alguna Familia/Casa, son de carácter arrendatario (o sea que pueden ser alquiladas por un tiempo determinado).{x
+{CEn el caso de una tienda alquilada, el arrendatario podrá hacer todas las tareas de mantenimiento y control de la tienda (poner a la venta objetos, retirarlos, valorarlos, etc...) y además le aparecerá la opción de poder depositar y reintegrar Cupones del Probador  en el Banco Familiar con los comandos FDepositar <valor> cupones y FReintegrar <valor> cupones. Si se pierde la concesión de una Tienda, solo se podra FReintegrar cupones del probador y no FDepositar.{x
+
+
+{CComandos de tiendas especiales para cualquier jugador en una Familia:{x
+{C - {WTienda lista{x
+{C - {WTienda ver <{yobjeto{W>{x
+{C - {WTienda comprar <{yobjeto{W>{x
+{C - {WTienda alquilar{x
+{C   + {Wtienda alquilar SI{x
+
+
+{CComandos de tiendas especiales, solo del arrendatario:{x
+{C - {WTienda vender <{yobjeto{W>{x
+{C - {WTienda valorar <{yobjeto{W> <{yvalor{W> <{ytipo{W>{x
+{C   + {Wtienda valorar <{yobjeto{W> <{yvalor{W> plata{x
+{C   + {Wtienda valorar <{yobjeto{W> <{yvalor{W> cupones{x
+{C   + {Wtienda valorar <{yobjeto{W> <{yvalor{W> puntos{x
+{C - {WTienda retirar <{yobjeto{W>{x
+{C - {WTienda saldo{x
+{C   + {Wtienda saldo recaudar{x
+{C - {WTienda realquilar{x
+   + {Wtienda realquilar SI{x
+
+
+~
+
+0 'TODO INVISIBILIDAD' INVISIBILIDAD INVIS 'MASS INVIS' INVISIBLITY~ 
+{CS{cintaxis:{w conjurar 'invisibilidad' <personaje>
+{CS{cintaxis:{w conjurar 'invisibilidad' <objeto>
+{CS{cintaxis:{w conjurar 'todo invisibilidad'
+
+
+{CI{cnvisivilidad, sirve para hacer invisible un objeto o personaje.
+{C E{cl personaje se volverá visible de nuevo cuando ataque.
+
+
+{CT{codo invisibilidad, vuelve invisibles a todos los personajes de tu
+grupo incluido tú.{x
+~
+
+
+0 ALINEACION 'KNOW ALIGNMENT'~
+{CS{cintaxis:{w conjurar 'alineacion' <personaje>
+
+
+{CC{con este hechizo podrás ver la alineación de cualquier otro personaje.
+
+
+{x
+~
+
+0 'TOQUE FRIO' 'CHILL TOUCH'~
+{CS{cintaxis:{w conjurar 'toque frio' <víctima>
+
+
+{CE{cste hechizo daña a la víctima y reduce un poco su fuerza.{x
+~
+
+0 'ZONAS' 'ZONAS PODER' 'PK' 'RANKING' 'ZONA PK'~
+{CZONAS {cPODER {CRANKING {RPK
+{CA {cmedida que se hace PK se irán ganando puntos de ranking, cuantos más puntos mayor será el rango que se tendrá, los rangos de PK están divididos por zonas de poder y dependiendo de la zona de poder en la que luchen se ganara más o menos puntos, al igual que las perdidas de estos, así por ejemplo si un {wSeñor de la Guerra{c lucha contra un {wVasallo{c no ganará absolutamente ningún punto y en su contra puede perder una gran cantidad de ellos si pierde el combate.
+{CL{cos puntos de poder se podrán ganar de varias formas, por muerte del enemigo o por hacer huir del combate al contrincante (aproximadamente 1/3 que por muerte), si la lucha se realiza entre varios los puntos serán la mitad.
+
+
+{CL{cos rangos del pk por zonas son:
+
+
+{RZona 1         Zona 2             Zona 3          Zona 4{x
+{CVasallo        Soldado            Caballero       Comandante
+{wCamorrista     Mercenario         Noble           Señor de la Guerra
+{CCazador        Maestro de Armas   Campeón         Dios de la Guerra
+{wEscudero       Cuerpo de Elite
+
+
+{CS{colo se tendrá rango del pk si se es miembro de un {wClan{c, en el caso de
+abandorar un clan los puntos de Pk se perderán. {CL{cos jugadores {wRemort{c pasarán directamente al primer rango de la Zona 2. 
+{CE{cl rango de {wDios de la Guerra{c será el más alto galardón que puede conseguir un Pk, si un jugador llega a este rango y es mortal podrá pedir a los dioses el remort directo si así lo desea.{x
+~
+
+0 ABANDONAR GRABAR QUIT RENT SAVE~
+{CS{cintaxis:{w abandonar/quit
+{CS{cintaxis:{w grabar/save
+
+
+{CG{crabar (save), salva tu personaje y su equipo. 
+{CE{cl juego automáticamente graba cada 15 minutos.
+ {CA{cl teclear el comando {wgrabar{c, bloquearás el resto de los comandos durante 20 segundos. 
+{CU{csalo con prudencia para evitar que haya lag.
+
+
+{CA{clgunos objetos como las llaves no se podrán grabar.
+
+
+{CA{cbandonar (quit), comando para grabar y salir del juego. 
+{CC{cuando regreses al juego de nuevo, te encontrarás en la misma habitación.
+{CS{ci recién has terminado una pelea debes esperar que pase el efecto de la {w"adrenalina"
+{cpara poder abandonar el juego {w(ayuda adrenalina).
+{CA{cl abandonar el juego {w"SE SALVA" {cautomáticamente, luego no debes preocuparte.
+~
+
+0 ABRASAR FLAMESTRIKE~
+{CS{cintaxis:{w conjurar 'abrasar' <víctima>
+
+
+{CE{cste hechizo causa daño a la víctima elegida.{x
+~
+
+0 ABRIR CERRAR BLOQUEAR DESBLOQUEAR FORZAR OPEN CLOSE LOCK UNLOCK PICK~
+{CS{cintaxis:{w Abrir         <objeto|dirección>
+{CS{cintaxis:{w cerrar        <objeto|dirección>
+{CS{cintaxis:{w bloquear      <objeto|dirección>
+{CS{cintaxis:{w desbloquerar  <objeto|dirección>
+{CS{cintaxis:{w forzar        <objeto|dirección>
+
+
+{CA{cbrir y {CC{cerrar, abren y cierran un objeto o una puerta.
+
+
+{CB{cloquear y {CD{cesbloquear, sirven para abrir o cerrar un objeto o una puerta
+con {wLlave{c. {CD{cebes de tener la llave apropiada para poder hacerlo.
+
+
+{CF{corzar, sirve para abrir una cerradura sin tener la llave.{C P{cara que esta operación tenga éxito, debes practicar dicha habilidad.{x
+~
+
+0 AFECTADO AFFECTS AFFECT~
+{CC{con esta orden podrás conocer todos los hechizos que afectan a tu personaje.
+{CM{cientras seas nivel bajo solo verás el nombre del hechizo, cuando alcances determinado nivel serás capaz de conocer los efectos del hechizo,
+así como su duración.
+{CA{cl ocupar el comando {w"show"{c podrás ver tus affects en el score.{x
+~
+
+0 AFILAR~
+{CS{cintaxis:{w afilar <arma>
+
+
+{CH{cabilidad que permite {wafilar{c una arma para que haga más daño. {CP{cara poder usar esta habilidad se neceista estar sosteniendo una piedra 
+de afilar y el arma tiene que estar en el inventario. 
+{CS{cólo se puede usar en armas de filo.{x
+~
+
+-1 AFK~
+{CAFK {w(Away From Keyboard) 
+{CE{cste comando es interesante para situaciones en las que te tengas que ausentar 5 o 10 minutos, ya que todos los mensajes que te envíen se irán almacenando y podrás leerlos activando la opción {wREPRODUCIR{c.{x
+~
+
+1 ANTIAGRESION~
+Sintaxis: conjurar {cantiagresionx{x
+
+Este conjuro te rodea con un aura de calma que evita que te ataquen
+los mobs agresivos. Es un spell personal, así que no se puede conjurar
+sobre otro jugador.
+~
+
+0 APUNYALAR APUÑALAR~
+{CS{cintaxis:{w apunyalar <personaje o mob>
+
+
+{CL{cos astutos peleadores tienen esta mortífera habilidad para empezar un combate. 
+{CS{ci el oponente se encuentra al máximo de vida o está dormido, pueden intentar apuñalarle usando una daga.
+{CS{ci la {wapuñalada {ctiene éxito, empezarán el combate con uno, dos
+o hasta tres ataques (con acelerar) mucho más dañinos que cualquier otro
+tipo de ataque.{x
+~
+
+0 AREAS~
+
+{CS{cintaxis : {Wareas {c<argumento>
+
+{CC{comando que nos arroja un listado de las diferentes áreas de Petria, la ruta
+de como llegar, los niveles sugeridos para visitarla, su creador para Petria 
+y una pequeña ayuda de cómo visitar la zona. 
+
+{CS{ci añades un {wargumento{c, se realiza una búsqueda por si deseas informacion
+de un área específica. 
+{CE{cjemplo: {Wareas galaxia
+{w║ 20     ║ 30     ║ Doctor  ║ Galaxia            ║ 3s13ws2w2sws3wnw2n  ║{x|
+
+{CS{ci no sabes traducir esos garabatos que dicen 3s13w ... En ese orden sería 
+{w3 veces Sur
+13 veces oeste (west) 
+{CY{c así hasta completar la línea.
+
+{CQ{cue te diviertas explorando {GP{getria.{x
+
+
+~
+
+1 ARMA MAGICA~
+{YHechizo {WA{wrma Magica{c
+{c
+{CH{cechizo con el cual en cualquier momento se consigue un arma mágica vistiéndola
+automáticamente.{x
+{CE{cl arma dependiendo del nivel del jugador tendrá ciertas su daño y características
+mágicas, como ser flaming, frost, etc... {x
+{CC{con esta arma se podrán hacer todo tipo de decapitaciones de Quest de Pk.{x
+
+
+{CS{colo se consigue desbloqueando {WL{wogros de Pk{c.{x
+
+
+~
+
+0 ATADURAS~
+                                                                                
+{CH{cabilidad ofensiva de los Elementales que hace un daño moderado a su enemigo, consiguiendo tejer una atadura elemental que aprisiona a su víctima, impidiendo moverse libremente y afectando directamente sobre los golpes de especialista de las direrentes armas.{x
+
+
+~
+
+0 ATAQUE Y DEFENSA CENTAURO~
+{CL{cos Centauros aprovechan su envergadura y sus cuatro patas para alzarse sobre
+sus patas traseras y usar las delanteras para atacar o defenderse.{x
+
+
+{WD{wefensa Centauro{c - La capacidad de poder parar golpes con las patas delanteras,
+ha de estar alzado en esta posición, tiene una bonificación considerable en destreza
+y disminuye un poco en su fuerza.{x
+
+
+{WA{wtaque Centauro{c - Los centauros en esta posición son capaces de responder a un
+golpe recibido lanzando una Coz, en esta posición tiene una bonificación considerable{x
+{cde fuerza y pierden poco de destreza.{x
+
+
+{CE{cstas habilidades son excluyentes, o sea, no se puede usar a la vez, y 
+solo se pueden usar en medio de un combate.{x
+
+
+~
+
+0 ATERRIZAR~
+{CC{cualquier personaje que esté volando, podrá aterrizar y posarse en el suelo con el comando {wAterrizar{c.{x
+~
+
+-1 AUTO AUTOLISTA AUTOTITULO AUTOLOOT AUTOGOLD AUTOSAC AUTOEXIT AUTOASSIST AUTOSPLIT AUTODANYO~
+{CC{cOMANDOS AUTOMATICOS
+{CP{cetria dispone de unos comandos con los cuales ciertas acciones se realizarán de forma automática sin que te preocupes de nada.
+
+
+{CA{cUTOLISTA      (autolist) : {cenumera todas las acciones automáticas.
+{CA{cUTOROBO       (autoloot) : {wrecoge todo el equipo de mobs muertos.
+{CA{cUTOORO        (autogold) : {crecoge todas las monedas que tenga un cadáver.
+{CA{cUTOSACRIFICIO (autosac)  : {wsacrifica todos los cadáveres de mobs
+                              (si el autorobo esta activado, solo afectara a 
+                                cadaveres sin equipo)
+{CA{cUTOSALIDAS    (autoexit) : {cmuestra todas las salidas posibles.
+{CA{cUTOREPARTO    (autosplit): {wreparte entre los miembros del grupo las ganancias
+                            despues del combate.
+{CA{cUTOASISTENCIA (autoassit): {cautomaticamente te incorporas a la lucha en cuanto
+                            lo hace alguien del grupo.
+{CA{cUTOTITULO                : {wsi tienes desactivada esta opción, conservarás el
+                            mismo título al subir de nivel.
+{CA{cUTODANYO                 : {cveras el daño realizado en combate. 
+(Debe ser nivel 25 o mayor)
+
+
+{CT{cecleando el comando, activarás la opción. 
+{CS{ci quieres desactivarla, teclea el comando de nuevo.{x
+~
+
+0 AYUDA HELP~
+{CS{cintaxis:{w ayuda
+{CS{cintaxis:{w ayuda <palabra>
+
+
+{CA{cyuda te muestra la lista de comandos usuales de juego.
+
+
+{CA{cyuda <palabra> te muestra toda la información disponible acerca
+de la palabra que has indicado. {CL{ca palabra puede ser un comando,
+un hechizo, una habilidad, etc.{x
+~
+
+-1 BANCO BANK~
+{y(recall 4s,e)
+{CS{ce encuentra al este del vertedero de Midgaard {c, te ayuda a cuidar 
+tu oro sin temor a que te lo roben y sin cobrarte intereses.
+
+{CE{cl Banco de Midgaard funciona de la siguiente forma, una vez llegado a
+ {w"La entrada del Banco"{c puedes usar los siguientes comandos:
+
+
+{CP{cara {Rguardar{c tu dinero pon:{w   INGRESAR <cantidad de monedas>
+{CP{cara {Rdisponer{c de tu dinero:{w   REINTEGRAR <cantidad de monedas>
+{CP{cara {Rcomprobar{c a cuanto ascienden tus ahorros:{w SALDO{x 
+~
+
+0 BEBER COMER LLENAR VERTER DRINK EAT FILL POUR~
+{CS{cintaxis:{w beber  <objeto>
+{CS{cintaxis:{w comer  <objeto>
+{CS{cintaxis:{w llenar <objeto>
+{CS{cintaxis:{w verter <objeto> fuera
+{CS{cintaxis:{w verter <objeto> <objeto>
+{CS{cintaxis:{w verter <objeto> <caracter>
+
+
+{CS{ci tienes {wsed{c, pon {wBeber{c algo.
+{CQ{cue tienes {whambre??{c pues pon {wCOMER{c algo.
+
+
+{CL{clenar sirve para llenar un contenedor con agua.
+{CV{certer sirve para trasvasar líquido de un contenedor a otro.
+
+
+{CD{cebes preocuparte de {wcomer {cy {wbeber{c periódicamente, especialmente si te aparecen mensajes en la pantalla avisándote, ya que si no lo haces te
+disminuirá tu salud, movimiento y mana, temporalmente.{C A{c pesar de esto, en ningún momento llegarás a morir por no comer o beber.{x
+~
+
+-1 BEEP~
+{CS{cintaxis: {wbeep <nombre jugador>
+{CC{comando que envía un mensaje sonoro a un jugador, de esta forma lograras llamar su atención si está distraído. 
+{CS{ci envías la orden sin argumento la activaras/desactivaras.{x
+~
+
+0 BENDECIR BLESS~
+{CS{cintaxis:{w conjurar bendecir <personaje>
+{CS{cintaxis:{w conjurar bendecir <objeto>
+
+
+{CE{cste hechizo se puede emplear tanto con personajes como con objetos.
+{CC{conferirá una mayor resistencia en combate, y te ayudará a no fallar
+en algunos hechizos.{x
+~
+
+0 BONDAD~
+
+{CG{crupo de hechizos exclusivo de los {Wpaladines{c de {GPetria{c. 
+{CC{cuando adquieres este grupo, adquieres los siguientes {Wspells{c:
+
+{CM{cana              >>> Recuperar energía para conjurar hechizos a cambio de movimiento.               
+{CE{cscudo de fe      >>> Convierte parte del daño recibido, en energía que golpea al enemigo.     
+{CR{cayo de sinceridad>>> Ofrece un ataque poderoso contra enemigos malignos. 
+
+
+~
+
+-1 BREVE BRIEF COMPACT~
+{CT{cecleando la palabra {wBREVE {cconseguirás que el texto aparezca de
+forma más compacta, ajustándose a los márgenes de tu monitor y no verás las descripciones
+de las habitaciones.
+{CP{cara desactivar esta opción no tienes más que volver a escribir la palabra
+{wbreve de nuevo.{x
+~
+
+0 BUG TYPO~
+{CS{cintaxis:{w bug  <fallo>
+{CS{cintaxis:{w idea <mensaje>
+{CS{cintaxis:{w typo <fallo>
+
+
+{CE{cstos comandos grabarán tu mensaje en un fichero al que posteriormente
+tendrán acceso los implementadores.
+{CS{ci ves algún fallo del programa, hazlo saber a algún dios o solo escribe
+{wbug <fallo>{c y enter, este no funciona como las notas en que debes poner
+el asunto ni destinatario (igual pasa con typo).
+{CS{ci se te ocurre alguna idea para poner en el mud y así mejorarlo, pon 
+{widea <mensaje>{c (esta si necesita enviarse igual que las notas {w"ayuda nota"){c.
+{CS{ci encuentras alguna falta de ortografía o redacción en algún lugar u objeto del mud, pon {wtypo <fallo> y de esa manera será corregida con la mayor 
+brevedad posible.{x
+~
+
+0 BURBUJA~
+                                                                                
+{CH{cabilidad de los elementales para crear una burbuja y aislarse con su rival.{x
+
+
+{CS{colo se romperá la burbuja y se podrá salir de ella cuando uno de los dos muera.{x
+{CL{ca burbuja no tendrá efecto si la víctima está fuera de los rangos de siete
+niveles por encima o tres niveles por debajo.{x
+
+
+~
+
+0 CAMBIAR~
+{CS{cintaxis:{w cambiar <objeto> corta       <descripción que se quiere poner>
+          cambiar <objeto> larga       <descripción que se quiere poner>
+          cambiar <objeto> descripción <descripción que se quiere poner>
+                                                                                
+{CC{con este comando del {wHerrero{c podrás cambiar el nombre de un {wobjeto{c, ya sea con el comando {wcambiar corta{c, en donde modificaras el nombre del objeto que se ve con el comando equipo (o al mirar a un personaje), con el comando {wcambiar larga, {cen donde modificaras la descripción que se ve cuando miras el objeto, con el comando {wcambiar descripcion{c cambiaras ambas descripciones de una vez.
+{CD{cebes tener en cuenta que cambiar corta o larga tienen un coste de 100.000 coins
+de oro, y el cambiar descripción costará 150.000 coins de oro.{x
+~
+
+-1 CLANES CLAN~
+{CU{cn {wclan{c es un conjunto de jugadores, en favor de una causa común. 
+{CC{cada clan tiene sus propias leyes y reglas.
+{CS{colamente los integrantes de un clan pueden matar a otros jugadores.
+{CP{cara ser miembro de un clan debes de ser nivel 10 o superior.
+{CC{comandos a disposición de los clanes:
+ {wAFILIAR <clan>: con este comando el jugador expresa su deseo de
+                   entrar en el clan seleccionado. Solo debes pedir
+				   a alguien de ese clan que te {CReclute
+ {cRECLUTAR: para alistar jugadores al clan. 
+ {wASCENDER: para subir de nivel dentro del clan. 
+ {cDEGRADAR: para castigar a los jugadores poco fieles. 
+ {wEXPULSAR: para echar fuera del clan a miembros mal vistos. 
+ {cCLAN: este es el canal de comunicación propio. 
+ {wCQUIEN: comando que permite ver qué miembros del clan están en línea
+ {cCREGRESAR: para ir a la habitación de regreso de cada clan.
+ {wCDONAR: para donar equipo al clan, cuidado no es gratis :)
+ {cRELEVAR: para que un líder de clan sea sustituido.
+
+{GLEYES DE LOS CLANES:{c
+{w1.-{cSi un jugador no quiere ingresar en un clan, se le debe dejar en paz.
+
+{w2.- {cEl estar en un clan es libre, si un jugador quiere abandonarlo hay que dejarle ir.
+
+{w3.- {cEl dejarse matar para dar puntos de exp. a otro jugador significará el borrado automático de ambos jugadores, del que mata y del que se deja matar.
+
+{w4.- {cAntes de ingresar hay que pensarlo bien, si después se reciben quejas por parte de algún jugador, la decisión que tomaremos será sacarlo del clan.
+
+{w5.- {cHay reglas importantes que seguir para hacer player killing, trata de usar tus personajes para matar y robar usando solo mecánicas del mud.
+
+No explotes bugs para destruir la diversión de los demás. Recuerda que todo queda grabado en el juego y que este tipo de castigos se pueden evitar, no uses objetos como pergaminos para molestar a los enemigos fuera de rango.
+
+Recuerda que la interpretación de las reglas es hecha entre personas, solicita revisión de tu caso a otros implementores, pero con respeto, solo estamos tratando de cumplir con un trabajo.
+
+Evita ser castigado solo por estar buscando los límites del reglamento. “No hagas cosas malas que parezcan buenas”, decía mi abuela.
+
+{w6.- {cPregunta en tu clan si hay algún reglamento interno, por ejemplo, si hay alguna alianza o acuerdo.
+
+{w7.- {cLos clanes tienen sus canales propios para evitar molestar a los demás.
+Berrear y canal PK, recuerda que puedes insultar a alguien, siempre y cuando los insultos no sean homofóbicos, racistas o que incluyan a familiares o asuntos personales.
+
+{w8.- {cNo amenazas externas al juego, no exponer datos personales del jugador referido. Esta última podria suponer el no volver acceder al mud.
+
+{w9.- {cPvP es un tema muy amplio, en resumidas cuentas, si tu haces acciones con dos o mas personajes contra un mismo personaje, es valido mientras lo hagas con uno solo dentro del mud, es decir, hayas abandonado con otro previamente. 
+Por ejemplo, summonear victima, abandonar, entrar con un personaje ladron y robar a la victima, todo esto ya deberia haber dado tiempo a la victima a reaccionar a tu ataque. 
+Esto no se puede hacer contra mobs. Los mobs no tienen como defenderse ante estas situaciones. 
+      
+Intenta ser un jugador modelo, sigue las reglas, sé cordial, recuerda que todos venimos a divertirnos y pasar un rato entretenido.
+
+Todos somos jugadores no importa si es tu rival de clan, siempre puedes echar una mano, sobre todo si son nuevos jugadores.
+
+{CP{cara información sobre cada clan, teclea {yAyuda <nombre del clan>
+{x
+~
+
+0 COCEAR~
+{CS{cintaxis:{w cocear <víctima>
+
+
+{CH{cabilidad de ataque muy parecido a la patada normal, pero que hace mayor daño.
+{CE{cs exclusiva de los {wcentauros{c, y a medida que van subiendo de nivel podran pegar más {wcoces{c.{x
+{CL{cas coces pueden ser tan poderosas llegando a producir un aturdimiento a la víctima.{x
+
+
+~
+
+1 CODLOGROS~
+{CT{cabla de Codigos / Puntos Familia+QuestPk para desbloquear Logros:{x
+{w10PDF  {x- {c1.000 pdf +  3 qPk{x
+{w20PDF  {x- {c1.000 pdf +  3 qPk{x
+{w30PDF  {x- {c1.500 pdf +  5 qPk{x
+{w40PDF  {x- {c1.500 pdf +  5 qPk{x
+{w50PDF  {x- {c3.000 pdf +  7 qPk{x
+{w75PDF  {x- {c3.000 pdf +  7 qPk{x
+{w100PDF {x- {c3.000 pdf + 10 QPk{x
+{wSOH    {x- {c5.000 pdf + 15 QPk{x
+{w5MS    {x- {c1.000 pdf +  3 qPk{x
+{w10MS   {x- {c1.500 pdf +  5 qPk{x
+{w25MS   {x- {c3.000 pdf +  7 qPk{x
+{w2PN    {x- {c3.000 pdf + 10 qPk{x
+{w5PC    {x- {c1.000 pdf +  3 qPk{x
+{w10PC   {x- {c1.500 pdf +  5 qPk{x
+{w15PC   {x- {c3.000 pdf +  7 qPk{x
+{w25PC   {x- {c3.000 pdf + 10 qPk{x
+{wSEA    {x- {c5.000 pdf + 15 qPk{x
+{wSAM    {x- {c5.000 pdf + 15 qPk{x
+{w5SM    {x- {c1.500 pdf +  5 qPk{x
+{w10SM   {x- {c3.000 pdf +  7 qPk{x
+{w25SM   {x- {c3.000 pdf + 10 qPk{x
+{w1PQC   {x- {c5.000 pdf + 10 qPk{x
+{w1MV    {x- {c1.500 pdf +  5 qPk{x
+{w1MA    {x- {c3.000 pdf +  7 qPk{x
+{w1HP    {x- {c3.000 pdf + 10 qPk{x
+{wSLE    {x- {c5.000 pdf + 15 qPk{x  
+~
+
+0 COFRADIA~
+{CL{cas cofradías son los lugares físicos en donde se agrupan los personajes de tu misma profesión.
+{CA{chí es donde debes ir para {wentrenar{c y {wpracticar{c tus habilidades y 
+hechizos que tienes, también es ese el lugar para poder hacer un {wgain{c y 
+canjear nuevas técnicas para el juego.{x
+~
+
+-1 COLABORACIONES COLABORADORES COLABORACION COLABORACIÓN~
+.
+                     {y   PANEL DE HONOR{w
+**************************************************************
+PETRIA V0.1 se realizó con la colaboración desinteresada, pero
+imprescindible de... (por orden aleatorio  :) )
+   {cPorao, Insomnia, Moonchild, Darkfall, Nilstar, Kermel, Aspirino y Berk{w
+
+
+{WPETRIA V1.01  
+{wActualmente, estos dioses llevan a cabo la labor de mantener el mundo a flote. 
+Todos conectados por la nostalgia.
+
+{wCódigo: {CKiko(Knight), Susje y Kasbeel
+{wServer: {CKiko
+{wÁreas: {CDanreu
+{wCastigos: {CNimRod
+{wRevisión, balance:{C Sammer
+{wWeb: {CGalaxia, Trowa 
+{wDiseño: {CGalaxia, Trowa
+{wAyudas a Novatos: {CSammer, NimRod, Rob {x
+
+{w                 AGRADECIMIENTO ESPECIAL 
+{YHabitantes de {GPetria{w que al final son los que mantendrán vivo este mundo de fantasía, 
+incluído por supuesto con nuestro eterno agradecimiento:
+{C                   >>>>>{YTU{C<<<<<{x
+~
+
+-1 COLOR COLORES~
+{CC{con el comando {w"color"{c lograrás ver en tu pantalla todos los colores
+que están en Petria además del típico verde musgo que siempre ves...
+{CL{cos códigos de {Cc{Ro{Yl{Bo{Mr  {cson los siguientes:{x
+
+
+      b ------> {bAzul{x            B ------> {BAzul intenso{x
+      c ------> {cCyan{x            C ------> {CCyan intenso{x
+      g ------> {gVerde{x           G ------> {GVerde intenso{x
+      m ------> {mMagenta{x         M ------> {MMagenta intenso{x
+      o ------> {oNaranja{x         O ------> {ONaranjo intenso{x
+      r ------> {rRojo{x            R ------> {RRojo intenso{x
+      y ------> {yMarrón{x          Y ------> {YAmarillo{x
+      w ------> {wBlanco{x          W ------> {WBlanco intenso{x
+      D ------> {DGris{x            x ------> Fin de cadena
+
+
+Por ejemplo, "{{RHola {{Gque {{Ytal{{x" dara como resultado "{RHola {Gque {Ytal{x". Recuerda terminar siempre una cadena de color con el código {{x.
+~
+
+0 COMBOS~
+
+
+{WPunyetazo Igneo{c -> Punyetazo + Gancho + Swing + Derechazo. (aliento fogoso)
+
+
+{WPunyetazo Helado{c -> Punyetazo + Crochet + Swing * Derechazo (aliento helado)
+
+
+{WPunyo Envenenado{c -> Punyetazo + Gancho + Crochet + Derechazo (veneno)
+
+
+{WPunyo Electrico{c -> 2 Punyetazos + 2 Derechazos (shocking)
+
+
+{CO{ctros combos:{x
+Punyetazo + Gancho + Derechazo
+Punyetazo + Crochet + Derechazo
+Punyetazo + Swing + Derechazo
+Gancho + Swing + Crochet + Derechazo
+
+
+~
+
+0 COMPARAR COMPARE~
+{CS{cintaxis:{w comparar <objeto-1> <objeto-2>
+{CS{cintaxis:{w comparar <objeto>
+ 
+{CC{comparar, para comparar dos objetos del {winventario{c.{C S{ci estos son armas, entonces aparecerá un mensaje informándote cuál de las dos 
+armas hace más daño. 
+{CS{ci los dos objetos proporcionan protección, el mensaje te dirá
+cuál es más aconsejable de vestir.
+
+
+{CC{comparar <objeto>, establecerá una comparación entre un objeto de tu {winventario
+{cy el objeto que estés {wllevando{c en ese momento.{x
+ 
+{CÉ{cste comando no tiene en cuenta ninguna modificación especial que haya sufrido el objeto en cuestión.{x
+~
+
+0 COMPRAR LISTA VENDER VALORAR BUY LIST SELL VALUE~
+{CS{cintaxis:{w comprar <objeto>
+{CS{cintaxis:{w lista
+{CS{cintaxis:{w vender  <objeto>
+{CS{cintaxis:{w valorar <objeto>
+
+
+{CT{codos estos comandos sirven para desenvolverte con los vendedores de toda Petria
+
+
+{CC{comprar, sirve para adquirir cualquier objeto en las tiendas.
+{CA{cl poner {w"lista"{c aparecerán todos los objetos disponibles, si por ejemplo 
+hay dos espadas y quieres comprar la que aparece en segundo lugar debes escribir
+{w comprar 2.espada
+{CY{c si quieres comprar por ejemplo 5 espadas del segundo tipo, puedes escribir
+{w comprar 5*2.espada
+
+
+{CS{ci escribes {wlista <palabra>{c aparecerán únicamente los objetos que
+contengan esa palabra.
+
+
+{CV{cender, sirve para desprendernos de algún objeto a un módico precio.
+
+
+{CV{calorar, el tendero te informará sobre el precio de cualquier mercancía.
+{CC{con este comando al estar junto al herrero podrás {w"valorar"{c o saber cuanto te {pagará{c el herrero por un objeto probador.{x
+{CT{cen en cuenta que si tienes la habilidad de {w"regatear"{c te sera mucho mas
+económico todo, o te darán más plata por tus objetos en el herrero.{x
+~
+
+0 COMPUERTA~
+{CC{con este poderoso hechizo abrirás una puerta que te conducirá a cualquier
+otra criatura que tú indiques, se encuentre donde se encuentre (exceptuando
+habitaciones de dioses, privadas o de las que no se puede regresar).
+{CE{csta puerta te transportará tanto a ti como a tu mascota, pero no a los 
+miembros de tu grupo.
+{CN{co podrás aplicar este hechizo sobre personajes con los que tengas una 
+diferencia superior a tres niveles y te encontrarás con algunos personajes
+que son inmunes.
+{CS{ci perteneces a algún {wclan{c, solo los tus compañeros serán capaces de llegar a donde tú estás con este hechizo.
+
+
+{x
+~
+
+0 CONDADOS~
+{CS{con las áreas o partes del Mundo conocido de Petria que pueden ser conquistados por los diferentes Clanes.
+{CP{cara poder conquistar estos condados es necesario que los integrantes del clan maten muchos {w"mobs"{c, entre más maten más aumentará el porcentaje de conquista, si existe alguna pelea de {w"pk"{c se multiplicará hasta por 10 la posibilidad de conquista con relación a la matanza de mobs.
+{x
+{CA{cl {wconquistar{c un condado ganas permanente un 10% más de experiencia en todos las criaturas
+que mates en ese condado, rebaja automática del precio en todas las compras de objetos que realicen dentro el condado dominado.
+{CA{cl ser {Rexpulsado{c de un condado, los tenderos no permitirán que sea regateado el precio de los objetos que tienen a la venta, y se vera reducida considerablemente la efectividad de los hechizos de Compuerta,
+Nexus, Portal y Summon a los personajes y criaturas que estén dentro del Condado que han sido expulsados.
+{CP{cara mas ayuda ver {w"ayuda condes"{c.{x
+~
+
+0 CONGELAR~
+                                                                                
+{CU{cna de las habilidades más dañinas que poseen los elementales, ya que consiguen dejar a sus víctimas tiritando de frío, afectando al daño que hacen sus ataques físicos y su capacidad de poder lanzar más ataques por cada ronda de combate.{x
+
+
+{CS{ci el elemental está afectado por {WAturdir{c le costará mucho utilizar esta
+habilidad, al igual que si la víctima está afectada por {WPiel Demonica{c verá que tendrá una protección extra contra los efectos de la congelación.{x
+
+
+~
+
+0 CONJURAR CAST~
+{CS{cintaxis:{w conjurar <hechizo> <objetivo>
+               conjurar <hechizo>
+
+
+{CA{cntes de conjurar un hechizo debes haberlo practicado previamente. {CC{cuanto más lo practiques mayor será la probabilidad de éxito cuando lo utilices. {CE{cl conjurar hechizos disminuye tu mana, y a medida que
+aumentas de nivel, el mana que se gasta con un hechizo es menor (depende 
+el hechizo, es el mana que necesita).
+
+
+{CE{cl <objetivo> es opcional. {CM{cuchos hechizos que necesitan objetivo elegirán uno apropiado por defecto, especialmente durante la pelea, el cual será tu rival.
+
+
+{CE{cl nombre del hechizo debe ir entre apóstrofes siempre que esté formado
+por más de una palabra. 
+{CE{cjemplo:{w conjurar 'curar critico' GloriaAPerro{c.
+
+
+{CC{cuando lances un hechizo ofensivo, la víctima tendrá generalmente una 
+oportunidad de reducir o eliminar el efecto del hechizo.{x
+~
+
+0 CONSIDERAR CONSIDER~
+{CS{cintaxis:{w considerar <enemigo>
+
+
+{CC{considerar, te informa sobre las posibilidades, de matar al enemigo, con 
+las que cuentas.
+{CN{co será nada fácil enfrentarte a alguien con el que serias un 
+bonito cadáver adornando la calle...{x
+~
+
+10 CONSTRUCTOR~
+{CE{cl {wConstructor{c de los Clanes es el encargado de canalizar las peticiones de todos los clanes a la hora de ampliar sus dominios o mejorar alguna habitación. 
+{CE{ste mob se encuentra en la "Ciudad de los Clanes", y con unas órdenes y coordinación del {CInmortal{c encargado se concretarán estas peticiones. {CP{ara más información recurre
+a {wayuda construir{c.{x
+~
+
+10 CONSTRUIR~
+{CL{cas peticiones de mejoras y ampliación de los {wclanes{c se realizarán todas
+previa petición al {w"Constructor"{c que suele estar deambulando por la Ciudad de
+los Clanes.
+{CL{cas opciones que se pueden usar son:
+
+
+{CC{cONSTRUIR                               -> {CM{cuestra el estado de peticiones
+
+
+{CC{cONSTRUIR {wLISTA{c                         -> {CM{cuestra la {wlista{c de cosas que se pueden pedir.
+{CC{cONSTRUIR {wDETALLE{c                       -> {CM{cuestra más en {wdetalle{c de las cosas que se pueden pedir.
+{CC{cONSTRUIR {wNUEVA <tipo>{c                  -> {CP{cara nuevas {wpeticiones{c (solo el dirigente del Clan puede)
+{CC{cONSTRUIR {wBORRAR <referencia>{c           -> {CE{climina una petición (dirigente).
+{CC{cONSTRUIR {wACEPTAR <referencia> <clan>{c   -> {CS{ce acepta una petición {wNueva{c (solo un {Cimm{c puede aceptar), al aceptar una                                    peticion automáticamente actualiza el {wTesorero{c el valor de la petición.
+{CC{cONSTRUIR {wRECHAZAR <referencia> <clan>{c  -> {CS{ce {wrechaza{c una petición Nueva (solo un {Cimm{c puede rechazar).
+{CC{cONSTRUIR {wCOMPLETAR <referencia> <clan>{c -> {CS{ce da por {wcompletada{c la una petición {wAceptada{c, (solo {Cimm{c),  actualiza los costos de mantenimiento.{x
+~
+
+0 CONTRATAQUE~
+{CS{cintaxis:{w Es automático.
+
+
+{CH{cabilidad que permite parar algunos golpes y devolverlos haciendo parte
+del daño original.
+ {CE{s {wautomática{c, no hace falta teclear nada para que actue.{x
+~
+
+-1 COSTE TARIFA PRECIOS PRICES PRICE~
+{CP{cregúntale a los encargados de clanes para más datos....
+{x
+~
+
+1 CREPITAR~
+{YHechizo {WC{wrepitar{c
+{c
+{CG{cracias a este hechizo de fuego, se consigue calentar los objetos en su interior
+hasta hacerlos incandescentes, haciendo un ruido parecido al crepitar de las
+llamas.{x
+{CE{cl crepitar realiza un efecto negativo en ciertas características mágicas de los
+objetos, dando valores negativos por cada efecto mágico que tenga, cuanto más 
+magia tenga el equipo, más potente se vuelve el crepitar.{x
+{CL{ca magia de este hechizo es tan poderosa que consigue crepitar equipo que esta
+con antifuego o incluso si está protegido con escudo de hielo, haciéndose más
+poderoso si encuentra estos tipos de magia.{x
+
+
+{CS{colo está disponible para familias que lleguen al {WR{wango {WM{wetalurgico{c.{x
+
+
+~
+
+-1 CROCHET~
+{CS{cintaxis:{w crochet{x
+
+
+{CE{cl crochet solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un crochet dependerá tanto del conocimiento del cuerpo a
+cuerpo como de la propia habilidad.{x
+
+
+{CL{cos crochet entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre sí pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+0 DAMROLL HITROLL~
+{CH{citroll y {CD{camroll son dos multiplicadores. {CS{ce usan para calcular el daño que un personaje o mob hace a otro durante cada uno de los asaltos del combate. 
+{CE{cjemplo: {CS{ci tienes {wHitroll 15 {cy {wDamroll 10{c, podrás quitar "hasta" 150 puntos de vida de un  solo golpe a tu rival. {CE{cl total de daño seria un número aleatorio entre 0 y 150, y tambien influyen datos como los relativos a tus armas, tu fuerza, tu destreza, la protección del rival, etc?
+
+
+{CO{cbviamente, cuanto mayor sean estos valores, mayor daño se le hará al rival, así que procura tenerlos los más altos que puedas siempre. 
+{CE{cstos valores se ven con el comando {w"estado" {co {w"score" {ca partir de cierto nivel.{x
+~
+
+0 DEBILITAR WEAKEN~
+{CS{cintaxis:{w conjurar 'debilitar' <víctima>
+
+
+{CE{cste hechizo reduce la fuerza de la víctima en dos puntos.{x
+~
+
+1 DEFENSA RECIA~
+{YHechizo {WD{wefensa Recia{c
+{c
+{CC{con este hecho se consigue endurecer todos los músculos del cuerpo y se es 
+capaz de bloquear ciertos ataques muy dañinos.{x
+
+
+{CP{crotege contra: {wkui ken{c en un {w30%{x, {wempalar 50%{x, {wpunyaladas 80%{x y {wflechas 100%{x
+
+
+{CS{colo está disponible para familias que lleguen al {WR{wango {WH{widalgo{c.{x
+~
+
+0 DEJAR TIRAR DAR COGER PONER DROP GET GIVE PUT TAKE~
+{CSintaxis:{w dejar <objeto>
+{wSintaxis:{w tirar <cantidad> coins
+{CSintaxis:{w coger <objeto>
+{wSintaxis:{w coger <objeto> <contenedor>
+{CSintaxis:{w dar   <objeto> <personaje>
+{wSintaxis:{w dar   <cantidad> <coins u oro> <personaje>
+{CSintaxis:{w poner <objeto> <contenedor>
+
+
+{CT{cirar, sirve para arrojar un objeto, monedas, etc. al suelo.
+{CC{coger, sirve para conseguir un objeto del suelo o de algún contenedor como puede ser una bolsa, o incluso de un cuerpo (si hay más de 1 contenedor con el mismo nombre o mas de 1 cuerpo puedes poner {w"coger <objeto o todo> <2.contenedor o 2.cuerpo>".
+{CD{car, con este comando podrás facilitar objetos o lo que se te ocurra,
+a otro personaje. {YDar 100 oro Destructor{c Darás 100 monedas de oro a tu amigo el destructor. Tienes que estar en la misma habitación para poder 
+compartir tus objetos.
+{CP{coner, sirve para introducir un objeto en un contenedor.
+
+
+{CC{con los comandos {wTIRAR{c,{w COGER{c y{w PONER{c es posible expresar la orden de 
+la siguiente forma, ej: coger todo bolsa.{x
+~
+
+0 DELAY~
+{CE{cl {wdelay{c es la "demora" que deja cada habilidad, hechizo, el recitar pergaminos, hacer zap con varitas, etc.
+{CE{cste delay no te dejará efectuar ningún acto mientras dure, y la duración de este dependerá de cada habilidad y hechizo, aunque también puede ser reducido por algunas habilidades como es el caso de {wmaestría{c.{x 
+~
+
+-1 DERECHAZO~
+{CS{cintaxis:{w derechazo{x
+
+
+{CE{cl derechazo solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un derechazo dependerá tanto del conocimiento del cuerpo a
+cuerpo como de la propia habilidad.{x
+
+
+{CL{cos derechazos entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre sí pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+0 DESCANSAR DORMIR LEVANTARSE DESPERTAR REST SLEEP STAND WAKE~
+{CS{cintaxis:{w descansar
+{CS{cintaxis:{w dormir
+{CS{cintaxis:{w levantarse
+{CS{cintaxis:{w despertar
+
+
+{CE{cstos comandos varían tu situación. {CC{cuando descansas o duermes 
+recuperarás los puntos de vida, mana y movimiento de forma más
+rápida. {CS{cin embargo, serás más vulnerable ante cualquier ataque,
+incluso si estás durmiendo no podrás oír nada de lo que ocurre
+a tu alrededor.
+
+
+{CU{ctiliza los comandos {wLEVANTARSE {cy {wDESPERTAR {cpara volver a la posición original. 
+{CT{cambién puedes levantar a otros personajes.{x
+~
+
+0 DESCRIPCION DESCRIPTION DESC DESCRIPCIÓN~
+{CS{cintaxis:{w descripcion <texto>
+{CS{cintaxis:{w descripcion + <texto>
+{CS{cintaxis:{w descripcion - 
+
+
+{CE{cstablece la descripción larga de tu personaje (lo que aparece cuando te 
+miran o miras al resto). {CS{ci el texto de la descripción comienza con {w'+'{c, el texto será añadido al que ya tuvieses en tu descripción, luego puedes crear una descripcion de más de una línea. 
+{CP{cuedes borrar líneas usando {w"descripcion -"{c.{x
+~
+
+0 DESLUMBRAR BLINDNESS~
+{CS{cintaxis:{w conjurar deslumbrar <víctima>
+
+
+{CE{cste hechizo {wdeslumbra{c a la víctima dejándola ciega, el tiempo en
+que se demore en curarse depende del nivel que tengas, aunque se puede eliminar el efecto de este hechizo con otro, el {w"curar deslumbrar"{c.{x
+~
+
+-1 DIKU CREDITO CRÉDITO CREDITS CREADORES~
+.                    Idea Original, concepto y diseño:
+
+
+        {c  Katja Nyboe, Tom Madsen, Henrik Staerfeldt, Michael Seifert,               
+          y Sebastian Hammer               {x
+
+
+Programado por: {CDIKU{x -- Departamento de Ciencias de la Computacion
+                            de la Universidad de Copenague.
+
+
+{WPETRIA V0.1 {x
+                
+        Traduccion, optimizacion y depurado de areas:
+            Mariano Aznarez (Fray), Jordi Palet (Fryar).
+
+
+        Traduccion, programacion, optimizacion y depurado de codigo:
+         {c   Javier Torres F.(Petron), Mariano Aznarez (Fray). 
+{x
+
+        Traduccion, pagina web (original R.I.P.)y coordinacion:
+            Rafael Fernandez (Cactus), Arancha Fernanez (Gominola).
+{wGrandes creadores de contenido han desfilado por este gran e histórico mud.
+Con sus textos nos dieron vida, nos dieron mundos increíbles los
+cuales explorar y habitar. Personajes inolvidables los cuales
+algunos de ellos siguen con vida en sus respectivas areas o zonas
+del mundo
+
+
+Y la colaboración desinteresada de un excelente equipo de expertos
+mudderos... ESCRIBIR 'AYUDA COLABORACIÓN' PARA VER LA LISTA.
+
+
+~
+
+0 DISFRAZAR~
+{CS{cintaxis:{w disfrazar
+
+
+{CC{cuando un {wladron {co {wasesino{c posee un disfraz (lo lleva en su inventario), mediante esta habilidad puede disfrazarse de manera que cuando otros jugadores van andando a su alrededor no le ven a él, sino al disfraz. {CP{cor ejemplo, si te disfrazas de guardia de la ciudad en vez de:
+
+
+{wFulanito está aquí.
+
+
+{cUn jugador que haga un mirar vería:
+
+
+{wUn guardia de la ciudad patrulla por aquí.
+
+
+{CE{cl {wdisfraz {cse pierde cuando se lucha, se usa el comando {wvisible {co se abandona el juego.{x
+~
+
+0 DISTRACCION~
+{CS{cintaxis:{w conjurar 'distraccion' <víctima>
+
+
+{CE{cste hechizo hace que a la víctima le sea mas dificil concentrarse,
+reduciendo las posibilidades de que lanze un conjuro con exito.{x
+~
+
+0 DONDE WHERE~
+{CS{cintaxis:{w donde
+{CS{cintaxis:{w donde <personaje>
+
+
+{CD{conde sin ningún argumento te indica la situación de todos los jugadores
+visibles dentro del área en donde te encuentras.
+
+
+{CD{conde con algún argumento te indica la situación del personaje que has indicado, siempre que se encuentre dentro del área en donde estás,
+incluidos monstruos.{x
+~
+
+0 DORMIR SLEEP~
+{CS{cintaxis:{w conjurar 'dormir' <víctima>
+
+
+{CE{cste hechizo pone a dormir como un angelito a la víctima, con esto
+es más facil robarle y hacerle otro tipo de cosas *grin* :D.{x
+~
+
+0 DRAGON METAMORFO~
+{CR{caza metamorfo procedente del {wDraconiano.{x
+
+
+{CA{cfectado permanentemente por: {wgatovision, volar, escamas de dragon.{x
+{CR{cesistente a: {wweapon, fire, veneno, disease.{x
+{CV{culnerable a: {wpiercing, cold.{x
+{CH{cabilidades: {waporreo incesante, mordisco.{x
+
+
+{CL{cos mordiscos de un Dragón son temidos tanto por su daño (superior al de los 
+draconianos) como por el veneno que consigue aplicar a la víctima.{x
+{CL{cos dragones siempre están cubiertos por una gruesa capa de escamas que al ser
+golpeadas por un arma salen disparadas a su agresor dañándole gravemente.{x
+
+
+~
+
+0 ELEMENTAL AGUA~
+{CL{cos elementales de agua son los que están especializados en el elemento de Agua, y su fuerza reside en ella.{x
+{CA{cl hacerse elemental de agua, gana una bonificación de +2 en elemento de Agua, pero pierde -1 en el elemento de Fuego.{x
+
+
+{CA{ctaque: las habilidades avanzadas son más poderosa contra elementales de Tierra (ganando daño * 2) y menos poderosa contra elementales de Aire (pierde daño /2).{x
+{CD{cefensas: las defensas contra habilidades avanzadas de los elementales de Agua son especialmente fuertes contra elementales de Fuego (reduciendo el daño al /2) pero muy débiles contra elementales de Aire (daño *2){x
+
+
+{CL{cas habilidades avanzadas de este tipo de elemental son:{x
+        {C-{w Lluvia Ácida{c (necesita un mínimo de 6 puntos de agua para que actue).{x
+                {c(daño/2 contra elemental de agua y daño*2 contra aire){x
+        {C-{w Marea del Océano{c (mínimo de 19 puntos de agua){x
+                {c(daño/2 contra agua y daño*2 contra aire){x
+
+
+{CO{ctras habilidades combinadas con otros elementos son:{x
+        {C-{w Barro negro{c (mínimo 10 de agua y 7 de tierra).{x
+                {c(daño/2 contra agua y daño*2 contra aire){x
+        {C-{w Ventisca{c (19 agua y 14 aire){x
+                {c(daño/2 contra agua y daño*2 contra aire){x
+        {C-{w Gaiser{c (14 fuego y 11 agua).{x
+                {c(daño/2 contra agua y daño*2 contra aire){x
+
+
+{CT{cienen la habilidad especial de sobrevivir sin problemas en aguas profundas.{x
+
+
+{CS{cus magias son encaminadas a la curación y regeneración, pudiendo tener tres grupos de hechizos:{x
+        {wAguas termales{c
+         (curar veneno, curar deslumbrar, curar enfermo, curar debilitar y curar mute)
+        {wEnergia vital{c
+         (clarividencia, curar critico, eliminar maldecir y sanar)
+        {wOndas Marinas{c
+         (crear fuente, summon, cancelación, curar aliento y  refrescar)
+{x
+~
+
+0 ELEMENTAL AIRE~
+{CL{cos elementales de aire son los que están especializados en el elemento de Aire, y su fuerza reside en ella.{x
+{CA{cl hacerse elemental de aire, gana una bonificación de +2 en elemento de aire pero pierde -1 en el elemento de tierra.{x
+
+
+{CA{ctaque: las habilidades avanzadas son más poderosa contra elementales de Agua (ganando daño * 2) y menos poderosa contra elementales de Fuego (pierde daño /2).{x
+{CD{cefensas: las defensas contra habilidades avanzadas de los elementales de Agua son especialmente fuertes contra elementales de Agua (reduciendo el daño al /2) pero muy débiles contra elementales de Fuego (daño *2){x
+
+
+{CL{cas habilidades avanzadas de este tipo de elemental son:{x
+        {C-{w Molino de Viento{c (necesita un mínimo de 4 puntos de aire para que actúe).{x
+                {c(daño/2 contra elemental de fuego y daño*2 contra agua){x
+        {C-{w Tundra{c (mínimo de 16 puntos de aire){x
+                {c(daño/2 contra fuego y daño*2 contra agua){x
+
+
+{CO{ctras habilidades combinadas con otros elementos son:{x
+        {C-{w Tormenta de Arena{c (mínimo 14 de aire y 11 de tierra).{x
+        {C-{w Cono de Gas{c (10 fuego y 7 aire){x
+        {C-{w Ventisca{c (19 agua y 14 aire).{x
+
+
+{CT{cienen la habilidad especial de {r(null){c.x
+
+
+{CD{cel aire recogen su fuerza y la encaminan para debilitar a sus víctimas, teniendo una gran variedad de hechizos malditos con lo que dejan a sus víctimas debilitadas para darles el golpe mortal, sus grupos de magias son:{x
+        {wVientos alíseos{c
+         (volar, traspasar, deslumbrar, aliento helado)
+        {wTormenta negra{c
+         (buen aura, veneno, plaga, paralizar, distraccion)
+        {wAires marchitos{c
+         (maldecir, relenti, debilitar, aliento gaseoso.
+{x
+~
+
+0 ELEMENTAL AVANZADO~
+
+
+{CH{cabilidades avanzadas.{x {CS{ce consiguen especializándose en un elemento en particular. Con el comando {welemental <agua|fuego|aire|tierra>{c y se precisa tener un mínimo de elemento para que la habilidad funcione como lo tienes planeado.
+{x
+{CL{cista de habilidades avanzadas de menor poder a mayor poder:{x
+        {wLluvia ácida - Llamarada - Molino de viento - Puño de granito{x
+        {wBarro negro - Cono de gas{x {c(combinados 2 elementos){x
+        {wGaiser - Tormenta de arena{x {c(combinados 2 elementos){x
+        {wVentisca - Magma{x {c(combinados 2 elementos){x
+        {wMarea del océano - Fusión - Tundra - Movimiento sísmico{x
+
+
+{CG{crupos de hechizos que se puede conseguir al especializarse en un elemento:{{x
+        {cElemental Agua   - {wAguas termales{c,  {wEnergía vital{c y {wOndas Marinas{x
+        {cElemental Fuego  - {wCaminos de fuego{c y {wPirognomia{c
+        {cElemental Aire   - {wVientos aliseos{c, {wTormenta negra{c y {wAires marchitos{c
+        {cElemental Tierra - {wCorteza terrestre{c, {wCorazas{c y {wTierra santa{c
+
+
+{CH{cechizos parte del grupo de magia {CElementales.{x
+        
+        {wEscudo de Hielo{c - Aplica protección a todo el inventario a la vez contra el fuego.{x
+        {wMarchitar{c       - Afecta a la víctima en determinadas partes del cuerpo dejándole inutilizado en esa zona.
+{x
+
+
+~
+
+0 ELEMENTAL BASICO~
+
+
+{CP{crofesión remort, que en su creación solo podrá acceder a un grupo limitado de habilidades y hasta que no se especializa en uno de los elementos (agua, fuego, aire y tierra) podrán obtener más habilidades y magias referidas a cada elemento.
+
+
+{CH{cabilidades básicas que debe de tener cualquier elemental son:x
+{wRevertir{c, {wIntimidar{c, {wSuccionar{c, {wAtaduras{c, {wSofocar Ira{c, {wTorpeza{c, {wSortilegio{c, {wBurbuja{c, {wCalmar Impetu{c, {wCongelar{c y {wViaje{x.
+
+
+~
+
+0 ELEMENTAL FUEGO~
+{CL{cos elementales de fuego son los que estan especializados en el elemento de fuego, y su fuerza reside en ella.{x
+{CA{cl hacerse elemental de fuego, gana una bonificación de +2 en elemento de fuego, pero pierde -1 en el elemento de agua.{x
+
+
+{CA{ctaque: son bastante polivalentes con daños potenciados contra elementales de aire y fuego dependiendo de la habilidad que se use.{x
+{CD{cefensas: son especialmente vulnerables a los ataques de los elementales de tierra y con buenas defensas a los ataques de elementales de aire.{x
+
+
+{CL{cas habilidades avanzadas de este tipo de elemental son:{x
+        {C-{w Llamarada{c (necesita un mínimo de 6 puntos de fuego para que actue).{x
+                {c(daño/2 contra elemental de tierra y daño*2 contra aire){x
+        {C-{w Fusion{c (mínimo de 19 puntos de fuego){x
+                {c(daño/2 contra tierra y daño*2 contra aire){x
+
+
+{CO{ctras habilidades combinadas con otros elementos son:{x
+        {C-{w Cono de Gas{c (mínimo 10 de fuego y 7 de aire).{x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+        {C-{w Gaiser{c (14 fuego y 11 agua){x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+        {C-{w Magma{c (19 tierra y 14 fuego).{x
+                {c(daño/2 contra tierra y daño*2 contra aire){x
+
+
+{CT{cienen la habilidad especial de regenerar el movimiento con el fuego.{x
+
+
+{CL{ca magia de este tipo de Elementales residen en el fuego, siendo los mas agresivos y letales, pero con limitadas capacidades para la defensa, los grupos de hechizos que pueden tener son:{x
+        {wCaminos de fuego{c
+         (antifuego, delirar, metal rojo, bendecir y acelerar)
+        {wPirognomia{c
+         (pira, general purpose, abrasar, high explosive, demonfuego y aliento fogoso)
+{x
+~
+
+0 ELEMENTAL TIERRA~
+{CL{cos elementales de tierra son los que están especializados en el elemento de Tierra, y su fuerza reside en ella.{x
+{CA{cl hacerse elemental de tierra, gana una bonificación de +2 en elemento de Tierra, pero pierde -1 en el elemento de Aire.{x
+
+
+{CA{ctaque: las habilidades avanzadas son más poderosa contra elementales de Fuego (ganando daño * 2) y menos poderosa contra elementales de Agua (pierde daño /2).{x
+{CD{cefensas: las defensas contra habilidades avanzadas de los elementales de Tierra son especialmente fuertes contra elementales de Fuego (reduciendo el daño al /2) pero muy débiles contra elementales de Agua (daño *2){x
+
+
+{CL{cas habilidades avanzadas de este tipo de elemental son:{x
+        {C-{w Puño de Granito{c (necesita un mínimo de 6 puntos de tierra para que actúe).{x
+                {c(daño/2 contra elemental de agua y daño*2 contra fuego){x
+        {C-{w Movimiento Sísmico{c (mínimo de 19 puntos de tierra){x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+
+
+{CO{ctras habilidades combinadas con otros elementos son:{x
+        {C-{w Barro negro{c (mínimo 10 de tierra y 7 de tierra).{x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+        {C-{w Magma{c (19 tierra y 14 fuego){x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+        {C-{w Tormenta de Arena{c (14 aire y 11 tierra).{x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+
+
+{CT{cienen la ventaja sobre el resto de elementales al necesitar menos puntos de elemento de aire en las dos habilidades avanzadas propias de este elemento.{x
+
+
+{CU{cn Elemental de Tierra siempre intentará usar la protección al ataque directo, juntando para sí todas las protecciones que puede extraer de la tierra, los grupos de magias son:{c
+        {wCorteza terrestre{c
+         (Curar critico, compuerta, fuerza colosal, terremoto)
+        {wCorazas{c
+         (antifuego, protección, protección infernal, escudo y piel de piedra)
+        {wTierra santa{c
+         (Protección divina, mente fuerte, palabras de regresar, refrescar y santuario)
+{x
+~
+
+0 EMBOSCAR~
+{CS{cintaxis:{w automática al apuñalar
+{CS{cintaxis:{w automática al empalar
+
+
+{CL{ca habilidad de {wemboscar{c permite a un ladrón o un asesino {Rapunyalar{c o {Rempalar{c a su víctima no solo cuando se encuentra al máximo de vida, sino también mientras se encuentre a mas de 3/4 de su vida.{x
+~
+
+0 EMPALAR~
+{CS{cintaxis:{w empalar <personaje o mob>
+
+
+{CS{colo los más avezados luchadores tienen esta potente habilidad para empezar un combate.
+{CS{ci el oponente se encuentra al máximo de vida o está dormida, pueden intentar empalar con una lanza, si se combina con emboscar no hará falta que este al máximo de vida.
+{CP{cara poder empalar hace falta coger carrerilla con lo que no se puede hacer desde la misma habitación y no irse más lejos de las habitaciones contiguas.{c
+{CE{csta habilidad solo se puede conseguir haciendo un quest Familia, y enseñar ({yfamilia aprender{c) a cualquiera de los miembros de la casa que cumplan con sus requisitos.{x
+~
+
+0 ENTRENAR TRAIN~
+{CS{cintaxis:{w entrenar <fue int sab des con vid mana>
+
+
+{CE{cntrenar, incrementa tus atributos. 
+{CC{cuando comienza el juego, tu personaje posee unos atributos estándar que son debidos a su {wclase{c y a las sesiones de entrenamiento iniciales. {CE{cs posible ir incrementándolos en los lugares que hay específicos para este fin (en tu cofradía).
+{CM{cejorar uno de tus atributos te cuesta una sesión de entrenamiento,
+y {waumentar la vida o mana en 10 cuesta una sesión.
+{CC{cada vez que subes de nivel recibes una sesión más.
+
+
+{CL{cas mejores alternativas a la hora de entrenar al empezar, son
+{wsabiduria {cy {wconstitución. 
+{CE{cntrenando {wCON{c te proporcionará más puntos de salud cada vez que subas de nivel, con {wSAB{c lograras más prácticas por nivel.
+{CT{cu personaje será más poderoso si entrenas {wSAB {cy {wCON{c hasta 18
+por lo menos, antes de entrenar cualquier otro atributo, aunque claro esta
+esta es solo una opción para principiantes, luego tú verás que te conviene más :D{x
+~
+
+-1 ENUMERAR USUARIOS COUNT~
+{CM{cuestra el número de jugadores que hay en el mud (los que puedes ver),
+también indica el número más alto que ha habido durante el día, si es que
+es mayor al actual.{x
+~
+
+0 EQUIPMIN OUTFIT~
+{CU{csando este comando milagroso y si eres nivel 5 o menos, conseguirás
+de nuevo un equipo (banda, arma, casco, escudo y chaleco)como cortesía
+de los Dioses del juego.{x
+~
+
+0 EQUIPO INVENTARIO EQUIPMENT INVENTORY~
+{CS{cintaxis:{w equipo
+{CS{cintaxis:{w inventario
+
+
+{CE{cquipo, muestra todo el equipo que llevas puesto.
+{CI{cnventario, muestra todas las cosas que vas conservando.{x
+~
+
+0 ESCAMAS DE DRAGON~
+Hechizo {WE{wscamas de Dragon{c
+{c
+Los draconianos en edad adulta recubren su cuerpo en escamas 
+que al ser golpeadas con algún arma puede causar rebote
+al atacante proporcionándole un daño adicional.
+El hechizo proporciona una bonificación de +2 a la fuerza pero -1 a la destreza.
+{x
+
+
+{CS{colo disponible con Rango Dragón de las Familias.{x
+{CE{cn rango de familia Dragón, se dará automáticamente disponibles del hechizo.{x
+~
+
+0 ESCUDO 'PIEL DE PIEDRA' SHIELD 'STONE SKIN'~
+{CS{cintaxis:{w conjurar 'escudo'
+{CS{cintaxis:{w conjurar 'piel de piedra'
+
+
+{CE{cscudo, proporciona 20 puntos de proteccion.
+
+
+{CP{ciel de piedra, proporciona 40 puntos de proteccion.{x
+~
+
+1 ESCUDO HIELO~
+{YHechizo {WE{wscudo de hielo{c
+{c
+{CH{cechizo con el cual se consigue proteger todo el equipo que llevas{x
+
+
+{CS{colo se consigue con {WQ{wuest especiales de Familia{c.{x
+
+
+~
+
+0 ESTADO COMANDOS HORA TIEMPO COMMANDS REPORT SCORE TIME~
+{CS{cintaxis:{w comandos
+{CS{cintaxis:{w reportar
+{CS{cintaxis:{w estado
+{CS{cintaxis:{w hora
+{CS{cintaxis:{w tiempo
+
+{CC{comandos, muestra la lista de comandos disponibles.
+
+{CR{ceportar, muestra tus actuales estadísticas e informa de las mismas a los demas.
+
+{CE{cstado {w(score){c, te muestra a ti únicamente y de forma más detallada tus estadísticas.
+
+{CH{cora {w(time){c, muestra la hora que es en el juego, así como la hora real. 
+ 
+{CT{ciempo {w(wheater){c, muestra el tiempo que hace por Petria.{x
+~
+
+0 EXAMINAR EXAMINE LOOK MIRAR~
+{CS{cintaxis:{w mirar
+{CS{cintaxis:{w mirar    <objeto>
+{CS{cintaxis:{w mirar    <personaje>
+{CS{cintaxis:{w mirar    <dirección>
+{CS{cintaxis:{w mirar    <palabra clave>
+{CS{cintaxis:{w mirar en <contenedor>
+{CS{cintaxis:{w mirar en <cuerpo>
+{CS{cintaxis:{w examinar <contenedor>
+{CS{cintaxis:{w examinar <cuerpo>
+
+
+{CM{cirar, para ver algo concreto que te interese.
+
+
+{CE{cxaminar, para investigar lo que contiene un objeto.{x
+~
+
+0 EXPERIENCIA NIVEL EXPERIENCE LEVEL XP~
+{CA{c medida que vas ganando experiencia vas siendo más poderoso. {CN{cecesitas una cantidad concreta para subir de nivel y esta depende de tus puntos de creación.
+
+
+{CG{canarás experiencia:
+
+
+    {wformando parte de un grupo y matando monstruos, o matándolos por tu cuenta.
+      Subiendo el porcentaje de alguna habilidad o hechizo (estando practicándola).
+
+
+{CP{cerderás experiencia:
+
+
+  {w - Huyendo de los combates.
+    - Regresando cuando estás en un combate.
+    - Siendo el objetivo de determinados hechizos.
+    - Muriendo.
+
+
+{CL{ca {wexperiencia {cque consigues luchando depende de varios factores: del número de jugadores que tenga tu grupo, del nivel que tú tengas con respecto al del monstruo que mataste, de tu alineacion con respecto a la del monstruo, de la cantidad de monstruos que hayas matado recientemente, y de alguna otra variable aleatoria.{x
+~
+
+1 EXPERTO AMBIDIESTRO~
+
+
+{CH{cabilidad automática para Ladrones, Guerreros, Ranger y Oteren.{x
+{CA{ctaque con arma secundaria que golpeara mas veces al objetivo principal y golpe
+anyadido a todos los enemigos que estén luchando  contra el, este ataque sirve
+tanto contra jugadores como bichos.{x
+{CH{cabilidad automático para Ladrones, Guerreros, Ranger y Oteren.
+
+
+{CS{colo se consigue desbloqueando {WL{wogros de Pk{c.{x
+
+
+~
+
+0 FASE~
+{CS{cintaxis:{w Es automático.
+
+
+{CH{cabilidad que hace que el cuerpo entre en fase cuando está a punto de
+recibir algún golpe, con lo que no recibirá ningun daño.
+ {CE{cs {wautomatica{c, no hace falta teclear nada para que actúe.{x
+~
+
+-1 FRASE EMOTE SOCIAL GOCIAL~
+{CS{cintaxis:{w emote <accion>
+{CS{cintaxis:{w frase
+
+
+{CE{cmote {w"," {ces utilizado para expresar emociones o acciones. 
+{CL{ca orden {CS{cocial posee docenas de comandos {w'sociales'{c como SONREIR, REIR, APLAUDIR? {CE{cscribe {wSociales{c para ver una lista detallada de estas acciones. 
+{CG{cocial es una orden (de las palabras General y Social, qué genios), que te permite ejecutar algún comando de la lista de SOCIALES que se ve en todo el mundo, Ejemplo {Wgocial oso probador{c Todo el mundo verá que estás dando un tremendo abrazo de oso al Dios Probador, por alguna razón o fijación tuya, medio raro si me preguntas.
+
+
+{CF{crase emite un mensaje aleatorio de una lista predeterminada,
+dependiendo de tu nivel y tu profesión.{x
+~
+
+0 FSALDO FDEPOSITAR FREINTEGRAR~
+
+
+{CC{comando para usar el Banco de una Familia.{x
+
+
+{CE{cl Banco Familiar puede usarlo todos los miembros de la Familia.
+{CL{ca cuenta la lleva el Banquero de Midgaard sin coste alguno, aunque se puede hacer cualquier operación en el Banco Familiar desde cualquier punto de Petria (con un coste mínimo de 1 puntos de Familia).{x
+
+
+
+
+{CP{cara crear el Banco Familiar hay que usar el comando -> {wFamilia banco crear{c
+
+
+{CL{cos comandos para usar el Banco Familiar son:{x
+          {wFSaldo{c para saber el Saldo del Banco Familiar.{x
+          {wFDepositar{c para depositar coins de oro en el Banco de la Familia.{x
+          {wFReintegrar{c reintegrar oro del Banco la familia.{x
+
+
+{CM{cirar también los comandos de FAMILIA.{x
+
+
+~
+
+-1 FUERZA DESTREZA SABIDURIA CONSTITUCION INTELIGENCIA~
+{CE{cstas son las caracteristicas de cada personaje o mob:
+{CFue {w(strength){c: {CF{cuerza. {CA{cfecta al peso que puede llevar tu personaje (objetos en el inventario y en el equipamiento), al daño que harán tus 
+golpes a tu enemigo, etc. 
+{CI{cnt {w(intelligence){c: {CI{cnteligencia. {CA{cfecta a las prácticas 
+que necesitaras para aprender conjuros y habilidades.
+{CSab {w(wisdom){c: {CS{cabiduria. {CA{cfecta a las prácticas que ganaras con cada nivel que subas.
+{CY {centre mas alto, menos te demoraras en aprender las habilidades y hechizos.
+{CDes {w(dexterity){c: {CD{cestreza. {CA{cfecta a tu habilidad en el manejo de las armas.
+{CC{cuanto más alto sea este valor, más acertaras con tus golpes a tus rivales. 
+{CCon {w(constitution){c: {CC{constitución. {CA{cfecta a los puntos de vida, mana y movimiento que ganaras con cada nivel que subas. 
+{CT{cambien afecta a lo rápido que te recuperaras
+cuando descanses, duermas o estes de pie. {CO{cbviamente, cuanto mas altos sean estos valores
+más poderoso será tu personaje.{x
+~
+
+0 GAIN~
+{CÉ{cste comando se emplea para aprender nuevos poderes, siempre y cuando hayas localizado a tu {wentrenador{c previamente. 
+{CT{cienes disponibles las siguientes opciones:
+
+
+{Cg{cain lista:      lista de todos los poderes que puedes aprender
+{wgain puntos:     disminuye tus puntos de creación en 1, cuesta 2 sesiones.
+                 Esta opción deja tu experiencia como si acabaras de subir
+                 de nivel.   
+{Cg{cain <nombre>:   para adquirir una habilidad o grupo de poderes al coste 
+ que aparece en la lista.
+
+
+{CG{cain puntos afecta a las sesiones de {wentrenamiento{c, no a las {wpracticas{c, y {wgain{c de habilidades o hechizos, primero afecta las sesiones de entrenamiento, luego cuando ya no tienes el sistema ocupa {w10 prácticas {cequivalentes a {w1 sesion de entrenamiento{c, pero solo para este tipo de {wgain{. 
+{CL{cas {whabilidades{c o {wgrupos{c de poderes adquiridos {RNO{c incrementan la experiencia necesaria para subir de nivel o el número total de puntos de creación.{x
+~
+
+-1 GANCHO~
+{CS{cintaxis:{w gancho{x
+
+
+{CE{cl gancho solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un gancho dependerá tanto del conocimiento del cuerpo a
+cuerpo como de la propia habilidad.{x
+
+
+{CL{cos ganchos entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre sí pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+0 GATOVISION INFRAVISION~
+{CS{cintaxis:{w conjurar 'gatovision' <personaje>
+
+
+{CE{cste hechizo permite ver a las criaturas de sangre caliente incluso en
+la oscuridad, también permite ver las salidas en una habitación.{x
+~
+
+1 GOLPE ESCUDO~
+
+
+{CH{cabilidad con la que se usa el escudo para propinar un potente golpe.{x
+{CE{csta habilidad es automática.{c
+
+
+~
+
+0 GRADAS~
+{CS{cintaxis:{w gradas <personaje>
+
+
+{CL{cas gradas de Petria, son el lugar indicado para ver desde una pelea de práctica en la arena, hasta una feroz batalla en disputa por el 1er lugar del Torneo Petriano.
+{CP{cara entrar debes pagar 10 coins de oro al cobrador en la entrada, y allí podrás ver el estado de los participantes y lo que ocurre segundo a segundo con el comando {wgradas{c seguido del nombre del {wpersonaje{c.{x
+~
+
+0 GRIFO METAMORFO~
+{CR{caza metamorfo procedente del {wElian-lal.{x
+
+
+{CA{cfectado permanentemente por: {wvision nocturna.{x
+{CR{cesistente a: {wencantar, magic.{x
+{CV{culnerable a: {w{x
+{CH{cabilidades: {wesquivar, rodelas.{x
+
+
+{CL{cos Grifos no son vulnerables a nada con lo que su capacidad de
+lucha no se ve condicionada por ello.{x
+{CL{cos Elian-lal al metamorfosear en Grifos consiguen mayor salud{x
+{CC{con sus grandes garras son capaces de elevar sobre el suelo a sus víctimas.{x
+
+
+~
+
+0 HABILIDADES HECHIZOS SKILLS SPELLS~
+{CS{cintaxis:{w habilidades/skills
+{CS{cintaxis:{w habilidades <número de nivel>
+{CS{cintaxis:{w hechizos/spells
+{CS{cintaxis:{w hechizos <número de nivel>
+
+
+{CL{cos comandos {whechizos (spells) {cy{w habilidades (skills) {cte mostrarán 
+una lista de todos los poderes disponibles, ordenados por nivel, con el coste de
+mana si se trata de hechizos, o el porcentaje si son habilidades.
+
+
+{CS{ci estos comandos van seguidos de un número entre 0 y 111 veras las 
+habilidades o hechizos que tienes (o tendrás, en caso que aún no estes en ese nivel) hasta el número de nivel elegido, y para saber qué grupos de habilidades y hechizos tienes, escribe {winfo{c.{x
+~
+
+0 HERRERO~
+                                                                                
+{CE{cste es el gran {wHerrero {cde {wPetria{c, y gracias a él tendrás la oportunidad de realizar cambios de {warmas{c y otras mejoras, las que puedes ver con más detalle en las {wayudas{C:
+                                                                                
+{wayuda cambiar
+ayuda mejorar
+ayuda negociar
+ayuda valorar{x
+~
+
+1 HIDALGO~
+{CS{cintaxis:{w familia hidalgo{x
+
+
+{CS{colo disponible para Familias, y el rango de Dragón será el mínimo exigido.{x
+{CP{cara poseer el {WTítulo de Hidalgo{c, hay que superar todas las pruebas de Hidalguía.
+{CL{cas pruebas se dividen en tres tipos, {WPosesiones de Alcaldías{c, {WManejo de Tesorerías{c y la tercera de {WBatallas{c.{x
+
+
+{CL{cas pruebas hay que ir desbloqueándolas mediante {WPuntos de Familia{c, a medida que se avanza en las pruebas, estas incrementan su dificultad y costo.{x
+{CC{comando:{w familia hidalgo desbloquear{x
+
+
+{CL{cos títulos de Alcaldía o/y Tesorería van por niveles, para poder tener un título de nivel superior, hay que poseer el título anterior.{x
+{CLas pruebas de Batallas dan acceso a {WMedallas de Hidalguia{c.{x
+
+
+{CP{cara saber las pruebas que hay activas usar el {CC{comando:{w familia hidalgo info{c tambien se pueden ver con el {CC{ccomando:{w familia estadisticas{x
+
+
+~
+
+0 HUIDA WIMPY~
+{CS{cintaxis:{w huida
+{CS{cintaxis:{w huida <número>
+
+
+{CH{cuída {w(Wimpy){c es un comando que sirve para establecer un valor a los puntos de vida, de modo que si mientras luchas tus puntos de vida son inferiores a ese valor, intentarás huir automáticamente. 
+{CE{cso si, solo podrás huir si tu personaje no se encuentra en modo de espera (con delay), es decir, si no has usado algún comando de 
+combate como zancadilla o espinillazo.{x
+
+
+{CH{cuída sin ningún argumento establece el valor a un 20% del máximo de tus puntos de vida.{x
+~
+
+0 HUIR FLEE RESCATAR~
+{CS{cintaxis:{w huir
+{CS{cintaxis:{w rescatar <personaje>
+
+
+{CU{cna vez que comienzas una pelea no puedes abandonarla. 
+{CS{ci las cosas no marchan bien, puedes intentar {wHuir{c, u otro personaje puede {wRescatarte{c, existe una tercera posibilidad, poner {wRegresar{c, aunque no es seguro que vaya a funcionar y te supone perder más experiencia
+que si decides huir.
+{CS{ci pierdes la conexion durante la lucha, tu personaje continuará peleando,
+e intentará regresar de vez en cuando. 
+{CA{cunque las posibilidades de regresar son reducidas y perderás mucha más experiencia.{x
+~
+
+0 IDENTIFICAR IDENTIFY~
+{CS{cintaxis:{w conjurar 'identificar' <objeto>
+
+
+{CE{cste hechizo proporciona información detallada sobre un objeto.{x
+~
+
+0 INTIMIDAR~
+                                                                                
+{CH{cabilidad ofensiva de los Elementales que provoca daño moderado y debilita la Protección de la víctima, pero quizás su principal característica es que elimina el {WSantuario{c del enemigo.{x
+
+
+{CL{ca mejor forma de protegerse del Intimidar es conseguir {WAturdir{c al elemental o estar afectado por {WEscudo Negro{c.{x
+
+
+~
+
+-1 ITEMS COMBINADOS COMBINAR~
+{CC{con la orden {wCOMBINAR {cseleccionarás el inventario detallado o combinado, donde podras ver agrupados los objetos iguales o uno a uno aunque sean iguales.{x
+~
+
+-1 LAG~
+{CE{cl {wlag{c es la cosa que más puede odiar un navegante de internet, y en 
+nuestro caso, un jugador de mud. 
+{CN{cunca has estado varios minutos viendo como las órdenes que mandas
+al mud no salen en pantalla, y de repente, te salen líneas y líneas
+de palabras en 2 segundos??
+{CP{cues eso es el lag.
+{w(para una definición más técnica, consultar un diccionario de internet){x
+~
+
+120 LOGROS~
+
+
+H - Hechizo de Ojo de Halcón.
+Q - Habilidad de Experto Ambidiestro.
+R - Hechizo Arma Mágica.
+Z - Habilidad de Golpe Circular.
+
+
+
+
+~
+
+1 LOGROS~
+{CS{cintaxis: {WF{wamilia Logros{c -> Muestra la lista de logros conseguidos.
+          {WF{wamilia Logros Desbloquear <código>{c -> Desbloquea un logro.
+          {WF{wamilia Logros Tabla{c -> Muestra el arbol de logros.
+{CL{cas familias pueden conseguir Logros en Pk que aplican mejoras en todos los 
+miembros de sus Familia.
+{CT{cabla de codigos para desbloquear Logros:{x
+{w10PDF  {x- {cBonificacion de 10 Puntos de Familia por Decapitacion en PK.{x
+{w20PDF  {x- {cBonificacion de 20 Puntos de Familia por Decapitacion en PK.{x
+{w30PDF  {x- {cBonificacion de 30 Puntos de Familia por Decapitacion en PK.{x
+{w40PDF  {x- {cBonificacion de 40 Puntos de Familia por Decapitacion en PK.{x
+{w50PDF  {x- {cBonificacion de 50 Puntos de Familia por Decapitacion en PK.{x
+{w75PDF  {x- {cBonificacion de 75 Puntos de Familia por Decapitacion en PK.{x
+{w100PDF {x- {cBonificacion de 100 Puntos de Familia por Decapitacion en PK.{x
+{wSOH    {x- {cHechizo '{wOjo de Halcon{c'.{x
+{w5MS    {x- {cBonificacion del 5% de mejorar las habilidades.{x
+{w10MS   {x- {cBonificacion del 10% de mejorar las habilidades.{x
+{w25MS   {x- {cBonificacion del 25% de mejorar las habilidades.{x
+{w2PN    {x- {cBonificacion de posibilidad de mas Practicas por Nivel.{x
+{w5PC    {x- {cBonificacion del 5% en Conquistas de Condados.{x
+{w10PC   {x- {cBonificacion del 10% en Conquistas de Condados.{x
+{w15PC   {x- {cBonificacion del 15% en Conquistas de Condados.{x
+{w25PC   {x- {cBonificacion del 25% en Conquistas de Condados.{x
+{wSEA    {x- {cHabilidad '{wExperto Ambidiestro{c'.{x
+{wSAM    {x- {cHechizo '{wArma Magica{c'.{x
+{w5SM    {x- {cTodos las Habilidades empiezan con mínimo de 5 practicado.{x
+{w10SM   {x- {cTodos las Habilidades empiezan con mínimo de 10 practicado.{x
+{w25SM   {x- {cTodos las Habilidades empiezan con mínimo de 25 practicado.{x
+{w1PQC   {x- {cBonificacion de +1 Punto de Quest de Clan por Quest.{x
+{w1MV    {x- {cBonificacion de +1 de Movimiento por Nivel.{x
+{w1MA    {x- {cBonificacion de +1 de Mana por Nivel.{x
+{w1HP    {x- {cBonificacion de +1 de Vida por Nivel.{x
+{wSLE    {x- {cHabilidad ???.{x
+
+
+~
+
+0 MALDECIR CURSE~
+{CS{cintaxis:{w conjurar 'maldecir' <personaje>
+
+
+{CE{cste hechizo reduce la potencia de pelea de un personaje y su protección frente a otros hechizos. 
+{CT{cambien vuelve al jugador indigno frente a los ojos de Mota e incapaz de {wRegresar {c(no podra hacer recall).
+{CE{cste hechizo se puede utilizar con el equipo de forma que sea mas
+poderoso contra monstruos buenos.{x
+~
+
+0 MANA~
+{CS{cintaxis:{w conjurar 'mana' <objetivo>
+
+
+{CE{cl {wmana{c es la energia necesaria por cualquier personaje para efectuar
+un hechizo, asi como el {wmovimiento{c sirve para caminar, y cuando ya no 
+tienes movimiento no puedes desplazarte, cuando no tienes mana no podras
+seguir conjurando hechizos. 
+
+
+{CE{cl conjuro mana solo lo pueden ocupar los de clase paladin quienes
+pueden canalizar su vitalidad y tras concentrarse convertir parte
+de su movimiento en mana. {CT{cambien puede usarlo para aumentar el poder magico
+de otros. {CP{cero cuidado, necesitaras un minimo de mana, para que funcione.{x
+~
+
+-1 MAP MAPS MAPA MAPAS~
+{CE{cxisten algunos mapas de ciertas zonas del mud, que os podrán ser
+de gran utilidad. {CE{cl encontrarlos... es tu tarea ;).{x
+~
+
+0 MASCOTA MASCOTAS PET PETS~
+{CE{cs posible adquirir mascotas en la tienda. {CS{cólo podrás llevar una mascota cada vez, tendrás que esperar a que muera para reemplazarla por otra nueva, o escribir la palabra {w"noseguir"{c una vez para hacer que te deje y si quieres otra nueva teclearla de nuevo para aceptar seguidores nuevamente y comprar tu nueva fiel mascota (más info. {wayuda ordenar){c.{x
+~
+
+-1 MATAR PKILLING PKILLER 'PLAYER KILLING' PSTELING 'PLAYER STEALING'~
+{CS{cintaxis:{w matar <mob/char>
+          asesinar <char>
+
+
+{CE{cl comando {wMatar{c sirve para iniciar una pelea con un mob u otro jugador PK.
+{CS{ci usas {wAsesinar{c tu víctima pedirá ayuda exclamando.
+{CE{cl {r"{RP{rlayer {Rk{rilling"{c o matar a otros jugadores, y el {wrobo {cesta permitido a todos los miembros de algún clan, siempre que la víctima este dentro de una diferencia de 7 niveles. {CU{cn jugador que no respeta estas reglas, se convierte
+en {w"Asesino" {co {w"Ladrón"{c, y todos los guardias de la ciudad le atacarán.{x
+~
+
+-0 MATRIMONIO BODA CONSENTIMIENTO DIVORCIO~
+{CP{cuede ocurrir que después de tantas horas de batallas de pronto encuentres en Petria al amor de tu vida. {CS{ci después de meditarlo mucho finalmente decides casarte, solo debes buscar a un inmortal y pedirle que te case.
+
+
+{CA{cntes de ser casado los dos debéis dar el consentimiento {w'consentir'{c y
+también debéis ser de nivel mayor que 12. {CS{cerá en ese momento cuando el inmortal tecleará {w"casar jugador1 jugador2"{c y asunto arreglado.
+
+
+{CA{c partir de ese momento podréis comunicaros, con el canal {w"tpareja"{c.
+
+
+{CP{cuede que después de llegar a conocer a tu pareja llegues a la conclusión
+de que ya no es el amor de tu vida, o que tengas otro amor de tu vida por ahí. {CP{cues no te agobies más, todo tiene solución.
+
+
+{CT{cendras que negociar con tu pareja el {wdivorcio{c, y tendréis que buscar un inmortal que esté dispuesto a divorciaros.
+
+
+{CR{cecuerda que antes de proceder al divorcio será necesario el consentimiento de los dos.
+{C E{cl inmortal tecleará {w"divorcio jugador1 jugador2"{c.{x
+~
+
+0 MEJORAR~
+Con este comando podrás mejorar tu arma con ciertos flags o características especiales (Afilada, Venenosa, Vampírica, Helada, Shock y Fogosa), además de hacer que tu arma en el caso de ser desarmado no caiga al suelo (va al inventario). Dependiendo del nivel del jugador se podrá mejorar con unas características u otras el arma. Solo hay un Herrero en Petria que sabe hacerlo, o sea, que tendrás que ir junto a él para pedirle que realice la mejora.
+Si el arma ya tiene alguna característica especial no se podrá mejorar.
+El precio básico de mejorar el arma es de 250.000 coin de oro.
+Al mejorar el arma se le otorgará un determinado tiempo de a la característica que se le puso, que van desde 20.000 de Afilada hasta 8.000 de la Fogosa y un tiempo de vida al arma (el mismo que los objetos de probador).
+
+
+En el caso de querer que sea el herrero el que elija la mejora, habrá una reducción considerable del precio (dependiendo de la mejora) así como un mayor tiempo de vida de la característica (siempre dependiendo de la mejora que elija el herrero), pero el herrero se ajustara a los niveles mínimos de cada mejora.
+
+
+Comandos:
+mejorar <arma>          -> aleatorio dependiendo nivel (menor precio más tiempo)
+mejorar <arma> sharp    -> Tipo Afilada   -> (desde nivel 10)  -> 20.000 ticks
+mejorar <arma> veneno   -> Tipo Venenosa  -> (desde nivel 20)  -> 16.000
+mejorar <arma> vampiric -> Tipo Vampirica -> (desde nivel 30)  -> 14.000
+mejorar <arma> hielo    -> Tipo Helada    -> (desde nivel 40)  -> 12.000
+mejorar <arma> shosk    -> Tipo Shocking  -> (desde nivel 50)  -> 10.000
+mejorar <arma> fuego    -> Tipo Fogosa    -> (desde nivel 60)  ->  8.000
+
+
+~
+
+0 METAMORFOSIS~
+{CS{cintaxis:{w conjurar metamorfosis
+
+
+{CE{cste hechizo te permite mutar a una raza superior, temporalmente.{x
+
+{CL{cas metamorfosis dependerán de la raza que se tenga:{x
+{wDraconiano{c -> {wDragon{x
+{wCentauro{c   -> {wPegaso{x
+{wElian-lal{c  -> {wGrifo{x
+{wGork-ror{c   -> {wVampiro{x
+
+
+{CC{con regla general, las razas superiores tienen todos los stat con máximo de 25.
+Cada metamorfo tiene ciertas resistencias, afecciones y habilidades
+especiales correspondientes a su raza.{x
+
+
+~
+
+-1 MIDGAARD MIDGARD~
+{CM{cidgaard es la capital de Petria, una ya mítica ciudad construida en los inicios de la creación de este mundo fantástico.
+{CE{cn el centro de ella podrás encontrar el {wTemplo de Mota{c y {wLa Escuela del Mud{c, así como los poderosos clanes y cofradías. 
+{CP{cor supuesto, cuenta con un comercio digno de una capital, con las tiendas y tabernas más renombradas en todo el mundo, y el {wbanco central{c.
+{CS{cin embargo, una de la cosa más atrayente de Midgaard es la presencia del Dios Probador, aquel ser tan amado como odiado que prueba a los mortales con dificultosas pruebas y tareas.
+{CT{codos ustedes mortales, han sido atraídos a esta enorme ciudad en busca de aventuras y recompensas sin par. Ademas de que aqui se encuentran las mejores escuelas y sobre todo, las escuelas de tu profesión.
+
+{CD{cesde Midgaard podrás dirigirte a cualquier lugar de Petria, dado
+que las carreteras del norte, sur, este y oeste nacen en esta ciudad.
+
+
+{CA{crea creada por:{w Diku{c.
+{CP{cara niveles: {wtodos{c.{x
+~
+
+0 MIEDO~
+{CS{cintaxis:{w conjurar 'miedo' <víctima>
+
+
+{CE{cste hechizo hace entrar a la víctima en panico, haciendola huir del combate.{x
+~
+
+-1 MORDEDURA MORDISCO~
+{CS{cintaxis:{w mordedura <víctima>
+
+
+{CL{ca mordedura es una habilidad especial solo asociada a la {wRaza Draconianos{c, que
+consiste en dar un tremendo mordisco a su víctima.{x
+
+
+{CL{cos mordiscos tienen asociado un daño, más la posibilidad de producir {WVeneno{c a
+su víctima, pero esto último solo está al alcance de los Draconianos más Sabios.{x
+~
+
+0 MUERTE DEATH~
+{CC{cuando tu personaje muere, te reencarnas en el {w"Altar del Templo de Midgaard"{c. 
+{CC{cualquier hechizo que tuvieses en ese momento queda anulado.
+{CA{cl morir pierdes puntos de experiencia, concretamente dos tercios de la experiencia que tienes acumulada desde que subiste de nivel hasta el momento en que mueres.
+{CL{cos cadáveres permanecen 30h (15 min reales) y luego desaparecen junto con todo el equipo.
+
+
+{CD{cebes entrar en las {rcatacumbas{c y adentrarte en el tedioso laberinto con la esperanza de llegar pronto al {w"Salon de los Cadaveres"{c, donde yace tu cuerpo con todo el equipo. {CP{cara llegar a las catacumbas, ve al sanador y baja.
+
+
+{CC{cuando perteneces a un {wclan{c, tu cuerpo aparece en la {w"Morgue del clan"{c y tú en el curandero del mismo.{x
+~
+
+0 MUTE~
+{CS{cintaxis:{w conjurar 'mute' <objetivo>
+
+
+{CS{ci un personaje está afectado por mute, tendrá cortada la opción de poder lanzar hechizos, tanto por conjurar como mediante pergaminos, varitas o/y bastones.{x
+~
+
+0 MÉDICO SANADOR CURANDERO MEDICO HEALER~
+{CE{cl sanador es una persona que en un principio pasaba consulta gratis, en la cuál curaba a los jugadores de todos sus males, pero un día decidió que ante
+la afluencia de público que tenía, si cobraba se haría multimillonario, y así
+lo hizo. {CA {clos únicos jugadores a los que atiende gratis es a aquellos de 
+niveles inferiores al 20, ya que al ser relativamente nuevos, no es plan
+dejarles sin su poco dinero.
+
+
+{CE{cntonces ya sabes, si quieres recibir los servicios del sanador, pon {w'SANAR'{c para ver la lista de servicios, y luego {w'CURAR <servicio>' {cpara que te cure.{x
+~
+
+0 NECROFAGIA~
+{CS{cintaxis:{w conjurar 'necrofagia' <objeto>
+
+
+{CE{cste hechizo permite al conjurador recuperar vida al comer cadaveres.{x
+~
+
+0 NEGOCIAR~
+{CC{con este comando del Herrero podrás {wcambiar {cobjetos probador para conseguir
+{wpuntos de quest{c, los que aumentaran o no dependiendo del uso previo del objeto que cambies, y si además posees la habilidad de {wregatear{c puede que consigas más puntillos de lo normal.{x
+~
+
+-1 NEWBIE INFO NOVATO~
+
+¡{CH{cola amigo Novato! Tenemos una ayuda especial para tí, si en algún
+momento durante el juego te sientes perdido, o que te vendría bien una
+mano, visítanos en:
+     
+{C     ********{GWhatsapp{C********
+
+{G   https://www.petriamud.com/nuevos {x
+
+      {CE{cn la liga encontrarás siempre 
+   alguien dispuesto a resolver tus dudas.
+
+
+
+~
+-1 HISTORIA~
+{CV{cer la página web:{Y http://www.petriamud.com
+{CG{crupo de ayuda para newbies:{Y https://www.petriamud.com/nuevos
+{CD{ciscord: {Y https://discord.gg/bbQkyVXRaQ {x
+
+
+~
+
+-1 NOEXP~
+{CC{con el comando {RNOEXP{c activado {wno{c recibirás experiencia a matar una criatura o jugador.
+{CT{cen en cuenta que si huyes o mueres {wsi {cperderás experiencia.{x
+~
+
+-1 NORTE SUR ESTE OESTE NOROESTE NORESTE SURESTE SUROESTE ARRIBA ABAJO NORTH SOUTH EAST WEST UP DOWN~
+NORTE SUR ESTE OESTE NOROESTE NORESTE SURESTE SUROESTE ARRIBA ABAJO
+
+
+{CS{cintaxis:{w norte
+{CS{cintaxis:{w sur
+{CS{cintaxis:{w este
+{CS{cintaxis:{w oeste
+{CS{cintaxis:{w arriba
+{CS{cintaxis:{w abajo
+{CS{cintaxis:{w noroeste
+{CS{cintaxis:{w suroeste
+{CS{cintaxis:{w noreste
+{CS{cintaxis:{w sureste
+
+
+{CU{ctiliza estos comandos para moverte en la dirección que desees y puedas ir.{x
+~
+
+0 NOSUMMON~
+{CE{cl {wnosummon{c se refiere al comando que permite o bloquea la opción de que otro personaje te pueda afectar con el hechizo {wsummon{c (o sea te lleve donde esté él).
+{CR{cecuerda que es {Ri{rlegal{c summonear a un personaje {wno pk{c sin su aprobación.l
+
+
+{CS{cabras si estás en opción "protegido del summon" cuando al teclear {w"auto"{c te diga:
+{w--> NO te afecta el summon.
+
+
+{CY{c si estás en opción "desprotegido del summon":
+{w--> SI te afecta el summon.{x
+~
+
+-1 NOTA NOTICIAS NOTE NOTAS CAMBIO CAMBIOS PERSONAL NCLAN OFFTOPICS PENALTY IDEA UNREAD~
+{CL{cas notas constituyen un sistema de comunicación en PETRIA.
+{CP{cara leer una solo debes escribir el nombre del buzón, por ejemplo
+para leer una nota, solo debes escribir {w"nota"{c y lo mismo con el resto.
+{CP{cara escribir una nota, offtopic, idea, y otras (en el lugar de nota escribe
+la que quieras usar, como idea o personal) debes usar estos comandos:
+
+
+{CSintaxis:{c <nota> <para>   <(jugador,inmortal,todos)>
+{wSintaxis:{c <nota> <asunto> <título o asunto de la carta>
+{CSintaxis:{c <nota> <+>      línea  de texto 1
+          {c<nota> <+>      línea 2
+          {c<nota> <+>      línea 3 ....
+{wSintaxis:{c <nota> <->       Borra la última línea de la carta en curso.
+{CSintaxis:{c <nota> <mostrar> Muestra el aspecto de la carta en curso.
+{wSintaxis:{c <nota> <lista>   Da una lista de todos los mensajes que tienes.
+{CSintaxis:{c <nota> <borrar/remove/eliminar> <Num> Elimina el número de carta especificada.
+{wSintaxis:{c <nota> <enviar/post/mandar>  Envía el mensaje y lo graba.
+{CSintaxis:{c <nota> <leer> <número/todo/más> Para leer los mensajes.
+
+
+{CE{cjemplos:
+        {CV{cer si tienes correo:{w nota lista
+        {CM{candar un mensaje a pepe: 
+                                 {w 1o. nota para pepe
+                                 {w 2o. nota asunto Hola
+                                 {w 3o. nota + Hola amigo wnrqetc
+                                 {w 4o. nota + sigue otra línea..
+                                 {w 5o. nota mandar
+
+
+{CH{cay que dar por lo menos las órdenes {wPARA{c, {wASUNTO {cy {wMANDAR{c para poder
+enviar la carta. {CP{cara otro tipo de notas como ideas, etc... se usa el
+mismo método. {CE{cl comando {w"UNREAD" {cte indica si tienes correo.
+{CC{con el comando {w"Catch" {cpodrás dejar todo un buzón como leído.
+{CE{cjemplo:  Tienes 323 notas esperando. --> tecleas {w"nota catch"{c, y ya no aparecen
+por leer.
+
+
+{CE{cl Buzón {w"Nclan"{c es solo para participantes de algún clan, por lo que
+los demás jugadores no verán estas notas aunque el destinatario de ellas sea {w"todos"{c, ya que el todos, se referirá única y exclusivamente a la gente en
+clan que pueda leerlas.{x
+~
+
+-1 OJEAR ~
+{CC{con este comando, consigues dar un vistazo rápido a la habitación que te encuentras, diciendo el nombre de la habitación y sus posibles salidas. 
+{CP{cuedes usarlo para dar algún vistazo a aún enemigo, muy útil
+cuando quieres saber contra qué enemigo estabas peleando, pues te hará mención a su estado físico, Ejemplo:
+{ROJEAR DESTRUCTOR{x
+{x
+~
+
+1 OJO HALCON~
+{YHechizo {WO{wjo halcon{c
+{c
+{CC{con este hecho se consigue una visión más amplia del terreno, va enlazada
+con el comando Donde.{x
+{CE{cl ojo de halcón es capaz de ver más allá del propio Condado/Area, llegando a
+todos los Condados de una misma Región, incluso podrá descubrir personas que
+estén ocultas (aunque no podrá ver el nombre).{x
+
+
+{CS{colo se consigue desbloqueando {WL{wogros de Pk{c.{x
+
+
+~
+
+0 ORDENAR ORDER~
+{CS{cintaxis:{w ordenar <personaje> comando
+{CS{cintaxis:{w ordenar todos comando
+
+
+{CO{crdenar, sirve para que uno o todos los personajes encantados
+y  tus mascotas ejecuten alguna acción determinada.
+{CL{ca mayoría de las criaturas encantadas pierden su naturaleza agresiva.
+{CS{ci tu criatura encantada se ve envuelta en un combate que tú no
+iniciaste, entonces se romperá el hechizo.{x
+~
+
+-1 ORDENES COMUNICACION: CONTAR DECIR CONTESTAR SILENCIO IGNORAR; REPLY SAY TELL EXCLAMAR COMUNICACIÓN~
+{CÓ{crdenes de Comunicación
+{CT{codos estos comandos sirven para comunicarse con otros jugadores.
+
+
+{CS{cintaxis: {wdecir  <mensaje>
+{CS{cintaxis: {wexclamar <mensaje>
+{CS{cintaxis: {wcontar <personaje> <mensaje>
+{CS{cintaxis: {wcontestar <mensaje>
+{CS{cintaxis: {wsilencio 
+{CS{cintaxis: {wignorar <personaje>
+
+
+{CS{ci tienes activada la opción {wafonico {c(modo on), al escribir de nuevo la 
+palabra se desactiva (modo off). {CI{cdem en el caso del {wsilencio{c. 
+
+
+{w1{c.- {CD{cecir {w(SAY){c, envía un mensaje a todos los jugadores que se encuentren en la misma habitación. {C"{W '{C " {cse puede utilizar en vez del comando.
+{CÉ{csta orden puede ser empleada por todos los jugadores de cualquier nivel.
+{CE{cjemplo: decir Hola :) será ---> Dices 'Hola :)'{x
+
+
+{w2{c.- {CE{cxclamar, envía un mensaje en el área exclusivamente.
+
+
+{w3{c.- {CC{contar {w(TELL){c, envía un mensaje a un personaje determinado con independencia de donde se encuentre. 
+{CE{cs posible mandar tells mientras se está dormido, solo es necesario poder ver al destinatario del mensaje (si está oculto no podrás enviárselo).
+{CE{cjemplo: contar Fercho que te demoras con las ayudas :)
+
+
+{w4{c.- {CR{cesponder, envia un mensaje al ultimo jugador que te mando un {wContar{c.
+{CF{cuncionara incluso si no puedes ver al jugador, sin revelar su identidad.
+{CE{csto es util para dirigirse a jugadores invisibles e inmortales ;).{x
+
+
+{w5{c.- {CS{cilencio, te aisla completamente, no escuchas nada, excepto decir y emotes.
+
+
+{w6{c.- {CI{cgnorar, con este comando dejas de recibir mensajes de comunicación de un personaje determinado.
+{CS{ce ignoran todos los mensajes de los canales públicos, los que llegan por el contar, decir, emotes y sociales. {CP{cara dejar de ignorar
+a alguien, hay que teclear {wignorar <personaje> {cde nuevo, y para ver a quienes
+estas ignorando, escribe {w"ignorar lista"{c.{x
+~
+
+-1 ORO PLATA DINERO MONEDAS GOLD SILVER MONEY COINS~
+{CE{cn Petria, para cualquier transacción económica, se usan monedas de oro y de plata. 
+{CU{cna moneda de {Yoro{c equivale a 100 monedas de {yplata{c, y pesa 4 veces mas.
+{CL{cas piedras preciosas pueden venderse en la joyería.
+ {CP{cetria posee además un {wbanco{c propio, de forma que puedes mantener tu dinero a salvo de ladrones, recuerda, además, que debes viajar ligero, asi los tesoros que encuentres en tu camino los puedas transportar contigo.
+{x
+~
+
+0 PARALIZAR~
+{CS{cintaxis:{w conjurar 'paralizar' <víctima>
+
+
+{CU{cn brujo puede tratar de paralizar a una víctima, provocándole un shock que le deja aturdido durante unos instantes, en los que no puede realizar
+ninguna acción.
+{x
+~
+
+0 PASSWORD~
+{CS{cintaxis:{w password <password-antigua> <password-nueva>
+
+
+{CP{cassword cambia el password de tu personaje. {CE{cl primer argumento debe de ser tu antiguo password. {CE{cl segundo es la nueva.{x
+
+
+{CE{cl comando {wPassword está protegido contra el espionaje. {CE{cs decir, no puede ser visto por ningún inmortal que esté usando contra ti el comando espiar.
+
+
+{CR{cecuerda que tanto el password como tus personajes son privados e intransferibles y de responsabilidad exclusiva de su propietario.{x
+~
+
+0 PATADA_FRONTAL PATADA_LATERAL PATADA_DOBLE PATADA_GIRATORIA PATADA_AEREA~
+{CS{cintaxis:{w patada_frontal <víctima>
+{CS{cintaxis:{w patada_lateral <víctima>
+{CS{cintaxis:{w patada_doble <víctima>
+{CS{cintaxis:{w patada_giratoria <víctima>
+{CS{cintaxis:{w patada_aerea <víctima>
+
+
+{CH{cabilidad de ataque, ordenadas de {wmenor a mayor {rdaño. 
+{CL{ca {wpatada doble {chace el mismo daño que una {wpatada frontal{c, pero puede impactar dos veces.
+{CL{ca {wpatada giratoria{c puede coger a más de un objetivo, aunque a cada nuevo golpe pierde fuerza.
+{CE{cl resto de las patadas funcionan igual que una patada normal pero con mayor poder.{x
+~
+
+0 PEGASO METAMORFO~
+{CR{caza metamorfo procedente del {wCentauro.{x
+
+
+{CA{cfectado permanentemente por: {wdetectar madald, detectar bondad.{x
+{CR{cesistente a: {wmagic, fire, cold.{x
+{CV{culnerable a: {w{x
+{CH{cabilidades: {wcocear, ambidiestro.{x
+
+
+{CL{cos Pegasos gracias a sus buenas resistencias y ninguna vulnerabilidad se hace
+una raza muy polivalente pudiendo llegar a ser muy peligrosos.
+{CS{cus Coces son las poderosas de Petria consiguiendo dañar con mucha efectividad
+a sus enemigos, aturden por largo rato.{x
+{CT{cambien poseen las habilidades especiales de los Centauros como son la {wdefensa
+centauro{c y el {wataque centauro{c pudiendo cambiar en medio del combate su forma
+de actuar de luchar.{x
+
+
+~
+
+1 PIEL DRAGON~
+{YHechizo {WP{wiel de Dragon{c
+{c
+{CH{cechizo con el cual se aumenta considerablemente la protección.{x
+
+
+{CS{colo se consigue con {WQ{wuest especiales de Familia{c.{x
+{CE{cn rango de familia Dragón, el hechizo estará disponible.{x
+
+
+~
+
+0 PIRA~
+{CS{cintaxis:{w conjurar 'pira' <víctima>
+
+
+{CU{cn brujo es capaz de quemar el poder mágico de sus víctimas. 
+{CE{cl conjuro de pira quita mana a la víctima.{x
+~
+
+0 PORTAR TRAGAR RECITAR BRANDISH QUAFF RECITE ZAP~
+{CS{cintaxis:{w portar  <objetivo>
+{CS{cintaxis:{w tragar  <pocion>
+{CS{cintaxis:{w recitar <pergamino> <objetivo>
+{CS{cintaxis:{w zap     <objetivo>
+{CS{cintaxis:{w zap
+
+
+{CP{cortar, comando para usar bastones contra el objetivo, debes tener en
+cuenta que los todos los bastones tienen un efecto sobre todos los personajes
+y/o criaturas que se encuentren presentes en la habitación.
+
+
+{CT{cragar, comando para beber pociones.
+
+
+{CR{cecitar, comando para leer pergaminos mágicos y hacer uso de ellos.
+{CE{cl objetivo es opcional.
+
+
+{CZ{cap, para apuntar con una varita mágica al objetivo que puedes ser tu mismo, 
+un amigo o enemigo, si te encuentras luchando no es necesario que indiques el 
+objetivo si es que este es tu enemigo, ya que al estar en combate automáticamente
+se fija como objetivo a tu adversario, ojo que puedes usarlo aún cegado ;)
+
+
+{CR{cecuerda que previamente debes {wSOSTENER{c antes de usar cualquier bastón mágico o varita, y en inventario cualquier pergamino que quieras usar.
+
+
+{CL{cas {wpociones {cy {wpergaminos{c solo pueden ser usadas una vez, mientras que
+normalmente una {wvarita {co un {wbaston{c podrás conservarlo por varios usos.
+{Y {ccuando el objeto mágico deja de tener utilidad, se consume.
+
+
+{CP{cara poder usar estos comandos es necesario haber practicado previamente 
+con el objeto concreto, ver ayuda habilidades con pergaminos, bastones
+y varitas para más información.{x
+~
+
+0 PRACTICAR PRACTICE~
+{CS{cintaxis:{w practicar
+{CS{cintaxis:{w practicar <habilidad/hechizo>
+
+
+{CP{cracticar sin argumento, te informa sobre tu nivel en cada una de
+las habilidades y hechizos que posees. {CE{csto lo puedes comprobar en
+cualquier lugar de Petria.
+
+
+{CP{cracticar <habilidad/hechizo>, sirve para aprender el hechizo o 
+habilidad seleccionada. {CC{cuando aún no has practicado una habilidad
+aparece con {wporcentaje 1%{c, el máximo que se puede practicar es un
+{w75%{c. {CP{cara practicar debes dirigirte a tu cofradía.{x
+ 
+{CC{cuanto mayor sea tu {winteligencia{c, más aprenderás con cada sesión de
+práctica. {CY{c cuanto mayor sea tu {wsabiduría{c, obtendrás más sesiones de
+práctica a medida que subas de nivel.
+{CL{cas sesiones que no emplees se irán acumulando.{x
+~
+
+-1 PROBADOR QUESTMAN QUEST PRUEBA~
+{CL{clevando a cabo las pruebas que te propone el dios Probador iras ganando
+dinero y acumulando cupones canjeables por diferentes trofeos.
+{CA{c la hora de realizar un quest tienes disponibles las siguientes órdenes:
+
+
+* {CP{cRUEBA PEDIR:     {wpara solicitar quest, el premio será oro y cupones.{x
+* {CP{cRUEBA COMPLETA:  {wpara indicarle al dios Probador que has acabado.{x
+* {CP{cRUEBA TIEMPO:    {wpara ver el tiempo del que aún dispones.{x
+* {CP{cRUEBA INFO:      {wte recuerda cuál es la misión encomendada.{x
+* {CP{cRUEBA PUNTOS:    {wpara ver cuantos cupones llevas acumulados.{x
+* {CP{cRUEBA LISTA:     {wmuestra la lista de trofeos canjeables por cupones.{x
+* {CP{cRUEBA COMPRAR <trofeo>: {wpara llevar a cabo el canje.{x
+* {CP{cRUEBA ABANDONAR: {wpara cancelar un quest en curso.{x
+
+
+{CE{cs necesario tener {Rnivel {C5{c para solicitar pruebas al dios Probador,
+y los comandos prueba {w<tiempo/info/puntos>{x podrás verlos en cualquier parte, el resto debe ser en presencia del gran Dios Probador.{x
+~
+
+-1 PROMPT~
+{CS{cintaxis: {wprompt
+{CS{cintaxis: {wprompt mostrar (show o actual o ver)
+{CS{cintaxis: {wprompt todo (all)
+{CS{cintaxis: {wprompt <%*>
+ 
+{CP{cPROMPT activará o desactivará la barra de estado  (que es donde aparecen
+los puntos de vida, mana, movimiento...que tienes) y mostrara tu prompt actual. 
+{wPROMPT mostrar {co {wshow{c/{wactual{c/{wver {cte pondra el prompt actual configurado. Ej: --> Tu prompt actual es: {c<%hhp %mm %vmv> %b {x
+{wPROMPT TODO {cte pondra el prompt estandar:   {w"<vida mana movimiento> [%vida enemigo]"
+ 
+{CO{ctra posibilidad es escribir {wPROMPT <%*>{c, donde {w%*{c son distintas variables
+que puedes establecer:{x
+ 
+      {C%h :{c  muestra la vida que te queda. 
+      {w%H :{w  muestra la vida máxima.
+      {C%m :{c  muestra la cantidad de mana actual.
+      {w%M :{w  muestra la cantidad de mana máxima.
+      {C%v :{c  muestra la cantidad de movimiento que te queda.
+      {w%V :{w  muestra la cantidad de movimiento máximo.
+      {C%b :{c  muestra el % de vida que le queda a tu enemigo si luchas.
+      {w%x :{w  muestra la experiencia que tienes.
+      {C%X :{c  muestra la experiencia que falta para nivel.
+      {w%g :{w  muestra la cantidad de oro que llevas.
+      {C%s :{c  muestra la cantidad de plata que llevas.
+      {w%a :{w  muestra tu alineación.
+      {C%r :{c  muestra el número de la habitación donde te encuentras.
+      {w%e :{w  muestra las salidas de la habitación donde estas.
+      {C%c :{c  Realiza un salto de línea (para hacer prompts multilineas)
+      {w%R :{w  muestra el vnum
+      {C%z :{c  muestra el nombre del área donde estás (solo para inmortales)
+      {C%S :{w  muestra los estados de {CV{wolando {CO{wculto {CI{wnvisible {CD{wisimulando
+            {CG{wolpetazo {CH{wisteria {CM{waldito {CA{wdrenalina {cO si estas en condiciones
+            de poder utilizar tu {CU{wltimo aliento.
+      {C%W :{c  muestra Elemento de Agua (Elementales)
+      {C%F :{w  muestra Elemento de Fuego (Elementales)
+      {C%A :{c  muestra Elemento de Aire (Elementales)
+      {C%L :{w  muestra Elemento de Tierra (Elementales)
+ 
+{CE{cjemplo: {wPROMPT <%hhp %mm %vmv>
+{CA{cparecera lo siguiente{x "<20hp 100m 100mv>"
+{CR{cecuerda que puedes ponerle colores a tu prompt {w(ayuda color).{x
+~
+
+0 PROTECCION ARMOR~
+{CS{cintaxis:{w conjurar proteccion <personaje>
+
+
+{CE{cste hechizo aumenta la {wproteccion{c del personaje en 20 puntos.{x
+~
+
+-1 PROTECCION SAVES SAVE~
+{CL{ca {wprotección{c significa el cuánto estas o no protegido frente a los golpes y magias, esta protección está definida en números negativos, esto significa que entre más protección tengas, más negativo el número, y entre menos protegido más positivo es este. 
+{CE{cjemplo: {CA{clguien muy protegido tendría estos números en sus protecciones (visto en score)
+{warmadura:{C -420 {wgolpe:{C -420 {wcuchillo: {C-420 {wmagia:{C -412
+{CL{cuego, alguien poco protegido tendría números como estos:
+{warmadura:{C -20 {wgolpe:{C -20 {wcuchillo: {C-10 {wmagia:{C -10
+
+
+{CL{cos {wsaves{c son las protecciones que tienes contra la magia, y entre mejor estén estos números será más fácil que un conjuro lanzado tenga éxito, al igual que las {wprotecciones{c se ven en números negativos, por lo que tener en los saves -40 
+sería mucho mejor que tener los saves en 0.{x
+~
+
+-1 PUGILISMO~
+{CL{cos golpes básicos del pugilismo son Derechazo, Puñetazo, Gancho, Crochet y
+Swing. Cada golpe básico pugilístico tiene un daño diferente asociado, esto hace
+que a determinadas afinidades elementales les hagan daños diferentes, pudiéndose
+potenciar o disminuir el daño dependiendo del elemento que tenga.{x
+{CS{colo los más sabios sabrán sacar el mayor partido del pugilismo que son los
+combos (combinaciones de varios tipos de golpes de forma consecutiva y rápida).{x
+{CS{ci el luchador es capaz de realizar buenas combinaciones de estos golpes y de
+forma rápida, el derechazo se convertirá en un golpe especial como puede ser
+{WPunyetazo Igneo{c, {WPunyetazo Helado{c, {WPunyo Envenenado{c o {WPunyo Electrico{c
+o Combos con daños potenciados.{x
+
+
+{CV{cer: {wpunyetazo{c, {wgancho{c, {wcrochet{c, {wswin{c, {wderechazo.{x
+~
+
+-1 PUNYETAZO PUÑETAZO~
+{CS{cintaxis:{w punyetazo{x
+
+
+{CL{cos puñetazos solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un puñetazo dependerá tanto del conocimiento del cuerpo
+a cuerpo como de la propia habilidad.{x
+
+
+{CE{cl daño de los puñetazos se irá incrementando según se consigan acertar varios
+seguidos en un mismo {w'tick'{c de lucha.{x
+
+
+{CL{cos puñetazos entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre sí pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+0 QUIEN WHO~
+{CS{cintaxis:{w quien
+{CS{cintaxis:{w quien <nivel-rango>
+{CS{cintaxis:{w quien <clase o raza>
+{CS{cintaxis:{w quien <nombre clan>
+{CS{cintaxis:{w quien <clase o raza> <nivel-rango> <nombre clan>
+{CS{cintaxis:{w quien hombres
+{CS{cintaxis:{w quien mujeres
+
+
+{CQ{cuien, muestra la relacion de personajes que están jugando en el mud.
+{CA{clgunos podrán optar por permanecer invisibles y no aparecerán.{x
+
+
+{CE{cste comando puede ir acompañado de argumentos:
+
+
+{Cq{cuien{w 10            aparecen todos los jugadores de nivel 10 o más.
+{Cq{cuien{D 15 20         aparecen todos los jugadores de nivel entre 15 y 20
+{Cq{cuien{w clerigo       aparecen todos los clérigos que están jugando
+{Cq{cuien{D inmortal      aparecen todos los inmortales que están jugando
+{Cq{cuien{w clerigo 1 5   aparecen todos los clérigos de nivel entre 1 y 5
+{Cq{cuien{D elfo clerigo  aparecen todos los elfos y clérigos
+{Cq{cuien{D mujeres       aparecen todos los jugadores de sexo femenino
+
+
+{CL{cas clases y las razas pueden abreviarse.{x
+~
+
+0 QUIEN_ES WHO_IS~
+{CS{cintaxis:{w quien_es <nombre>
+
+
+{CQ{cuien_es te muestra los personajes que encajen con el nombre que has
+introducido. 
+
+
+{CE{cjemplo:{w Quien_es a{c, te muestra todos los personajes cuyo nombre comience
+por {wA{c.{x
+~
+
+0 RAICES~
+{CS{cintaxis:{w conjurar raices <víctima>
+
+
+{CC{con este conjuro un ranger puede inmovilizar a su víctima haciendo crecer raíces y zarzas a su alrededor, de manera que la víctima no puede moverse ni
+zafarse del combate, y pierde protección y ataques por culpa de las raíces.{x
+~
+
+0 RASTRILLO~
+{CA{cquí es donde llegan todos los objetos {wdonados{c por toda la gente, y se
+encuentran ordenados por niveles, solo debes llegar ahí y aprovechar de la buena disposición de todos los jugadores ;).{x
+~
+
+0 RECITAR 'RECITAR PERGAMINO'~
+{CS{cintaxis:{w recitar <pergamino>
+                recitar <pergamino> <objetivo>
+
+
+{CU{cna de las habilidades básicas que tienen todos los personajes en Petria es la de {wrecitar{c pergaminos, estos se venden en muchas tiendas de Petria, y también se consiguen matando mobs.
+{CE{cstos pueden ser defensivos, de ataque o de alguna utilidad.{x
+~
+
+0 REFRESCAR REFRESH~
+{CS{cintaxis:{w conjurar 'refrescar' <personaje>
+
+
+{CE{cste hechizo incrementa los puntos de movimiento de quien lo recibe, la 
+cantidad de estos últimos dependen del nivel de quien lanza el spell.{x
+~
+
+0 REGRESAR RECALL /~
+{CS{cintaxis:{w regresar/recall
+
+
+{CR{cegresar {w(recall){c, con este comando rogarás a Mota que te transporte desde el
+lugar donde te encuentres hasta el templo de Midgaard. {w'/'{c es sinónimo
+de regresar.
+{CS{ci empleas esta orden durante un combate, perderás más experiencia que si
+hubieses huido y la probabilidad de que no funcione también será mayor.
+{CÉ{csta probabilidad dependerá de la habilidad que tengas para regresar, 
+aunque un 100% en regresar no te asegura totalmente el éxito.
+
+
+{CR{cegresar te costará además de experiencia, la mitad de tus puntos de
+movimiento.
+{CY {cpor último ten en cuenta, que en determinadas habitaciones no será
+posible utilizarlo, debido a que los Dioses no podrán escuchar tus súplicas.{x
+~
+
+0 RENDICION~
+{CS{cintaxis:{w rendicion
+  
+{CL{cos personajes ruines y cobardes, son capaces de recurrir a cualquier cosa con tal de salvar su vida.
+{CY {cno les importa el deshonor de {wcomprar con oro {cel perdón
+de su vida por su oponente en mitad de una pelea, si con ello consiguen salir
+del combate y salvar su vida.{x
+~
+
+-1 RESUMEN SUMARIO SUMMARY~
+{CMOVIMIENTO                          {R  GRUPO
+{w____________________________________________________________________________
+{cnorte sur este oeste arriba abajo     seguir grupo gcontar
+{wsalidas, regresar, otear, ojear              
+{cdormir despertar descansar            matrimonio divorcio
+{wlevantarse visible
+
+
+{COBJETOS                             {R  INFORMACION / COMUNICACION
+{w____________________________________________________________________________
+{ccoger poner tirar dar sacrificar      ayuda comandos áreas raza afectado
+{wdonar llevar blandir sostener         estado report hora tiempo donde quien
+{wrecitar tragar ZAP portar             descripción password título scroll
+{cbloquear desbloquear abrir cerrar     nota idea bug typo 
+{wforzar comer beber llenar             canales gritar decir contar
+{cinventario equipo mirar comparar      emote nota frase sociales
+{wequipmin secundaria                   habilidades hechizos
+{clista comprar vender valorar          ignorar borrar    
+
+
+{CCOMBATE                               {ROTROS
+{w____________________________________________________________________________
+{cmatar huir patada rescatar            ! grabar abandonar
+{wdesarmar contragolpe conjurar         practicar entrenar gain 
+{cpk mascotas ordenar
+{whuida considerar              
+
+
+{CP{cara más información sobre cualquier comando, habilidad o hechizo teclear
+{w'ayuda <tema>'
+{CT{cambien hay información disponible sobre: muerte, experiencia, tick, wizlist.{x
+~
+
+-1 RETAR RETOS ARENA TORNEOS~
+
+
+{CS{cintaxis:{w RETAR <personaje> <arena|cancelar|aceptar|rechazar> [torneo].
+
+
+{CE{cjemplo:
+{wRETAR <personaje> {WCANCELAR{w -> cancela el reto (solo el que hizo el reto).
+{cRETAR <personaje> {CACEPTAR{c  -> aceptar el reto (solo el que fue retado).
+{wRETAR <personaje> {WRECHAZAR{w -> cancelar un reto (solo el que fue retado).
+{cRETAR <personaje> {CTORNEO{c   -> para retar a con normas de torneo.
+
+
+{CL{ca propia arena irá comprobando si hay algún reto pendiente de ser
+aceptado, si se encuentra que aún está pendiente de aceptar lo cancelara 
+automáticamente.
+{CC{cuando se ha aceptado un reto se va directamente a la arena de los retos,
+Allí hay un curandero por si se necesita curarse, si se sale al norte de ese
+sé irá directamente a la zona de combates, no se podrá salir de la arena
+hasta que no se haya completado el reto.
+
+
+{CR{cetar <personaje> {wTORNEO{c   -> para retar a otro personaje con normas de torneo (máximo 2 huidas,10 pergaminos y 10 pociones).
+{CC{cuando se acepta un reto con normas de torneo, los contendientes son 
+cancelados y sanados automáticamente al ser enviados a la arena.
+
+
+{CD{cesde las {wGradas{c se podrán seguir los combates, están al norte de la calle de los clanes 
+~
+
+0 REVERTIR~
+                                                                                
+{CH{cabilidad ofensiva de los Elementales que provoca un daño moderado y consigue debilitar la {WProtección{c del enemigo, revirtiendo cierta cantidad de protección sobre el elemental que uso esta habilidad.{x
+
+
+~
+
+0 ROBAR STEAL~
+{CS{cintaxis:{w robar coins <personaje>
+{CS{cintaxis:{w robar <objeto> <personaje>
+
+
+{CR{cobar, intenta extraer monedas u otros objetos del inventario del personaje seleccionado.
+{CE{cxisten sanciones por robar a otros jugadores, así que para ser un profesional
+del robo, primero debes practicar y así puede que no seas detectado ;).{x
+~
+
+0 SACRIFICAR INMOLAR INCINERAR SACRIFICE DONAR~
+{CS{cintaxis: {wsacrificar <cuerpo u objeto>
+
+
+{CS{cacrificar, sirve para ofrecer un cuerpo u objeto a Mota, quien te recompensara.
+{CL{ca naturaleza de la recompensa depende del cuerpo u objeto sacrificado.
+
+
+{CD{conar, con este comando envías un objeto al {wrastrillo{c, así otros jugadores
+podrán utilizarlo, debes de hacer esto en vez de tirarlos, así ayudas a los
+demás jugadores (mas info. {wayuda rastrillo{c).{x
+~
+
+0 SALIDAS EXITS OTEAR~
+{CS{cintaxis:{w salidas
+
+
+{CE{cste comando proporciona información sobre las salidas {wvisibles{c que existen
+en la habitación en la que te encuentras. {CDebes tener en cuenta que no siempre
+todas son visibles,{c prueba a ir en todas direcciones y de esta forma descubrirás
+las posibles salidas escondidas.
+
+
+{CO{ctear te permite ver los {wamigos/enemigos{c que tienes en las habitaciones contiguas.{x
+~
+
+0 SANTUARIO SANCTUARY~
+{CS{cintaxis:{w conjurar 'santuario' <personaje>
+
+
+{CS{cantuario, te vuelve más resistente ante los golpes que puedas recibir
+en la pelea, haciendo que el daño que te causen sea la mitad.{x
+~
+
+0 SCROLL~
+{CS{cintaxis:{w scroll
+{CS{cintaxis:{w scroll <número>
+
+
+{CE{cste comando sirve para variar el número de líneas que aparecen en la pagina
+(por defecto son 24).{x
+~
+
+1 SED SANGRE~
+{wSintaxis: {cSed de sangre
+{CS{ckill disponible solo para algunas clases, asesinos, ladrones y guerreros
+tienen la capacidad de acelerar y mejorar los daños causados por armas que causan 
+{Rhemorragias{c.
+
+
+
+~
+
+0 SEGUIR GRUPO FOLLOW GROUP NOSEGUIR~
+{CS{cintaxis:{w seguir <personaje>
+{CS{cintaxis:{w grupo
+{CS{cintaxis:{w grupo <personaje>
+{CS{cintaxis:{w noseguir
+
+
+{CS{ceguir, con este comando empezarás a seguir a otro jugador, para dejar
+de seguirle solo tienes que seguirte a ti mismo.
+{CN{coseguir, con este comando podrás evitar que te sigan, al volver a teclearlo
+te podrán volver a seguir.
+
+
+{CG{crupo <personaje>, de esta forma aceptas en tu grupo a alguien que ha
+comenzado a seguirte y así compartirán la experiencia que vayan
+adquiriendo. {CS{ci alguien del grupo es atacado, tú automáticamente te unirás
+a la pelea.
+{CP{cara que un personaje deje de formar parte de tu grupo, solo tienes que
+volver a teclear {w"grupo <personaje>"{c.
+
+
+{CG{crupo, sin argumento, muestra la composición del grupo y sus estadísticas.
+
+
+{CU{únicamente podrás formar grupo con jugadores que no estén 5 niveles por encima o por debajo de ti.{x
+~
+
+0 SEGUNDO SECUNDARIA SECOND~
+{CS{cintaxis:{w segundo <arma>
+
+
+{CP{cara poder blandir dos armas al mismo tiempo es necesario que sepas la habilidad
+{w"ambidiestro"{c, para más información teclea {w"ayuda ambidiestro"{c.
+
+
+{CS{ci ya tienes ambidiestro y quieres llevar una segunda arma solo tienes
+que usar el comando {w"segundo"{c seguido del arma para blandirla, tal y como figura mas arriba.
+
+
+{CD{cebes tener presente que el arma {wprincipal{c ha de pesar mas del {wdoble {cque la
+{wsecundaria{c para que puedas llevar ambas a la vez.{x
+~
+
+1 SLIST~
+Sintaxis: {cslist <clase/skill/spell>{x
+
+slist <clase>: Te muestra todas las habilidades que están disponibles
+para esta clase, así como el nivel al que se adquieren.
+
+slist <skill/spell>: Muestra alguna información sobre el spell. Las clases
+que lo tienen disponible, el nivel, el costo, el delay en beats (4 beats
+son un segundo), y qué tan rápido lo pueden practicar.
+
+Ejemplos:
+
+{Wslist seguidores_de_oteren{x
+{Wslist terremoto{x
+~
+
+0 SOCIALES SOCIALS~
+{CS{cintaxis:{w sociales 
+
+
+{CÉ{cste comando te proporciona la lista completa de las órdenes sociales del Mud. Solo teclea el nombre del social y un objetivo opcional, ejemplo {Y sonreir {c{x
+~
+
+0 SOFOCAR~
+                                                                                
+{CH{cabilidad ofensiva de los Elementales que hace un daño moderado a su enemigo
+consiguiendo eliminar la histeria, bendecir y delirar, debilitando la proteccion
+magica de la víctima durante un tiempo.{x
+
+
+{CS{ci el elemental está afectado por {WAturdir{c le costará mucho utilizar esta
+habilidad, al igual que si la víctima está afectada por la {WPiel Demonica{c le será más complicado que la puedan Sofocar.{x
+
+
+~
+
+0 SORTILEGIO~
+                                                                                
+{CH{cabilidad que tienen los elementales para transformar la energía de los hechizos que sus víctimas están afectadas, para transformarlas en ataques que dañan su propia vida, cuantos más hechizos tenga el enemigo, más daño producirá el sortilegio.{x
+
+
+{CS{colo si el elemental está afectado por {WAturdir{c vera reducida su capacidad de poder lanzar un sortilegio.{x
+~
+
+0 SOSIEGO CALMAR IMPETU~
+                                                                                
+{CH{cabilidad ofensiva de los Elementales que hace un daño moderado a su enemigo consiguiendo calmar a la víctima contrarrestando el Acelerar en el caso de que estuviera afectada por ella, también consigue debilitar la protección durante un tiempo.{x
+
+
+{CS{ci la víctima está afectada por {WSombra Envolvente{c tendrá una protección adicional a los efectos negativos del sosiego.{x
+~
+
+0 SPAM FLOOD~
+
+
+{CF{clood es el comando o comandos rápidamente sucedidos e innecesarios, 
+es decir repetir comandos muy rápidamente.
+
+
+{CS{cpam es la repetición continuada de comando o comandos innecesariamente entrados. Es decir, repetir muchas veces los comandos... no importa el tiempo en los que se use.
+
+
+{CD{cebes recordar que cualquiera de estos dos son constituyentes de {Rpenas {ca las que no estas excento por no saber anteriormente que son delito.{x 
+~
+
+0 SUCCION SUBCIONAR~
+                                                                                
+{CH{cabilidad ofensiva de los Elementales que hace un daño moderado, y succiona una
+ligera cantidad de vida/mana/move de sus víctimas, consiguiendo debilitarles a
+la vez que va recuperándose a su costa.{x
+
+
+~
+
+0 SUICIDIO SUICIDAR BORRAR SUICIDE DELETE~
+{CU{csa el comando {w'borrar'{c para eliminar tu personaje si no te gusta el que 
+has creado. 
+{CÉ{cste comando debe ser escrito dos veces, seguido de tu password o contraseña actual para que se ejecute, y no puedes ser forzado a teclearlo. 
+{C¡U{cna vez hecho no hay vuelta atrás!.{x
+~
+
+0 SUMMON~
+{CS{cintaxis:{w conjurar 'summon' <personaje o mobil>
+
+
+{CE{cste hechizo te permite traer al lugar donde estás a cualquier
+personaje o mob, salvo que este se encuentre en medio de una batalla.
+{CD{cebes tener en cuenta que funciona como la compuerta en cuanto a la
+diferencia de niveles, y para que sea exitoso el hechizo debes encontrarte
+en una habitación {w"no safe" {cdonde se pueda pelear (banco, curandero y otros son safe).
+{x
+~
+
+-1 SWING~
+{CS{cintaxis:{w swin{x
+
+
+{CE{cl swing solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un swing dependerá tanto del conocimiento del cuerpo a
+cuerpo como de la propia habilidad.{x
+
+
+{CL{cos swings entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre si pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+0 TELEPORTAR TELEPORT~
+{CS{cintaxis:{w conjurar <teleportar>
+
+
+{CE{cste hechizo te transporta desde el lugar donde te encuentras a cualquier 
+otro lugar de Petria elegido al azar.{x
+~
+
+0 TERREMOTO EARTHQUAKE~
+{CS{cintaxis:{w conjurar 'terremoto'
+
+
+{CE{cste hechizo afecta a cada enemigo que se encuentre en la misma 
+habitación. {CT{cen en cuenta que te pueden atacar como reacción al hechizo, y no funciona si tu oponente se encuentra flotando en el aire.{x
+~
+
+0 TESORERO MARKIN~
+{CS{cintaxis:{w tesorero oro <cantidad> 
+                tesorero puntos <cantidad>
+                tesorero retirar <cantidad>
+
+
+{CE{cl famoso {wMarkin{c es el tesorero de los clanes, y es a el a quien se le deben entregar los {wpuntos de quest clan{c que tengan los jugadores, así como el {Yoro{c que deseen donar a su clan. {CP{cara ello deben ocupar los comandos antes mencionados en su presencia en la gran {CC{ciudad {CPk.
+{CT{cienes que tener en cuenta que solo los {RR{reyes{c de tu clan podrán retirar oro de su cuenta, y que mensualmente el {CIn{cmortal a cargo de los clanes cobrara el mantenimiento directamente con Markin.{x
+~
+
+0 TICK ~
+{CM{cuchas de las acciones del juego están basadas en intervalos de tiempo, como
+los combates, las acciones de los monstruos autónomos, la recuperación de 
+vida, mana y movimiento, la duración de los hechizos, el tiempo...
+{CE{cl tiempo de recuperación de vida, mana y movimiento es vulgarmente conocido como {wTick{c. 
+{CE{cl promedio de un tick es de 30 segundos de tiempo real, aunque puede
+oscilar aleatoriamente entre 15 y 45 segundos.
+
+
+{CE{cl {w"AREA RESSETING" {c(momento en que el área se regenera y los mobs vuelven
+a la vida) tiene lugar cada 3 minutos si no hay nadie en ese área, y con
+frecuencia menor (15 min) si hay alguien.{C T{cen en cuenta que los objetos que hay en el suelo no se regeneraran si no hay nadie en el área cuando se produce el RESSETING.{x
+~
+
+0 TITULO TITLE~
+{CS{cintaxis:{w titulo <texto>
+
+
+{CE{cstablece el título de tu personaje.
+{CE{cjemplo:{w XXXXX "el maestro de magia"
+
+
+{CE{cl juego, en principio, usa como títulos de personajes los que tiene 
+preestablecidos. {CS{cin embargo, lo puedes cambiar en cualquier momento.
+
+
+{CS{ci mantienes la opción {wAutotitulo{c en posición {woff{c, conservarás el mismo título cada vez que cambies de nivel.
+{CR{cecuerda que puedes agregar color a tus títulos {w(ver ayuda color).{x
+~
+
+0 TORPEZA~
+                                                                                
+{CS{cin duda una de las habilidades más peligrosas que los elementales pueden usar, ya que dejan al enemigo a su merced durante un corto espacio de tiempo.{x
+
+
+{CL{ca torpeza afecta tanto a las posibilidades de acierto de los {WGolpes Criticos{c y {WAporreo Incesante{c como la posibilidad de {WParar{c y {WEsquivar{c golpes.{x{CT{cambien se ven mermadas las fuerzas para asir las armas pesadas, cayéndose al suelo ante tus ojos, las armas a {wdos manos{c tienen menos posibilidad de caer ya que son fuertemente sujetas por ambas manos.{x
+{CP{cor contra si el Elemental falla este ataque, le costará el doble de tiempo
+el recuperarse para lanzar en siguiente comando.{x
+
+
+~
+
+0 TRASPASAR 'PASS DOOR'~
+{CS{cintaxis:{w conjurar 'traspasar'
+
+
+{CE{cste hechizo te capacita para traspasar puertas cerradas.{x
+~
+
+0 VAMPIRO METAMORFO~
+{CR{caza metamorfo procedente del {wGork-ror.{x
+
+
+{CA{cfectado permanentemente por: {wgatovision, volar, vision nocturna.{x
+{CR{cesistente a: {wencantar, weapon, negative.{x
+{CV{culnerable a: {wlight{x
+{CH{cabilidades: {wrapida curacion, focus, regeneracion, mordisco.{x
+
+
+{CL{cos Vampiros son una raza muy poderosa tanto por sus habilidades innatas
+heredadas de los Gork-ror como a su resistencia a la magia negativa.{x
+
+
+{CL{ca gran capacidad de recuperación que poseen gracias a las habilidades de 
+Rápida curación y regeneración, unido a las succiones y mordiscos que drenan sangre, 
+hacen una raza bastante durable.{x
+
+
+{CP{cor contra su vulnerabilidad a la luz, merma algo sus capacidades.{x
+~
+
+0 VENENO POISON~
+{CS{cintaxis:{w conjurar 'veneno' <víctima>
+{CS{cintaxis:{w conjurar 'veneno' <objeto>
+
+
+{CE{cste hechizo reduce la {wfuerza{c de la víctima a la mitad, al igual que ralentiza el proceso de regeneración.
+{CS{ce puede utilizar también con comida, bebida, e incluso armas, aunque reduce drásticamente su efectividad.{x
+~
+
+0 VENTRILOCUO VENTRILOQUATE~
+{CS{cintaxis:{w conjurar 'ventrilocuo' <portavoz> <mensaje>
+
+
+{CE{cste hechizo te permite hacer que otros personajes u objetos digan
+lo que tu les indiques. {CL{cas víctimas sabrán que alguien les está
+utilizando, pero no serán capaces de averiguar de quién se trata.{x
+~
+
+0 VESTIR LLEVAR SOSTENER GUARDAR BLANDIR HOLD REMOVE WEAR WIELD~
+{CS{cintaxis:{w sostener <objecto>
+{CS{cintaxis:{w guardar  <objecto>
+{CS{cintaxis:{w llevar   <objecto>
+{CS{cintaxis:{w llevar todo
+{CS{cintaxis:{w blandir  <arma>
+
+
+{CS{costener, sirve para transportar luces, varitas y bastones.
+
+
+{CL{clevar y Vestir, son para ponerse el equipo.
+
+
+{CB{clandir, para sostener un arma en tu mano.
+
+
+{CL{clevar todo, implica sostener, blandir y llevar todo tu inventario.
+
+
+{CE{cs posible que no seas capaz de llevar algún objeto, debido a que su
+alineación no encaje con la tuya (ayuda {Yalineación{c), que pese demasiado,
+o que no tengas la experiencia suficiente aún.
+
+
+{CG{cuardar, sirve para poner algo de tu equipo en el inventario, así mismo 
+con la frase {w"guardar todo" dejarás de usar todo el equipo.{x
+~
+
+0 VIAJE~
+
+
+{CH{cabilidad de los elementales para moverse por el Mundo. Antes de poder viajar a un sitio se tiene que haber pasado por el y recordarlo. La capacidad para poder recordar los lugares va aumentando con el nivel, llegando a poder recordar hasta un maximo de cuatro lugares diferentes.{x
+
+
+{CL{cos comandos son:{x
+{w   Viaje{y Recordar{c       - Recuerda un lugar para luego hacer un viaje.{x
+{w   Viaje{y Recordar <pos>{c - Recuerda en una posición (máximo 4).{x
+{w   Viaje{y Lista{c          - Lista los lugares que se pueden viajar.{x
+{w   Viaje{y <pos>{c          - Viaja al lugar recordado en esa posición.{x
+{w   Viaje{y Olvidar <pos>{c  - Olvida el lugar recordado en esa posición.{x
+
+
+~
+
+0 VISIBLE~
+{CV{cisible, este comando es muy útil para cuando ya no deseas seguir oculto.{x
+~
+
+1 VISION VERDADERA~
+Sintaxis: conjurar {c'vision verdadera'{x
+Grupo: {xdeteccion{x
+Clases: {xMago{c
+
+Este poderoso hechizo permite al mago ver todo lo que le rodea al
+mismo tiempo, en vez de tener que lanzar cada hechizo por separado
+(detectar magia, invis, etc.). Como este conjuro es más poderoso y
+combina varios en uno mismo, cuesta un poco más de mana que los
+detectivos normales. Este spell permite ver magia, bondad, maldad,
+oculto, invisibilidad, y también permite ver en la oscuridad.
+~
+
+0 VOLAR FLY~
+{CS{cintaxis:{w conjurar 'volar' <personaje>
+
+
+{CE{cste hechizo capacita al personaje para volar.{x
+
+
+{CL{cas razas {wElian-lal{c y {wDraconianos{c al poseer alas, podran volar sin necesidad de conjurar el hechizo, usando el comando: {wvolar{x{x
+~
+
+0 $~
+
+#$

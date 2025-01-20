@@ -1,0 +1,838 @@
+#HELPS
+0 'ALIENTO ACIDO' ALIENTO FOGOSO' 'ALIENTO HELADO' 'ALIENTO GASEOSO' 'ALIENTO TORMENTOSO'~
+{CS{cintaxis:{w conjurar 'aliento acido' <víctima>
+{CS{cintaxis:{w conjurar 'aliento fogoso' <víctima>
+{CS{cintaxis:{w conjurar 'aliento helado' <víctima>
+{CS{cintaxis:{w conjurar 'aliento gaseoso'
+{CS{cintaxis:{w conjurar 'aliento tormentoso' <víctima>
+
+
+{CE{cstos hechizos se usan imitando a los dragones. {CT{cen cuidado cuando uses {wAliento 
+gaseoso{c porque afectara a todos los jugadores que haya en ese momento en
+la habitacion.
+{wAliento fogoso {cy {wAliento helado{c pueden romper objetos, {wAliento acido
+{cpuede danyar la proteccion.{x
+~
+
+0 'BENDITA NIEBLA' 'FAERIE FOG'~
+{CS{cintaxis:{w conjurar 'bendita niebla'
+
+
+{CE{cste hechizo te revela quienes son todos los personajes ocultos, escondidos o invisibles, que haya en la habitación.{x
+~
+
+0 'BUEN AURA' 'FAERIE FIRE'~
+{CS{cintaxis:{w conjurar 'buen aura' <víctima>
+
+
+{CE{cste hechizo incrementa (o disminuye) el {w"armor class"{c de la víctima. 
+{CP{cor cada nivel del personaje que lanza el hechizo, el armor class de la víctima es incrementado en dos puntos.{x
+~
+
+0 'CAUSAR LEVE' 'CAUSAR SERIO' 'CAUSAR CRITICO' 'PORRAZO' 'CAUSE LIGHT' 'CAUSE SERIOUS' 'CAUSE CRITICAL' HARM~
+{CS{cintaxis:{w conjurar 'causar leve'   <víctima>
+{CS{cintaxis:{w conjurar 'causar serio'  <víctima>
+{CS{cintaxis:{w conjurar 'causar critico'<víctima>
+{CS{cintaxis:{w conjurar 'porrazo'       <víctima>
+
+
+{CE{cstos hechizos {Rdañan{c a la víctima, entre más nivel tenga el hechizo, su efecto es mas dañino.{x
+~
+
+0 'CHUPAR ENERGIA' 'ENERGY DRAIN'~
+{CS{cintaxis:{w conjurar 'chupar energia' <víctima>
+
+
+{CE{cste hechizo extrae los puntos de experiencia, mana y movimiento de la víctima. Debes cuidar que este hechizo te vuelve un poco mas malo cada vez que lo usas.
+{x
+~
+
+0 'CONTROL ANIMAL'~
+{CS{cintaxis:{w conjurar 'control animal' <animal>
+
+
+{CE{cste hechizo permite controlar a cualquier mob del tipo animal, que no 
+te supere por mas de 5 niveles.{x
+~
+
+0 'CONTROL TIEMPO' 'CONTROL WEATHER'~
+{CS{cintaxis:{w conjurar 'control tiempo' mejor
+{CS{cintaxis:{w conjurar 'control tiempo' peor
+
+
+{CE{cste hechizo hace que el tiempo mejore o empeore.{x
+~
+
+0 'CREAR AGUA' 'CREATE WATER'~
+{CS{cintaxis:{w conjurar 'crear agua' <contenedor de liquidos>
+
+
+{CE{cste hechizo llena de agua un contenedor.{x
+~
+
+0 'CREAR COMIDA' 'CREATE FOOD'~
+{CS{cintaxis:{w conjurar 'crear comida'
+
+
+{CE{cste hechizo crea un champiñón mágico (seta) para comer.{x
+~
+
+0 'CREAR FUENTE' 'CREATE SPRING'~
+{CS{cintaxis:{w conjurar 'crear fuente'
+
+
+{CE{cste hechizo hace surgir del suelo un pozo mágico con las mismas propiedades que una fuente de agua.{x
+~
+
+0 'CREAR ZOMBIE'~
+{CS{cintaxis:{w conjurar 'crear zombie' <objeto>
+
+
+{CE{cste hechizo insufla vida a un cadaver, convirtiendole en un zombie
+que obedecera ciegamente a su creador. {CN{co funciona con ciertos cadaveres
+como los de jugadores o los de mobs que tengan mucho mas nivel que el
+que lanza el conjuro.{x
+~
+
+0 'CURAR DESLUMBRAR' 'CURE BLINDNESS'~
+{CS{cintaxis:{w conjurar 'curar deslumbrar' <personaje>
+
+
+{CC{con este hechizo devolverás la visión al jugador que quedo cegado con
+el hechizo {w"deslumbrar"{c.{x
+~
+
+0 'CURAR ENFERMO'~
+{CS{cintaxis:{w conjurar 'curar enfermo' <personaje>
+
+
+{CE{cste hechizo cura al personaje que ha sido infectado por terribles plagas.
+
+
+{x
+~
+
+0 'CURAR LEVE' 'CURAR CRITICO' 'SANAR' 'CURE LIGHT' 'CURE CRITICAL' HEAL~
+{CS{cintaxis:{w conjurar 'curar leve'    <personaje>
+{CS{cintaxis:{w conjurar 'curar critico' <personaje>
+{CS{cintaxis:{w conjurar 'sanar'         <personaje>
+
+
+{CE{cstos hechizos curan el daño causado a los personajes. 
+{CS{ci son de mayor nivel los efectos curativos también son mayores.
+
+
+{x
+~
+
+0 'CURAR VENENO' 'CURE POISON'~
+{CS{cintaxis:{w conjurar 'curar veneno' <personaje>
+
+
+{CE{cste hechizo cura al personaje que ha sido envenenado.{x
+~
+
+0 'DESTRUIR BONDAD'~
+{CS{cintaxis:{w conjurar 'destruir bondad' <víctima>
+
+
+{CH{cechizo de ataque, muy parecido al disipar bondad, pero mas potente.
+{CH{cace mas daño cuanto mas buena sea la víctima, pero no nunca a
+matarla. {CS{colo se puede lanzar si se tiene alineamiento malo o mas 
+bajo.{x
+~
+
+0 'DESTRUIR MALDAD'~
+{CS{cintaxis:{w conjurar 'destruir maldad' <víctima>
+
+
+{CH{cechizo de ataque, muy parecido al disipar maldad, pero mas potente.
+{CH{cace mas daño cuanto mas maligna sea la víctima, pero no llega nunca
+a matarla. {CS{colo se puede lanzar si se tiene alineamiento bueno o 
+mas alto.{x
+~
+
+0 'DESTRUIR NOMUERTO'~
+{CS{cintaxis:{w conjurar 'destruir nomuerto' <víctima>
+
+
+{CH{cechizo de ataque contra criaturas nomuertas, como vampiros o zombies.{x
+~
+
+0 'DETECTAR INVISIBILIDAD' 'DETECT INVIS'~
+{CS{cintaxis:{w conjurar 'detectar invisibilidad'
+
+
+{CE{cste hechizo te permite ver los objetos y personajes invisibles.{x
+~
+
+0 'DETECTAR MAGIA' 'DETECT MAGIC'~
+{CS{cintaxis:{w conjurar 'detectar magia'
+
+
+{CE{cste objeto te capacita para detectar los objetos magicos.{x
+~
+
+0 'DETECTAR MAL' 'DETECT EVIL'~
+{CS{cintaxis:{w conjurar 'detectar mal'
+
+
+{CE{cste hechizo te capacita para detectar a los personajes {Rmalos{c, serás 
+capaz de ver el {r(aura roja){c que les rodea.{x
+~
+
+0 'DETECTAR OCULTO' 'DETECT HIDDEN'~
+{CS{cintaxis:{w conjurar 'detectar oculto'
+
+
+{CE{cste hechizo te capacita para detectar a las criaturas ocultas.{x
+~
+
+0 'DETECTAR VENENO' 'DETECT POISON'~
+{CS{cintaxis:{w conjurar 'detectar veneno' <objeto>
+
+
+{CE{cste hechizo te avisa sobre la presencia de veneno en la comida o bebida.{x
+~
+
+0 'DISIPAR MAGIA' CANCELACION 'DISPEL MAGIC' CANCELLATION~
+{CS{cintaxis:{w conjurar 'disipar magia' <personaje>
+          conjurar 'cancelacion' <personaje>
+
+
+{CC{cualquiera de estos dos hechizos anulan los efectos mágicos que existen
+sobre un personaje determinado. {wDisipar magia {ces más limitado, y es un 
+hechizo de {wataque{c. {wCancelacion {cse puede usar con aliados, y es 
+mucho más efectivo y {Cno{c da lugar a un ataque. {CD{cesafortunadamente, anula los efectos tanto de los hechizos buenos como de los malos.
+
+
+{CL{ca posibilidad de disipar el hechizo depende del nivel de este, los hechizos
+permanentes, son muy difíciles de anular, y existen otros, como {Gv{geneno{c y {Dplaga{c, con los que no hay nada que hacer.{x
+~
+
+0 'DISIPAR MALDAD' 'DISPEL EVIL'~
+{CS{cintaxis:{w conjurar 'disipar maldad' <víctima>
+
+
+{CE{cste hechizo invoca la ira de Mota sobre una víctima {rdemoniaca{c. {CP{cuede resultar peligroso para personajes que no son puros de corazon.{x
+~
+
+0 'ELIMINAR MALDECIR' 'REMOVE CURSE'~
+{CS{cintaxis:{w conjurar 'eliminar maldecir' <personaje>
+{CS{cintaxis:{w conjurar 'eliminar maldecir' <objeto>
+
+
+{CE{cste hechizo anula la maldicion que recae sobre algun personaje u objeto.{x
+~
+
+0 'ENCANTAR ARMA' 'ENCHANT WEAPON'~
+{CS{cintaxis:{w conjurar 'encantar arma' <arma>
+
+
+{CE{cste hechizo sirve para encantar armas e incrementar el golpe, el daño
+y por consiguiente el nivel del arma.
+{CE{cl hechizo se puede utilizar varias veces sobre el mismo objeto, pero 
+ten cuidado porque lo puedes destruir. {CS{ci la diferencia de nivel con respecto al objeto es superior a 10, este explotara al instante :(.{x
+~
+
+-1 'ENCANTAR EQUIPO' 'ENCHANT ARMOR'~
+{CS{cintaxis:{w conjurar 'encantar equipo' <objeto>
+
+
+{CE{cste hechizo proporciona una poderosa proteccion magica, el incremento por
+cada conjuro es de uno o dos puntos. {CS{colo es valido si la diferencia de nivel no es superior a 10, de lo contrario el objeto explotara :(.{x
+~
+
+0 'ENCANTAR GENTE' 'CHARM PERSON'~
+{CS{cintaxis:{w conjurar 'encantar gente' <víctima>
+
+
+{CC{con este hechizo conseguirás, si tienes éxito, que tu víctima te siga fielmente y haga todo lo que le ordenes. 
+{CU{ctiliza el comando {wOrdenar{c para ese fin.
+{CT{ce convertirás, obviamente, en el {Cresponsable{c de todas las acciones de tus esclavos. 
+{CS{ci otro jugador ataca a alguno, el efecto es como si te atacara a ti
+personalmente.
+{CP{cara más información teclea {w"ayuda ordenar"{c.{x
+~
+
+0 'ESCUDO DE FE'~
+{CS{cintaxis:{w conjurar 'escudo de fe'
+
+
+{CA{cdalid del bien y la fe, un paladin puede usar el poder de su fe para
+usarlo en el combate. {CM{cientras se encuentre rodeado por el {C(escudo de fe){c,
+cada vez que el paladin reciba un ataque fisico, devolvera un ataque magico
+proporcional.
+{CT{cienes que tener en cuenta, que este "escudo de fe" ira consumiendo tu mana
+cada vez que sea utilizado, asimismo, si ya no tienes mana este no podra continuar
+defendiendote y se disipara.{x
+~
+
+0 'ESCUDO LUZ'~
+{CS{cintaxis:{w conjurar 'escudo luz'
+
+
+{CH{cechizo de proteccion que levanta un escudo de energia blanca alrededor
+tuyo. {CD{ca 25 puntos de armadura.{x
+~
+
+0 'ESCUDO NEGRO'~
+{CS{cintaxis:{w conjurar 'escudo negro' <víctima>
+
+
+{CH{cechizo de proteccion que levanta un escudo de energia negra alrededor
+tuyo.{C D{ca 15 puntos de armadura.{x
+~
+
+0 'ESPIRITU ANIMAL'~
+{CS{cintaxis:{w conjurar 'espiritu animal'
+
+
+{CE{cste hechizo conjura a las fuerzas de la naturaleza, las cuales
+brindaran mayor poder, entrega y arrojo en el combate a quien este
+bajo su influencia.{x
+~
+
+0 'FUERZA OSCURA'~
+{CS{cintaxis:{w conjurar 'fuerza oscura'
+
+
+{CH{cechizo que aumenta la fuerza desde 1 hasta 6, dependiendo del nivel
+del jugador que lo lanza/recive. {CS{colo se puede usar si se tiene alineamiento
+malo o mas bajo, y sobre uno mismo.{x
+~
+
+0 'GOLPE ACIDO' TOQUE ARDIENTE' 'SPRAY' 'METEORITO' 'RAYO PODEROSO' 'MISIL MAGICO' 'GOLPE DE AGARRE' 'RAYO LETAL'~
+{CS{cintaxis:{w conjurar 'golpe acido'    <víctima>
+{CS{cintaxis:{w conjurar 'toque ardiente  <víctima>
+{CS{cintaxis:{w conjurar 'spray'          <víctima>
+{CS{cintaxis:{w conjurar 'meteorito'      <víctima>
+{CS{cintaxis:{w conjurar 'rayo poderoso'  <víctima>
+{CS{cintaxis:{w conjurar 'misil magico'   <víctima>
+{CS{cintaxis:{w conjurar 'golpe de agarre'<víctima>
+{CS{cintaxis:{w conjurar 'rayo letal'     <víctima>
+
+
+{CE{cstos son hechizos {wofensivos{c, que {Rdañan{c a la víctima. {CC{cuanto mayor sea el nivel del hechizo, mayor es el daño que produce.
+Algunos tienen efectos devastadores extras, por ejemplo con {w"spray"{c además de dañar podrás deslumbrar a tu oponente.
+{CE{cntre más inteligente es tu persona, es mayor el daño que produce cada uno de estos hechizos.
+{x
+~
+
+0 'INSPIRACION DEMONIACA'~
+{CS{cintaxis:{w conjurar 'inspiracion demoniaca'
+
+
+{CH{cechizo que da mas hitroll a quien lo lance. {CS{colo se puede lanzar si
+se tiene alineamiento malo o mas bajo, y sobre uno mismo.{x
+~
+
+0 'INSPIRACION DIVINA'~
+{CS{cintaxis:{w conjurar 'inspiracion divina'
+
+
+{CH{cechizo que da mas hitroll a quien lo lance. {CS{colo se puede lanzar si
+se tiene alineamiento bueno o mas alto y sobre uno mismo.{x
+~
+
+0 'INVOCAR RAYO' 'CALL LIGHTNING'~
+{CS{cintaxis:{w conjurar 'invocar rayo'
+
+
+{CE{cste hechizo únicamente funciona en lugares abiertos (en habitaciones cerradas no), y solo cuando hace mal tiempo.
+{CI{cnvoca a Mota para que lance poderosos relámpagos.
+
+
+
+
+{x
+~
+
+0 'IRA DEMONIACA'~
+{CS{cintaxis:{w conjurar 'ira demoniaca'
+
+
+{CH{cechizo de ataque. {CM{cuy parecido al destruir bondad, pero hace mas daño
+y tiene efecto de area. {CS{colo se puede lanzar si se tiene alineamiento
+malo o mas bajo.{x
+~
+
+0 'IRA DIVINA'~
+{CS{cintaxis:{w conjurar 'ira divina'
+
+
+{CH{cechizo de ataque. {CM{cuy parecido al destruir maldad, pero hace mas daño
+y tiene efecto de area. {CS{colo se puede lanzar si se tiene alineamiento
+bueno o mas alto.{x
+~
+
+0 'LOCALIZAR OBJETO' 'LOCATE OBJECT'~
+{CS{cintaxis:{w conjurar 'localizar objeto' <objeto>
+
+
+{CE{cste hechizo revela el lugar donde está un objeto o los personajes 
+y mobs que lo lleven.{x
+~
+
+0 'LUZ CONTINUA' 'CONTINUAL LIGHT'~
+{CS{cintaxis:{w conjurar 'luz continua'
+{CS{cintaxis:{w conjurar 'luz continua' <objeto>
+
+
+{CE{cste hechizo crea una bola de luz, la cual puedes llevar como fuente de
+iluminacion, que durara indefinidamente. 
+{CE{cste objeto es susceptible de ser encantado.{x
+~
+
+0 'LUZ PROTECTORA'~
+{CS{cintaxis:{w conjurar 'luz protectora'
+
+
+{CH{cechizo de proteccion que te envuelve en luz semisolida,
+dandote una proteccion extra contra los golpes.{C D{ca 20 puntos de
+armadura.{x
+~
+
+0 'MENTE FUERTE'~
+{CS{cintaxis:{w conjurar 'mente fuerte'
+
+
+{CH{cechizo que te protege contra los efectos del grupo mental de los Runk (dormir,
+encantar gente, miedo y distraccion), y en un 20% del hechizo mute de los Runk.
+{CE{cste conjuro no se puede cancelar.{x
+~
+
+0 'OPERACION SEXUAL' 'CHANGE SEX'~
+{CS{cintaxis:{w conjurar 'operacion sexual' <víctima>
+
+
+{CE{cste hechizo cambia temporalmente de {Ms{Ye{Cx{Ro {ca la víctima.{x
+~
+
+0 'PALABRAS DE REGRESAR' 'WORD OF RECALL'~
+{CS{cintaxis:{w conjurar 'palabras de regresar'
+
+
+{CE{cste hechizo duplica el exito que tiene la habilidad de {wRegresar{c,
+y tiene su mismo efecto.{x
+~
+
+0 'PIEL DE CORTEZA'~
+{CS{cintaxis:{w conjurar 'piel de corteza'
+
+
+{CC{como los arboles que usan su corteza para defenderse, este hechizo
+brindara proteccion a quien lo use.{x
+~
+
+0 'PIEL DEMONIACA'~
+{CS{cintaxis:{w conjurar 'piel demoniaca'
+
+
+{CH{cechizo de proteccion que convierte tu piel en una piel de
+demonio muy resistente a los golpes. {CD{ca 15 puntos de armadura.{x
+~
+
+0 'PROTECCION SAGRADA'~
+{CS{cintaxis:{w conjurar 'proteccion sagrada'
+
+
+{CH{cechizo de proteccion muy poderoso que te da una armadura extra
+bendecida por los propios dioses. {CD{ca 45 puntos de armadura.{x
+~
+
+0 'RAYO DE CORRUPCION'~
+{CS{cintaxis:{w conjurar 'rayo de corrupcion' <víctima>
+
+
+{CC{con este conjuro se crea una puerta a un plano de energía negativa, y el
+chorro de energía será tal que dañará a los seres bondadosos, aunque no afectara a los malvados.
+
+
+{x
+~
+
+0 'RAYO NEGRO' 'BOLA NEGRA' 'SOMBRAS ASESINAS' 'TENTACULOS AVERNO'~
+{CS{cintaxis:{w conjurar 'rayo negro' <víctima>
+{CS{cintaxis:{w conjurar 'bola negra' <víctima>
+{CS{cintaxis:{w conjurar 'sombras asesinas' <víctima>
+{CS{cintaxis:{w conjurar 'tentaculos averno' <víctima>
+
+
+{CH{cechizos de ataque, ordenados de menor a mayor daño.
+{CA{cl ir subiendo de nivel iras ganando tentaculos hasta alcanzar
+los cuatro debastadores del averno.{x
+~
+
+0 'SACRIFICIO RITUAL'~
+{CS{cintaxis:{w conjurar 'sacrificio ritual' <objeto>
+
+
+{CE{cste hechizo permite al conjurador recuperar mana haciendo un sacrificio
+ritual con los cadaveres que encuentre.{x
+~
+
+0 'SOMBRA ENVOLVENTE'~
+{CS{cintaxis:{w conjurar 'sombra envolvente'
+
+
+{CH{cechizo de proteccion que te envuelve en sombras semisolidas.
+{CD{ca 30 puntos de armadura.{x
+~
+
+0 'TODO INVISIBILIDAD' INVISIBILIDAD INVIS 'MASS INVIS' INVISIBLITY~ 
+{CS{cintaxis:{w conjurar 'invisibilidad' <personaje>
+{CS{cintaxis:{w conjurar 'invisibilidad' <objeto>
+{CS{cintaxis:{w conjurar 'todo invisibilidad'
+
+
+{CI{cnvisivilidad, sirve para hacer invisible un objeto o personaje.
+{C E{cl personaje se volverá visible de nuevo cuando ataque.
+
+
+{CT{codo invisibilidad, vuelve invisibles a todos los personajes de tu
+grupo incluido tú.{x
+~
+0 ALINEACION 'KNOW ALIGNMENT'~
+{CS{cintaxis:{w conjurar 'alineacion' <personaje>
+
+
+{CC{con este hechizo podrás ver la alineación de cualquier otro personaje.
+
+
+{x
+~
+
+0 'TOQUE FRIO' 'CHILL TOUCH'~
+{CS{cintaxis:{w conjurar 'toque frio' <víctima>
+
+
+{CE{cste hechizo daña a la víctima y reduce un poco su fuerza.{x
+~
+
+0 ABRASAR FLAMESTRIKE~
+{CS{cintaxis:{w conjurar 'abrasar' <víctima>
+
+
+{CE{cste hechizo causa daño a la víctima elegida.{x
+~
+
+1 ANTIAGRESION~
+Sintaxis: conjurar {cantiagresionx{x
+
+Este conjuro te rodea con un aura de calma que evita que te ataquen
+los mobs agresivos. Es un spell personal, así que no se puede conjurar
+sobre otro jugador.
+~
+
+0 BENDECIR BLESS~
+{CS{cintaxis:{w conjurar bendecir <personaje>
+{CS{cintaxis:{w conjurar bendecir <objeto>
+
+
+{CE{cste hechizo se puede emplear tanto con personajes como con objetos.
+{CC{conferirá una mayor resistencia en combate, y te ayudará a no fallar
+en algunos hechizos.{x
+~
+
+0 BONDAD~
+{CG{crupo de hechizos exclusivo de los {Wpaladines{c de {GPetria{c. 
+{CC{cuando adquieres este grupo, adquieres los siguientes {Wspells{c:
+
+{CM{cana              >>> Recuperar energía para conjurar hechizos a cambio de movimiento.               
+{CE{cscudo de fe      >>> Convierte parte del daño recibido, en energía que golpea al enemigo.     
+{CR{cayo de sinceridad>>> Ofrece un ataque poderoso contra enemigos malignos.
+~
+
+0 COMPUERTA~
+{CC{con este poderoso hechizo abrirás una puerta que te conducirá a cualquier
+otra criatura que tú indiques, se encuentre donde se encuentre (exceptuando
+habitaciones de dioses, privadas o de las que no se puede regresar).
+{CE{csta puerta te transportará tanto a ti como a tu mascota, pero no a los 
+miembros de tu grupo.
+{CN{co podrás aplicar este hechizo sobre personajes con los que tengas una 
+diferencia superior a tres niveles y te encontrarás con algunos personajes
+que son inmunes.
+{CS{ci perteneces a algún {wclan{c, solo los tus compañeros serán capaces de llegar a donde tú estás con este hechizo.
+
+
+{x
+~
+
+0 DEBILITAR WEAKEN~
+{CS{cintaxis:{w conjurar 'debilitar' <víctima>
+
+
+{CE{cste hechizo reduce la fuerza de la víctima en dos puntos.{x
+~
+
+1 DEFENSA RECIA~
+{YHechizo {WD{wefensa Recia{c
+{c
+{CC{con este hecho se consigue endurecer todos los músculos del cuerpo y se es 
+capaz de bloquear ciertos ataques muy dañinos.{x
+
+
+{CP{crotege contra: {wkui ken{c en un {w30%{x, {wempalar 50%{x, {wpunyaladas 80%{x y {wflechas 100%{x
+
+
+{CS{colo está disponible para familias que lleguen al {WR{wango {WH{widalgo{c.{x
+~
+
+0 DESLUMBRAR BLINDNESS~
+{CS{cintaxis:{w conjurar deslumbrar <víctima>
+
+
+{CE{cste hechizo {wdeslumbra{c a la víctima dejándola ciega, el tiempo en
+que se demore en curarse depende del nivel que tengas, aunque se puede eliminar el efecto de este hechizo con otro, el {w"curar deslumbrar"{c.{x
+~
+
+0 DISTRACCION~
+{CS{cintaxis:{w conjurar 'distraccion' <víctima>
+
+
+{CE{cste hechizo hace que a la víctima le sea mas dificil concentrarse,
+reduciendo las posibilidades de que lanze un conjuro con exito.{x
+~
+
+0 DORMIR SLEEP~
+{CS{cintaxis:{w conjurar 'dormir' <víctima>
+
+
+{CE{cste hechizo pone a dormir como un angelito a la víctima, con esto
+es más facil robarle y hacerle otro tipo de cosas *grin* :D.{x
+~
+
+0 ESCAMAS DE DRAGON~
+Hechizo {WE{wscamas de Dragon{c
+{c
+Los draconianos en edad adulta recubren su cuerpo en escamas 
+que al ser golpeadas con algún arma puede causar rebote
+al atacante proporcionándole un daño adicional.
+El hechizo proporciona una bonificación de +2 a la fuerza pero -1 a la destreza.
+{x
+
+
+{CS{colo disponible con Rango Dragón de las Familias.{x
+{CE{cn rango de familia Dragón, se dará automáticamente disponibles del hechizo.{x
+~
+
+0 ESCUDO 'PIEL DE PIEDRA' SHIELD 'STONE SKIN'~
+{CS{cintaxis:{w conjurar 'escudo'
+{CS{cintaxis:{w conjurar 'piel de piedra'
+
+
+{CE{cscudo, proporciona 20 puntos de proteccion.
+
+
+{CP{ciel de piedra, proporciona 40 puntos de proteccion.{x
+~
+
+1 ESCUDO HIELO~
+{YHechizo {WE{wscudo de hielo{c
+{c
+{CH{cechizo con el cual se consigue proteger todo el equipo que llevas{x
+
+
+{CS{colo se consigue con {WQ{wuest especiales de Familia{c.{x
+~
+
+0 GATOVISION INFRAVISION~
+{CS{cintaxis:{w conjurar 'gatovision' <personaje>
+
+
+{CE{cste hechizo permite ver a las criaturas de sangre caliente incluso en
+la oscuridad, también permite ver las salidas en una habitación.{x
+~
+
+0 IDENTIFICAR IDENTIFY~
+{CS{cintaxis:{w conjurar 'identificar' <objeto>
+
+
+{CE{cste hechizo proporciona información detallada sobre un objeto.{x
+~
+
+0 MALDECIR CURSE~
+{CS{cintaxis:{w conjurar 'maldecir' <personaje>
+
+
+{CE{cste hechizo reduce la potencia de pelea de un personaje y su protección frente a otros hechizos. 
+{CT{cambien vuelve al jugador indigno frente a los ojos de Mota e incapaz de {wRegresar {c(no podra hacer recall).
+{CE{cste hechizo se puede utilizar con el equipo de forma que sea mas
+poderoso contra monstruos buenos.{x
+~
+
+0 MANA~
+{CS{cintaxis:{w conjurar 'mana' <objetivo>
+
+
+{CE{cl {wmana{c es la energia necesaria por cualquier personaje para efectuar
+un hechizo, asi como el {wmovimiento{c sirve para caminar, y cuando ya no 
+tienes movimiento no puedes desplazarte, cuando no tienes mana no podras
+seguir conjurando hechizos. 
+
+
+{CE{cl conjuro mana solo lo pueden ocupar los de clase paladin quienes
+pueden canalizar su vitalidad y tras concentrarse convertir parte
+de su movimiento en mana. {CT{cambien puede usarlo para aumentar el poder magico
+de otros. {CP{cero cuidado, necesitaras un minimo de mana, para que funcione.{x
+~
+
+0 MIEDO~
+{CS{cintaxis:{w conjurar 'miedo' <víctima>
+
+
+{CE{cste hechizo hace entrar a la víctima en panico, haciendola huir del combate.{x
+~
+
+0 MUTE~
+{CS{cintaxis:{w conjurar 'mute' <objetivo>
+
+
+{CS{ci un personaje está afectado por mute, tendrá cortada la opción de poder lanzar hechizos, tanto por conjurar como mediante pergaminos, varitas o/y bastones.{x
+~
+
+0 NECROFAGIA~
+{CS{cintaxis:{w conjurar 'necrofagia' <objeto>
+
+
+{CE{cste hechizo permite al conjurador recuperar vida al comer cadaveres.{x
+~
+
+0 PARALIZAR~
+{CS{cintaxis:{w conjurar 'paralizar' <víctima>
+
+
+{CU{cn brujo puede tratar de paralizar a una víctima, provocándole un shock que le deja aturdido durante unos instantes, en los que no puede realizar
+ninguna acción.
+{x
+~
+
+1 PIEL DRAGON~
+{YHechizo {WP{wiel de Dragon{c
+{c
+{CH{cechizo con el cual se aumenta considerablemente la protección.{x
+
+
+{CS{colo se consigue con {WQ{wuest especiales de Familia{c.{x
+{CE{cn rango de familia Dragón, el hechizo estará disponible.{x
+~
+
+0 PIRA~
+{CS{cintaxis:{w conjurar 'pira' <víctima>
+
+
+{CU{cn brujo es capaz de quemar el poder mágico de sus víctimas. 
+{CE{cl conjuro de pira quita mana a la víctima.{x
+~
+
+0 PROTECCION ARMOR~
+{CS{cintaxis:{w conjurar proteccion <personaje>
+
+
+{CE{cste hechizo aumenta la {wproteccion{c del personaje en 20 puntos.{x
+~
+
+0 RAICES~
+{CS{cintaxis:{w conjurar raices <víctima>
+
+
+{CC{con este conjuro un ranger puede inmovilizar a su víctima haciendo crecer raíces y zarzas a su alrededor, de manera que la víctima no puede moverse ni
+zafarse del combate, y pierde protección y ataques por culpa de las raíces.{x
+~
+
+0 REFRESCAR REFRESH~
+{CS{cintaxis:{w conjurar 'refrescar' <personaje>
+
+
+{CE{cste hechizo incrementa los puntos de movimiento de quien lo recibe, la 
+cantidad de estos últimos dependen del nivel de quien lanza el spell.{x
+~
+
+0 SANTUARIO SANCTUARY~
+{CS{cintaxis:{w conjurar 'santuario' <personaje>
+
+
+{CS{cantuario, te vuelve más resistente ante los golpes que puedas recibir
+en la pelea, haciendo que el daño que te causen sea la mitad.{x
+~
+
+0 SUMMON~
+{CS{cintaxis:{w conjurar 'summon' <personaje o mobil>
+
+
+{CE{cste hechizo te permite traer al lugar donde estás a cualquier
+personaje o mob, salvo que este se encuentre en medio de una batalla.
+{CD{cebes tener en cuenta que funciona como la compuerta en cuanto a la
+diferencia de niveles, y para que sea exitoso el hechizo debes encontrarte
+en una habitación {w"no safe" {cdonde se pueda pelear (banco, curandero y otros son safe).
+{x
+~
+
+0 TELEPORTAR TELEPORT~
+{CS{cintaxis:{w conjurar <teleportar>
+
+
+{CE{cste hechizo te transporta desde el lugar donde te encuentras a cualquier 
+otro lugar de Petria elegido al azar.{x
+~
+
+0 TERREMOTO EARTHQUAKE~
+{CS{cintaxis:{w conjurar 'terremoto'
+
+
+{CE{cste hechizo afecta a cada enemigo que se encuentre en la misma 
+habitación. {CT{cen en cuenta que te pueden atacar como reacción al hechizo, y no funciona si tu oponente se encuentra flotando en el aire.{x
+~
+
+0 TRASPASAR 'PASS DOOR'~
+{CS{cintaxis:{w conjurar 'traspasar'
+
+
+{CE{cste hechizo te capacita para traspasar puertas cerradas.{x
+~
+
+0 VENENO POISON~
+{CS{cintaxis:{w conjurar 'veneno' <víctima>
+{CS{cintaxis:{w conjurar 'veneno' <objeto>
+
+
+{CE{cste hechizo reduce la {wfuerza{c de la víctima a la mitad, al igual que ralentiza el proceso de regeneración.
+{CS{ce puede utilizar también con comida, bebida, e incluso armas, aunque reduce drásticamente su efectividad.{x
+~
+
+0 VENTRILOCUO VENTRILOQUATE~
+{CS{cintaxis:{w conjurar 'ventrilocuo' <portavoz> <mensaje>
+
+
+{CE{cste hechizo te permite hacer que otros personajes u objetos digan
+lo que tu les indiques. {CL{cas víctimas sabrán que alguien les está
+utilizando, pero no serán capaces de averiguar de quién se trata.{x
+~
+
+1 VISION VERDADERA~
+Sintaxis: conjurar {c'vision verdadera'{x
+Grupo: {xdeteccion{x
+Clases: {xMago{c
+
+Este poderoso hechizo permite al mago ver todo lo que le rodea al
+mismo tiempo, en vez de tener que lanzar cada hechizo por separado
+(detectar magia, invis, etc.). Como este conjuro es más poderoso y
+combina varios en uno mismo, cuesta un poco más de mana que los
+detectivos normales. Este spell permite ver magia, bondad, maldad,
+oculto, invisibilidad, y también permite ver en la oscuridad.
+~
+
+0 VOLAR FLY~
+{CS{cintaxis:{w conjurar 'volar' <personaje>
+
+
+{CE{cste hechizo capacita al personaje para volar.{x
+
+
+{CL{cas razas {wElian-lal{c y {wDraconianos{c al poseer alas, podran volar sin necesidad de conjurar el hechizo, usando el comando: {wvolar{x{x
+~
+
+0 $~
+
+#$

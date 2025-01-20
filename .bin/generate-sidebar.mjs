@@ -1,0 +1,37 @@
+#!/usr/bin/env node
+import path from "path";
+import * as fs from "fs/promises"
+
+async function fetchToC(contentDir) {
+  const files = await fs.readdir(contentDir);
+  return files.filter((file) => path.extname(file) === ".md")
+}
+
+function generateSidebarContents(baseUrl) {
+  return async (toc) => {
+    const filenameToMarkdown = (filename) => {
+      const parts = filename.split("--");
+      const padding = "  ".repeat(parts.length);
+      const pageName = parts.pop().replace(".md", "");
+      return `${padding}* [${pageName}](${baseUrl}/${filename})`;
+    };
+    return toc.map(filenameToMarkdown).join("\n");
+  };
+}
+
+function saveSidebarFile(sidebarFilename) {
+  return async (sidebarContents) => {
+    console.log(`Writing sidebar to ${sidebarFilename}`);
+    return fs.writeFile(sidebarFilename, sidebarContents);
+  };
+}
+
+async function main() {
+  // Collect the ToC and generate the sidebar with it
+  return fetchToC(process.cwd())
+    .then(generateSidebarContents("https://example.org/wiki"))
+    .then(saveSidebarFile("_Sidebar.md"));
+}
+
+// Collect the ToC and generate the sidebar with it
+await (main().catch(console.error));

@@ -1,0 +1,688 @@
+#HELPS
+10 'AJUSTICIAR'~
+{CP{cara terminar con la vida de una víctima con cualquier arma, mientras que está moribunda.
+{CS{colo se puede ajusticiar estando en modo de combate {wJUSTICIERO{c y en {wPK{c.
+{CS{ce activa con {wQuest de Familia{c.
+
+
+{CC{comando asociado {wJUSTICIERO{c.{x
+~
+
+0 'CONDES' 'CONDE' 'SALTO'~
+{CC{conde es el título que obtiene aquel personaje perteneciente a algún Clan que luego
+de lograr algunos requisitos puede obtener este galardón y con ello beneficios para su clan.
+
+
+{CL{cos requisitos para lograr este nombramiento son las siguientes:
+
+
+{CE{cstar en la zona de rango PK de {rnivel 3{c o superior ({w"ayuda zona pk"){c
+{CQ{cue su Clan tenga el Condado {RD{rominado
+{CE{cstar dentro de los niveles del Condado
+{CT{cener dinero suficiente como para que se otorgue ese galardón.
+
+
+{CE{cn los Condados que exista un Conde se irán reuniendo automáticamente {wpuntos de quest de clan{c que se pueden ir recogiendo.
+
+
+{CL{cos comandos asociados a este Título son los siguientes:
+{CC{condado {wInfo {cdará información específica del condado en el que se esta.
+{CC{condado {wConde {csi se cumplen las condiciones anteriormente descritas, el Pj sera nombrado Conde.
+{CC{condado {wPuntos {cel Conde recogerá los puntos de quest de condado asociados a ese condado.
+{CC{condado {wDimitir{c con este comando el Conde podrá renunciar a su cargo.
+{CC{condado {wSalto {ccon este comando el Conde podrá llegar "de un salto" al condado Dominado
+                    {ccostara 1 punto de quest de clan activarla y será por tiempo limitado (dependiendo de si 
+                    {cel conde recoge periódicamente los puntos acumulados del condado).
+{CC{condado {wMejorar{c con este comando el Conde podrá mejorar el Peso de Conquista (max 50).
+{CC{condado {wCurar{c el conde puede curar las diferentes afecciones que puede hacer bajar el Peso del Condado
+                    {c<Hb> Hambruna, <Pg> Plaga o <PN> Peste Negra.
+{CS{caltar {wlista{c para ver los posibles saltos (primero tiene que estar activada la opción de salto)
+{CS{caltar {w(nombre del condado) {cpara llegar a el de un salto (Como para poder dar un salto de esas dimensiones, el coste de los saltos será de una cuarta parte del movimiento total que tenga el jugador).
+
+
+{x
+~
+
+10 'DECAPITAR'~
+{CP{cara cortar la cabeza de una víctima con un {wHacha{c, mientras que está moribunda.
+{CS{colo se puede decapitar estando en modo de combate {wJUSTICIERO{c y en {wPK{c.
+{CS{ce activa con {wQuest de Familia{c.
+                                                                                
+{CC{comando asociado {wJUSTICIERO{c.{x
+~
+
+10 'DEGOLLAR'~
+{CP{cara cortar el cuello de una víctima con una Daga, mientras que está moribunda.
+{CS{colo se puede degollar estando en modo de combate {wJUSTICIERO{c y en {wPK{c.
+{CS{ce activa con {wQuest de Familia{c.
+
+
+{CC{comando asociado {wJUSTICIERO{c.{x
+~
+
+1 'ENGARZAR'~
+{CE{cngarzar es una de las habilidades asociadas a la Orfebrería, y consiste en
+engarzar una gema (ya pulida) en una anillo/collar creado con Orfebrería.{x
+{CC{con ello se consigue sumar las mejoras del objeto creado con Orfebrería con las mejoras de la gema engarzada.{x
+{CS{colo se puede engarzar Gemas en objetos de material Oro o Plata.{x
+
+
+{CC{comando: {wengarzar <gema> <objeto>{x
+~
+
+0 'FAMILIA' 'CASAS'~
+{CS{cólo se permite una Casa o Familia por Persona.
+En la familia los jugadores irán metiendo todos sus personajes con la opción Ingresar.
+                                                                                                                                               
+{wComandos{c:
+          {wFamilia {cingresar {y<nombre_de_la familia> <password>
+          {wFamilia {cestadísticas 
+          {wFamilia {cmail {y<mail>
+          {wFamilia {cweb {y<web>
+          {wFamilia {cpassword {y<password>
+          {wFamilia {cregresar {y<crear>
+          {wFamilia {cbanco crear{c
+          {wFamilia {cquest
+                  {cquest pedir {y<tipo>
+          {wFamilia {caprender {y<habilidad>
+          {wFamilia {croom lista{c
+                  {croom crear {y<direccion>
+                  {croom nombre {y<nombre de la habitación>
+                  {croom descripción {y-
+                       {cdescripcion {y+ <descripción a anyadir>
+                  {croom conectar {y<dirección> <vnum habitación a conectar>
+                  {croom desconectar {y<dirección>
+                  {croom invitar {ytodos
+                       {cinvitar {ynadie
+                       {cinvitar {y<clan|familia|player|raza|profesión>
+          {wFamilia {ccanje{c
+
+
+{CP{cara usar los comandos de Familia Room se tienen que terminar varios Quest de Familia hasta conseguir superar el Rango de Inicial y estar dentro de una Habitación propia de la Familia.{x
+{CP{cara aprender una habilidad de Familia, primero se ha de completar un quest de familia de habilidad, y puede ser aprendida por cualquier personaje de la familia que cumpla los requisitos de la habilidad. {x
+{CL{cos costes de construccion de las casas son:{x
+   {ycrear{c   = 1000        {ydescripcion{c = 50
+   {ynombre{c  = 200         {yconectar{c    = 100
+   {yinvitar{c = 10          {ydesconectar{c = 100{x
+{CE{cn la Ciudad de New Thalos hay disponibles varios terrenos para empezar a construir las Casas. (Consultar con Imp){x
+{CP{cara poder Crear un punto de regreso a la Casa (FRegresar) se ha de poseer una Casa de un mínimo de tres Habitaciones y el coste de creación es de 3.500 puntos de Familia. {CP{cara crearlo usar el comando {wfamilia regresar crear{c en la habitación de dentro de la Casa que querais que sea el punto de regreso con el comando {wfregresar{c.{x
+{CP{cara poder generar un Banco Familiar se ha de poseer una Casa de un mínimo de tres Habitaciones y el coste de creación es de 5.000 puntos de Familia.{x
+{CE{cl Banco Familiar pueden usarlo todos los miembros de la Familia. {CL{ca cuenta la lleva el Banquero de Midggard sin coste alguno, aunque se puede hacer cualquier operación en el Banco Familiar desde cualquier punto de Petria (con un coste mínimo de 1 puntos de Familia).{x
+
+
+{CL{cos comandos para usar el Banco Familiar:
+          {wFSaldo{c para saber el Saldo del Banco Familiar.{x
+          {wFDepositar{c para depositar coins de oro en el Banco de la Familia.{x
+          {wFReintegrar{c reintegrar oro del Banco la la familia.{x
+
+
+{WF{wamilia canje{c canjea 1000 puntos de familia por 100 cupones del probador 
+(a partir de rango Dragón irá dando más puntos de canje), es preciso tener un 
+Banco y una Tienda (no canjea por cupones si el resultado del canje deja por
+debajo de 3000 puntos de familia).{x
+~
+
+10 'JUSTICIERO'~
+{CP{cara activar/desactivar el {wModo de Combate Justiciero{c.
+{CE{cstando en este modo de combate, las víctimas de combate pk se quedan moribundas para poder ser más tarde {wdegolladas{c o {wdecapitadas{c.
+{CS{colo se activa este modo con {wQuest de Familia{c.
+
+
+{CC{comandos asociados {wDEGOLLAR{c y {wDECAPITAR{c.{x
+~
+
+0 'ORFEBRERIA'~
+{CL{ca habilidad de Orfebrería es la capacidad de moldear minerales fundidos para hacer pequenyos objetos valiosos como pueden ser anillos y collares.{x
+
+
+{CP{cara poder crear un buen objeto, lo ideal es engarzarle una gema previamente pulida.{x
+
+
+{CC{comando: {worfebrería <anillo|sortija|collar|colgante|pulsera> <mineral> (descrip){x
+
+
+{CO{ctros comados asociados:{x
+         {wpulir <gema>{x
+         {wengarzar <gema> <objeto>{x
+~
+
+1 'PULIENDO'~
+-               {CDiamante    Rubi     Zafiro   Esmeralda Amatista  Turquesa{x 
+-              ----------,---------,---------,---------,---------,---------
+{yFuerza         {x|    X    |         |    X    |    X    |    X    |         |
+{yDestreza       {x|    X    |         |    X    |    X    |         |    X    |
+{yInteligencia   {x|    X    |    X    |    X    |    X    |         |         |
+{ySabiduria      {x|    X    |    X    |         |    X    |    X    |         |
+{yConstitucion   {x|    X    |         |    X    |         |    X    |    X    |
+{yHit Point      {x|    X    |         |    X    |    X    |         |    X    |
+{yMana           {x|    X    |    X    |         |    X    |    X    |         |
+{yMove           {x|    X    |         |    X    |         |    X    |    X    |
+{ySave           {x|         |    X    |    X    |         |    X    |         |
+{ySave vs Rod    {x|         |    X    |         |         |         |         |
+{ySave vs Petri  {x|         |    X    |         |         |         |         |
+{ySave vs Breath {x|         |    X    |         |         |         |         |
+{ySave vs Spell  {x|         |    X    |         |         |         |         |
+{yProtec Class   {x|    X    |    X    |         |    X    |    X    |         |
+{yHit Roll       {x|    X    |         |    X    |    X    |    X    |         |
+{yDam Roll       {x|    X    |         |    X    |    X    |    X    |         |
+{yElement Agua   {x|         |         |         |         |         |    X    |
+{yElement Fuego  {x|         |         |         |         |         |    X    |
+{yElement Tierra {x|         |         |         |         |         |    X    |
+{yElement Aire   {x|         |         |         |         |         |    X    |
+~
+
+1 'PULIR'~
+{CP{culir es una de las habilidades asociadas a la Orfebrería, puliendo una de las Gemas que se pueden minar, se pueden llegar a conseguir ponerles determinadas características que las hacen únicas.{x
+
+
+{CL{cas gemas que se pueden pulir son Diamante, Rubi, Zafiro, Esmeralda, Amatista y Turquesas. {x
+{CC{cada una de las gemas tiene características especiales que las hacen
+aptas para determinadas mejoras. Siendo el diamante el que puede tener más posibilidades de diferentes mejoras. {wayuda puliendo{c para más información.{x
+
+
+{CC{cada gema se puede llegar a Pulir hasta tres veces, acumulando las mejoras cada vez que se pule.{x
+
+
+{CC{comando: {wpulir <gema>{x
+
+
+{CA{cyuda puliendo para ver la tabla de caracteristicas de las Gemas.{x
+~
+
+119 'TIENDA ESPECIAL' 'FAMILIA TIENDA' 'CASAS TIENDA'~
+Nivel 119 -> tienda alquilar reiniciar -> pone el tiempo de alquiler de una tienda en 1 segundo para que se resetee el alquiler de la tienda correctamente la próxima vez que se intente usar la tienda, se ha de estar dentro de la tienda. Se actualiza tanto los valores de la tienda como que quita la opción de Tienda SI a la familia que la tuviera alquilada. (también se puede usar tienda realquilar reiniciar).
+~
+
+1 'TIENDA ESPECIAL'~
+{CLas tiendas especiales, son las que están controladas por los jugadores que pertenecen a alguna Familia/Casa, son de carácter arrendatario (o sea que pueden ser alquiladas por un tiempo determinado).{x
+
+
+{wTienda lista{C - para listar los objetos que hay en la tienda especial.{x
+
+
+{wTienda ver <{yobjeto{w>{C - para identificar un objeto que hay en la tienda.{x
+
+
+{wTienda comprar <{yobjeto{w>{C - para comprar un objeto que está a la venta, el precio del objeto lo determina el arrendatario, y puede ser en Plata, Cupones del Probador o Puntos de Familia.{x
+
+
+{wTienda alquilar{C - para alquilar una tienda que está libre. El alquiler será por 60 días. El rango mínimo que ha de poseer la casa es de Hacendado. El coste de alquilar una tienda es de 3000 puntos de familia. Para confirmar el alquiler se usa el comando {wtienda alquilar SI{C.{x
+
+
+{wTienda vender <{yobjeto{w>{C - para poner a la venta un objeto, solo puede hacerlo el miembro de la Casa que tiene el alquiler de la tienda en ese momento.{x
+
+
+{wTienda valorar <{yobjeto{w> <{yvalor{w> <{rtipo{w>{C - Para cambiar el valor de venta de un objeto y el {rtipo{C de valor puede ser en {yPlata{C, {yCupones{C del probador o {yPuntos{C de Familia.{x
+
+
+{wTienda retirar <{yobjeto{w>{C - para retirar un objeto que está en venta, solo puede hacerlo un miembro de la casa que tenga el alquiler en ese momento.{x
+
+
+{wTienda saldo{C - para ver el saldo que tiene la tienda. Para recoger las ganancias de la tienda se usa el comando {wTienda saldo recaudar{C.{x
+
+
+{wTienda realquilar{C - para realquilar una tienda que aún no ha cumplido el plazo de los 60 días de arrendamiento. Si se tiene alquilada una tienda se puede hacer en cualquier momento y si se quiere prolongar el plazo hasta el máximo otra vez, se usará el comando {wTienda realquilar SI{C. El coste de realquilar una tienda es de 5 puntos de familia por día (el coste máximo de alquilar una tienda es de 3000 puntos, el de realquilar es de 300).{x
+~
+
+1 ARMA MAGICA~
+{YHechizo {WA{wrma Magica{c
+{c
+{CH{cechizo con el cual en cualquier momento se consigue un arma mágica vistiéndola
+automáticamente.{x
+{CE{cl arma dependiendo del nivel del jugador tendrá ciertas su daño y características
+mágicas, como ser flaming, frost, etc... {x
+{CC{con esta arma se podrán hacer todo tipo de decapitaciones de Quest de Pk.{x
+
+
+{CS{colo se consigue desbloqueando {WL{wogros de Pk{c.{x
+~
+
+0 CAMBIAR~
+{CS{cintaxis:{w cambiar <objeto> corta       <descripción que se quiere poner>
+          cambiar <objeto> larga       <descripción que se quiere poner>
+          cambiar <objeto> descripción <descripción que se quiere poner>
+                                                                                
+{CC{con este comando del {wHerrero{c podrás cambiar el nombre de un {wobjeto{c, ya sea con el comando {wcambiar corta{c, en donde modificaras el nombre del objeto que se ve con el comando equipo (o al mirar a un personaje), con el comando {wcambiar larga, {cen donde modificaras la descripción que se ve cuando miras el objeto, con el comando {wcambiar descripcion{c cambiaras ambas descripciones de una vez.
+{CD{cebes tener en cuenta que cambiar corta o larga tienen un coste de 100.000 coins
+de oro, y el cambiar descripción costará 150.000 coins de oro.{x
+~
+
+1 CODLOGROS~
+{CT{cabla de Codigos / Puntos Familia+QuestPk para desbloquear Logros:{x
+{w10PDF  {x- {c1.000 pdf +  3 qPk{x
+{w20PDF  {x- {c1.000 pdf +  3 qPk{x
+{w30PDF  {x- {c1.500 pdf +  5 qPk{x
+{w40PDF  {x- {c1.500 pdf +  5 qPk{x
+{w50PDF  {x- {c3.000 pdf +  7 qPk{x
+{w75PDF  {x- {c3.000 pdf +  7 qPk{x
+{w100PDF {x- {c3.000 pdf + 10 QPk{x
+{wSOH    {x- {c5.000 pdf + 15 QPk{x
+{w5MS    {x- {c1.000 pdf +  3 qPk{x
+{w10MS   {x- {c1.500 pdf +  5 qPk{x
+{w25MS   {x- {c3.000 pdf +  7 qPk{x
+{w2PN    {x- {c3.000 pdf + 10 qPk{x
+{w5PC    {x- {c1.000 pdf +  3 qPk{x
+{w10PC   {x- {c1.500 pdf +  5 qPk{x
+{w15PC   {x- {c3.000 pdf +  7 qPk{x
+{w25PC   {x- {c3.000 pdf + 10 qPk{x
+{wSEA    {x- {c5.000 pdf + 15 qPk{x
+{wSAM    {x- {c5.000 pdf + 15 qPk{x
+{w5SM    {x- {c1.500 pdf +  5 qPk{x
+{w10SM   {x- {c3.000 pdf +  7 qPk{x
+{w25SM   {x- {c3.000 pdf + 10 qPk{x
+{w1PQC   {x- {c5.000 pdf + 10 qPk{x
+{w1MV    {x- {c1.500 pdf +  5 qPk{x
+{w1MA    {x- {c3.000 pdf +  7 qPk{x
+{w1HP    {x- {c3.000 pdf + 10 qPk{x
+{wSLE    {x- {c5.000 pdf + 15 qPk{x
+~
+
+0 COMBOS~
+{WPunyetazo Igneo{c -> Punyetazo + Gancho + Swing + Derechazo. (aliento fogoso)
+
+
+{WPunyetazo Helado{c -> Punyetazo + Crochet + Swing * Derechazo (aliento helado)
+
+
+{WPunyo Envenenado{c -> Punyetazo + Gancho + Crochet + Derechazo (veneno)
+
+
+{WPunyo Electrico{c -> 2 Punyetazos + 2 Derechazos (shocking)
+
+
+{CO{ctros combos:{x
+Punyetazo + Gancho + Derechazo
+Punyetazo + Crochet + Derechazo
+Punyetazo + Swing + Derechazo
+Gancho + Swing + Crochet + Derechazo
+~
+
+10 CONSTRUCTOR~
+{CE{cl {wConstructor{c de los Clanes es el encargado de canalizar las peticiones de todos los clanes a la hora de ampliar sus dominios o mejorar alguna habitación. 
+{CE{ste mob se encuentra en la "Ciudad de los Clanes", y con unas órdenes y coordinación del {CInmortal{c encargado se concretarán estas peticiones. {CP{ara más información recurre
+a {wayuda construir{c.{x
+~
+
+10 CONSTRUIR~
+{CL{cas peticiones de mejoras y ampliación de los {wclanes{c se realizarán todas
+previa petición al {w"Constructor"{c que suele estar deambulando por la Ciudad de
+los Clanes.
+{CL{cas opciones que se pueden usar son:
+
+
+{CC{cONSTRUIR                               -> {CM{cuestra el estado de peticiones
+
+
+{CC{cONSTRUIR {wLISTA{c                         -> {CM{cuestra la {wlista{c de cosas que se pueden pedir.
+{CC{cONSTRUIR {wDETALLE{c                       -> {CM{cuestra más en {wdetalle{c de las cosas que se pueden pedir.
+{CC{cONSTRUIR {wNUEVA <tipo>{c                  -> {CP{cara nuevas {wpeticiones{c (solo el dirigente del Clan puede)
+{CC{cONSTRUIR {wBORRAR <referencia>{c           -> {CE{climina una petición (dirigente).
+{CC{cONSTRUIR {wACEPTAR <referencia> <clan>{c   -> {CS{ce acepta una petición {wNueva{c (solo un {Cimm{c puede aceptar), al aceptar una                                    peticion automáticamente actualiza el {wTesorero{c el valor de la petición.
+{CC{cONSTRUIR {wRECHAZAR <referencia> <clan>{c  -> {CS{ce {wrechaza{c una petición Nueva (solo un {Cimm{c puede rechazar).
+{CC{cONSTRUIR {wCOMPLETAR <referencia> <clan>{c -> {CS{ce da por {wcompletada{c la una petición {wAceptada{c, (solo {Cimm{c),  actualiza los costos de mantenimiento.{x
+~
+
+-1 COSTE TARIFA PRECIOS PRICES PRICE~
+{CP{cregúntale a los encargados de clanes para más datos....
+{x
+~
+
+1 CREPITAR~
+{YHechizo {WC{wrepitar{c
+{c
+{CG{cracias a este hechizo de fuego, se consigue calentar los objetos en su interior
+hasta hacerlos incandescentes, haciendo un ruido parecido al crepitar de las
+llamas.{x
+{CE{cl crepitar realiza un efecto negativo en ciertas características mágicas de los
+objetos, dando valores negativos por cada efecto mágico que tenga, cuanto más 
+magia tenga el equipo, más potente se vuelve el crepitar.{x
+{CL{ca magia de este hechizo es tan poderosa que consigue crepitar equipo que esta
+con antifuego o incluso si está protegido con escudo de hielo, haciéndose más
+poderoso si encuentra estos tipos de magia.{x
+
+
+{CS{colo está disponible para familias que lleguen al {WR{wango {WM{wetalurgico{c.{x
+~
+
+-1 CROCHET~
+{CS{cintaxis:{w crochet{x
+
+
+{CE{cl crochet solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un crochet dependerá tanto del conocimiento del cuerpo a
+cuerpo como de la propia habilidad.{x
+
+
+{CL{cos crochet entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre sí pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+-1 DERECHAZO~
+{CS{cintaxis:{w derechazo{x
+
+
+{CE{cl derechazo solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un derechazo dependerá tanto del conocimiento del cuerpo a
+cuerpo como de la propia habilidad.{x
+
+
+{CL{cos derechazos entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre sí pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+0 FSALDO FDEPOSITAR FREINTEGRAR~
+{CC{comando para usar el Banco de una Familia.{x
+
+
+{CE{cl Banco Familiar puede usarlo todos los miembros de la Familia.
+{CL{ca cuenta la lleva el Banquero de Midgaard sin coste alguno, aunque se puede hacer cualquier operación en el Banco Familiar desde cualquier punto de Petria (con un coste mínimo de 1 puntos de Familia).{x
+
+
+
+
+{CP{cara crear el Banco Familiar hay que usar el comando -> {wFamilia banco crear{c
+
+
+{CL{cos comandos para usar el Banco Familiar son:{x
+          {wFSaldo{c para saber el Saldo del Banco Familiar.{x
+          {wFDepositar{c para depositar coins de oro en el Banco de la Familia.{x
+          {wFReintegrar{c reintegrar oro del Banco la familia.{x
+
+
+{CM{cirar también los comandos de FAMILIA.{x
+~
+
+-1 GANCHO~
+{CS{cintaxis:{w gancho{x
+
+
+{CE{cl gancho solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un gancho dependerá tanto del conocimiento del cuerpo a
+cuerpo como de la propia habilidad.{x
+
+
+{CL{cos ganchos entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre sí pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+0 HERRERO~
+{CE{cste es el gran {wHerrero {cde {wPetria{c, y gracias a él tendrás la oportunidad de realizar cambios de {warmas{c y otras mejoras, las que puedes ver con más detalle en las {wayudas{C:
+                                                                                
+{wayuda cambiar
+ayuda mejorar
+ayuda negociar
+ayuda valorar{x
+~
+
+120 LOGROS~
+H - Hechizo de Ojo de Halcón.
+Q - Habilidad de Experto Ambidiestro.
+R - Hechizo Arma Mágica.
+Z - Habilidad de Golpe Circular.
+~
+
+1 LOGROS~
+{CS{cintaxis: {WF{wamilia Logros{c -> Muestra la lista de logros conseguidos.
+          {WF{wamilia Logros Desbloquear <código>{c -> Desbloquea un logro.
+          {WF{wamilia Logros Tabla{c -> Muestra el arbol de logros.
+{CL{cas familias pueden conseguir Logros en Pk que aplican mejoras en todos los 
+miembros de sus Familia.
+{CT{cabla de codigos para desbloquear Logros:{x
+{w10PDF  {x- {cBonificacion de 10 Puntos de Familia por Decapitacion en PK.{x
+{w20PDF  {x- {cBonificacion de 20 Puntos de Familia por Decapitacion en PK.{x
+{w30PDF  {x- {cBonificacion de 30 Puntos de Familia por Decapitacion en PK.{x
+{w40PDF  {x- {cBonificacion de 40 Puntos de Familia por Decapitacion en PK.{x
+{w50PDF  {x- {cBonificacion de 50 Puntos de Familia por Decapitacion en PK.{x
+{w75PDF  {x- {cBonificacion de 75 Puntos de Familia por Decapitacion en PK.{x
+{w100PDF {x- {cBonificacion de 100 Puntos de Familia por Decapitacion en PK.{x
+{wSOH    {x- {cHechizo '{wOjo de Halcon{c'.{x
+{w5MS    {x- {cBonificacion del 5% de mejorar las habilidades.{x
+{w10MS   {x- {cBonificacion del 10% de mejorar las habilidades.{x
+{w25MS   {x- {cBonificacion del 25% de mejorar las habilidades.{x
+{w2PN    {x- {cBonificacion de posibilidad de mas Practicas por Nivel.{x
+{w5PC    {x- {cBonificacion del 5% en Conquistas de Condados.{x
+{w10PC   {x- {cBonificacion del 10% en Conquistas de Condados.{x
+{w15PC   {x- {cBonificacion del 15% en Conquistas de Condados.{x
+{w25PC   {x- {cBonificacion del 25% en Conquistas de Condados.{x
+{wSEA    {x- {cHabilidad '{wExperto Ambidiestro{c'.{x
+{wSAM    {x- {cHechizo '{wArma Magica{c'.{x
+{w5SM    {x- {cTodos las Habilidades empiezan con mínimo de 5 practicado.{x
+{w10SM   {x- {cTodos las Habilidades empiezan con mínimo de 10 practicado.{x
+{w25SM   {x- {cTodos las Habilidades empiezan con mínimo de 25 practicado.{x
+{w1PQC   {x- {cBonificacion de +1 Punto de Quest de Clan por Quest.{x
+{w1MV    {x- {cBonificacion de +1 de Movimiento por Nivel.{x
+{w1MA    {x- {cBonificacion de +1 de Mana por Nivel.{x
+{w1HP    {x- {cBonificacion de +1 de Vida por Nivel.{x
+{wSLE    {x- {cHabilidad ???.{x
+~
+
+-0 MATRIMONIO BODA CONSENTIMIENTO DIVORCIO~
+{CP{cuede ocurrir que después de tantas horas de batallas de pronto encuentres en Petria al amor de tu vida. {CS{ci después de meditarlo mucho finalmente decides casarte, solo debes buscar a un inmortal y pedirle que te case.
+
+
+{CA{cntes de ser casado los dos debéis dar el consentimiento {w'consentir'{c y
+también debéis ser de nivel mayor que 12. {CS{cerá en ese momento cuando el inmortal tecleará {w"casar jugador1 jugador2"{c y asunto arreglado.
+
+
+{CA{c partir de ese momento podréis comunicaros, con el canal {w"tpareja"{c.
+
+
+{CP{cuede que después de llegar a conocer a tu pareja llegues a la conclusión
+de que ya no es el amor de tu vida, o que tengas otro amor de tu vida por ahí. {CP{cues no te agobies más, todo tiene solución.
+
+
+{CT{cendras que negociar con tu pareja el {wdivorcio{c, y tendréis que buscar un inmortal que esté dispuesto a divorciaros.
+
+
+{CR{cecuerda que antes de proceder al divorcio será necesario el consentimiento de los dos.
+{C E{cl inmortal tecleará {w"divorcio jugador1 jugador2"{c.{x
+~
+
+0 MEJORAR~
+Con este comando podrás mejorar tu arma con ciertos flags o características especiales (Afilada, Venenosa, Vampírica, Helada, Shock y Fogosa), además de hacer que tu arma en el caso de ser desarmado no caiga al suelo (va al inventario). Dependiendo del nivel del jugador se podrá mejorar con unas características u otras el arma. Solo hay un Herrero en Petria que sabe hacerlo, o sea, que tendrás que ir junto a él para pedirle que realice la mejora.
+Si el arma ya tiene alguna característica especial no se podrá mejorar.
+El precio básico de mejorar el arma es de 250.000 coin de oro.
+Al mejorar el arma se le otorgará un determinado tiempo de a la característica que se le puso, que van desde 20.000 de Afilada hasta 8.000 de la Fogosa y un tiempo de vida al arma (el mismo que los objetos de probador).
+
+
+En el caso de querer que sea el herrero el que elija la mejora, habrá una reducción considerable del precio (dependiendo de la mejora) así como un mayor tiempo de vida de la característica (siempre dependiendo de la mejora que elija el herrero), pero el herrero se ajustara a los niveles mínimos de cada mejora.
+
+
+Comandos:
+mejorar <arma>          -> aleatorio dependiendo nivel (menor precio más tiempo)
+mejorar <arma> sharp    -> Tipo Afilada   -> (desde nivel 10)  -> 20.000 ticks
+mejorar <arma> veneno   -> Tipo Venenosa  -> (desde nivel 20)  -> 16.000
+mejorar <arma> vampiric -> Tipo Vampirica -> (desde nivel 30)  -> 14.000
+mejorar <arma> hielo    -> Tipo Helada    -> (desde nivel 40)  -> 12.000
+mejorar <arma> shosk    -> Tipo Shocking  -> (desde nivel 50)  -> 10.000
+mejorar <arma> fuego    -> Tipo Fogosa    -> (desde nivel 60)  ->  8.000
+~
+
+0 METAMORFOSIS~
+{CS{cintaxis:{w conjurar metamorfosis
+
+
+{CE{cste hechizo te permite mutar a una raza superior, temporalmente.{x
+
+{CL{cas metamorfosis dependerán de la raza que se tenga:{x
+{wDraconiano{c -> {wDragon{x
+{wCentauro{c   -> {wPegaso{x
+{wElian-lal{c  -> {wGrifo{x
+{wGork-ror{c   -> {wVampiro{x
+
+
+{CC{con regla general, las razas superiores tienen todos los stat con máximo de 25.
+Cada metamorfo tiene ciertas resistencias, afecciones y habilidades
+especiales correspondientes a su raza.{x
+~
+
+0 GRIFO METAMORFO~
+{CR{caza metamorfo procedente del {wElian-lal.{x
+
+
+{CA{cfectado permanentemente por: {wvision nocturna.{x
+{CR{cesistente a: {wencantar, magic.{x
+{CV{culnerable a: {w{x
+{CH{cabilidades: {wesquivar, rodelas.{x
+
+
+{CL{cos Grifos no son vulnerables a nada con lo que su capacidad de
+lucha no se ve condicionada por ello.{x
+{CL{cos Elian-lal al metamorfosear en Grifos consiguen mayor salud{x
+{CC{con sus grandes garras son capaces de elevar sobre el suelo a sus víctimas.{x
+~
+
+0 DRAGON METAMORFO~
+{CR{caza metamorfo procedente del {wDraconiano.{x
+
+
+{CA{cfectado permanentemente por: {wgatovision, volar, escamas de dragon.{x
+{CR{cesistente a: {wweapon, fire, veneno, disease.{x
+{CV{culnerable a: {wpiercing, cold.{x
+{CH{cabilidades: {waporreo incesante, mordisco.{x
+
+
+{CL{cos mordiscos de un Dragón son temidos tanto por su daño (superior al de los 
+draconianos) como por el veneno que consigue aplicar a la víctima.{x
+{CL{cos dragones siempre están cubiertos por una gruesa capa de escamas que al ser
+golpeadas por un arma salen disparadas a su agresor dañándole gravemente.{x
+~
+
+0 NEGOCIAR~
+{CC{con este comando del Herrero podrás {wcambiar {cobjetos probador para conseguir
+{wpuntos de quest{c, los que aumentaran o no dependiendo del uso previo del objeto que cambies, y si además posees la habilidad de {wregatear{c puede que consigas más puntillos de lo normal.{x
+~
+
+1 OJO HALCON~
+{YHechizo {WO{wjo halcon{c
+{c
+{CC{con este hecho se consigue una visión más amplia del terreno, va enlazada
+con el comando Donde.{x
+{CE{cl ojo de halcón es capaz de ver más allá del propio Condado/Area, llegando a
+todos los Condados de una misma Región, incluso podrá descubrir personas que
+estén ocultas (aunque no podrá ver el nombre).{x
+
+
+{CS{colo se consigue desbloqueando {WL{wogros de Pk{c.{x
+~
+
+0 PEGASO METAMORFO~
+{CR{caza metamorfo procedente del {wCentauro.{x
+
+
+{CA{cfectado permanentemente por: {wdetectar madald, detectar bondad.{x
+{CR{cesistente a: {wmagic, fire, cold.{x
+{CV{culnerable a: {w{x
+{CH{cabilidades: {wcocear, ambidiestro.{x
+
+
+{CL{cos Pegasos gracias a sus buenas resistencias y ninguna vulnerabilidad se hace
+una raza muy polivalente pudiendo llegar a ser muy peligrosos.
+{CS{cus Coces son las poderosas de Petria consiguiendo dañar con mucha efectividad
+a sus enemigos, aturden por largo rato.{x
+{CT{cambien poseen las habilidades especiales de los Centauros como son la {wdefensa
+centauro{c y el {wataque centauro{c pudiendo cambiar en medio del combate su forma
+de actuar de luchar.{x
+~
+
+-1 PUGILISMO~
+{CL{cos golpes básicos del pugilismo son Derechazo, Puñetazo, Gancho, Crochet y
+Swing. Cada golpe básico pugilístico tiene un daño diferente asociado, esto hace
+que a determinadas afinidades elementales les hagan daños diferentes, pudiéndose
+potenciar o disminuir el daño dependiendo del elemento que tenga.{x
+{CS{colo los más sabios sabrán sacar el mayor partido del pugilismo que son los
+combos (combinaciones de varios tipos de golpes de forma consecutiva y rápida).{x
+{CS{ci el luchador es capaz de realizar buenas combinaciones de estos golpes y de
+forma rápida, el derechazo se convertirá en un golpe especial como puede ser
+{WPunyetazo Igneo{c, {WPunyetazo Helado{c, {WPunyo Envenenado{c o {WPunyo Electrico{c
+o Combos con daños potenciados.{x
+
+
+{CV{cer: {wpunyetazo{c, {wgancho{c, {wcrochet{c, {wswin{c, {wderechazo.{x
+~
+
+-1 PUNYETAZO PUÑETAZO~
+{CS{cintaxis:{w punyetazo{x
+
+
+{CL{cos puñetazos solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un puñetazo dependerá tanto del conocimiento del cuerpo
+a cuerpo como de la propia habilidad.{x
+
+
+{CE{cl daño de los puñetazos se irá incrementando según se consigan acertar varios
+seguidos en un mismo {w'tick'{c de lucha.{x
+
+
+{CL{cos puñetazos entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre sí pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+-1 SWING~
+{CS{cintaxis:{w swin{x
+
+
+{CE{cl swing solo se pueden usar cuando se está luchando cuerpo a cuerpo, la
+posibilidad de acertar un swing dependerá tanto del conocimiento del cuerpo a
+cuerpo como de la propia habilidad.{x
+
+
+{CL{cos swings entran dentro del grupo de habilidades pugilísticas ({Wgancho swing
+crochet y derechazo{c) que combinados entre si pueden llegar a realizar ciertos
+{w'combos'{c con efectos especiales que dañan a sus víctimas de forma considerable.{x
+
+
+{CV{cer: {wpugilismo{x
+~
+
+0 TESORERO MARKIN~
+{CS{cintaxis:{w tesorero oro <cantidad> 
+                tesorero puntos <cantidad>
+                tesorero retirar <cantidad>
+
+
+{CE{cl famoso {wMarkin{c es el tesorero de los clanes, y es a el a quien se le deben entregar los {wpuntos de quest clan{c que tengan los jugadores, así como el {Yoro{c que deseen donar a su clan. {CP{cara ello deben ocupar los comandos antes mencionados en su presencia en la gran {CC{ciudad {CPk.
+{CT{cienes que tener en cuenta que solo los {RR{reyes{c de tu clan podrán retirar oro de su cuenta, y que mensualmente el {CIn{cmortal a cargo de los clanes cobrara el mantenimiento directamente con Markin.{x
+~
+
+0 VAMPIRO METAMORFO~
+{CR{caza metamorfo procedente del {wGork-ror.{x
+
+
+{CA{cfectado permanentemente por: {wgatovision, volar, vision nocturna.{x
+{CR{cesistente a: {wencantar, weapon, negative.{x
+{CV{culnerable a: {wlight{x
+{CH{cabilidades: {wrapida curacion, focus, regeneracion, mordisco.{x
+
+
+{CL{cos Vampiros son una raza muy poderosa tanto por sus habilidades innatas
+heredadas de los Gork-ror como a su resistencia a la magia negativa.{x
+
+
+{CL{ca gran capacidad de recuperación que poseen gracias a las habilidades de 
+Rápida curación y regeneración, unido a las succiones y mordiscos que drenan sangre, 
+hacen una raza bastante durable.{x
+
+
+{CP{cor contra su vulnerabilidad a la luz, merma algo sus capacidades.{x
+~
+
+0 $~
+
+#$

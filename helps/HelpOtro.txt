@@ -1,0 +1,752 @@
+#HELPS
+0 'ADRENALINA' 'NERVIOS' 'NERVIO'~
+{CE{cs un estado en el que te encuentras luego de combatir contra cualquier oponente seamob o pj. {Y{c por tratarse de un estado de extrema alerta de batalla mientras dure no 
+podras concentrarte para lanzar algunos hechizos como compuerta, encantar y otros, y no
+te permitira regresar a tu clan (si perteneces a uno). {CE{cste estado dura solo un momento,
+por lo que no te desesperes...{x
+~
+
+0 'CLAN BOYULLOS' 'BOYULLOS'~
+Para tener una primera idea sobre el Clan Boyullos diremos que es uno de los
+clanes de Petria que se autodenominan neutrales, con unas peculiaridades.
+Esto significa que devolveremos un ataque venga de quien venga, y que nunca
+comenzaremos deliberadamente un combate. Cualquiera personaje que respete las normas de los Boyullos puede ser un miembro del Clan. Los actuales Principes de los Boyullos son Darkmoon e Hyperion.
+
+
+Para mayor información: Clan_Boyullos@LatinMail.com o una nota a los principes.
+~
+
+0 'CLAN BRUJAH' 'BRUJAH'~
+Desde la Caída del Gran Meteorito que trajo a Petria el caos,
+el mal siempre fue combatido contra seres sin mente libre, de corazones
+reprimidos y esclavos de su propio destino. En aquellos días el mal fue
+vencido, pasados los años la paz regreso a Petria y todo una vez más 
+se convirtió en leyenda. Nunca se pensó que algún otro mal tan grande 
+y devastador pudiera volver a amenazar la paz de este mundo.
+Pero los gloriosos héroes que destruyeron a los enemigos del confuso
+Bosque Oscuro y a los terribles habitantes de la Catedral de Caos 
+jamás pensaron que el mal pudiera mutar y abrirse camino por 
+la sangre de su propia estirpe. Así es como nacieron los BRUJAH, héroes de 
+tiempos ANTIGUOS corrompidos por el caos contra el que una vez lucharon, 
+seres oscuros que han aparecido desde las sombras, hoy se dejan ver y con ellos no solo aparece un temible ejército de vampiros y demonios liderados por los ANTIGUOS, con ellos nace un nuevo reino de caos, un reinado de muerte y desolación.
+Son almas venidas de las catacumbas del infierno para acabar con la paz de todos los Mortales.
+ 
+      "En nombre de los Antiguos y del Caos mancharemos nuestras                          armas con la sangre de los mortales."
+~
+
+0 'CLAN CONCILIO' 'CONCILIO'~
+En un principio fuimos creados por gente que amaba la neutralidad, y basamos
+nuestra forma de vida en ello por mucho tiempo. El Concilio trataba de recuperar la paz mediante la no agresión y solo defendiéndose de estas agresiones. Sin embargo, tal confianza en los Clanes que se decían Amigos nos llevó a caer en una Traición por parte de los demás Clanes neutrales o buenos, liderados por el Clan Paladine. El Gran Primer Conclave de Concilio decidió declarar la guerra a los demás clanes para así poder restablecer el equilibrio y orden perdido en Petria. Así, somos lo que siempre hemos sido, un clan nacido para el PK, entre nuestras filas han salido grandes guerreros que han dejado huella en el mundo de Petria. Ahora nuestra guerra no tiene fin, tenemos años viviendo gracias a la sangre de nuestros enemigos y así perduraremos por siempre.
+~
+
+0 'CLAN FAROTH'~
+Vida, muerte, gloria y honor, venganza e ira dictan la fuerza de nuestro coro que se alza en medio de la batalla. Esto hijos míos, es la verdad, la era de la larga noche ha comenzado, esta es una era de tinieblas y como tal deben olvidar.  
+Carne comerán y sangre beberán no importa quién sea vuestro adversario 
+Someteos a la maldición de la sangre! 
+Aquí en los bosques de FAROTH despertarás, descubrirás como tomar prestada la fuerza de la tierra sentirás como te unes a las sombras para esconderte de tu enemigo aprenderás a moverte como el viento..serás uno mas de nosotros.
+
+
+Bajo la luna existimos bajo su amparo luchamos? Y a ella volverás al momento de morir ... Aun con más fuerza y valor que antes.
+~
+
+0 'CLAN PALADIN' 'PALADINE' 'CLAN PALADINE'~
+Somos el Clan Paladin. Luchamos por el honor y la justicia. Somos una familia
+de aventureros de diversos orígenes que nos mantenemos muy unidos por el ideal de que al ayudar a los demas y destruir el mal, todos nos beneficiaremos de un mundo mejor. Ayudar al que lo necesita es un deber del clan. Destruir a los clanes malvados de Petria es algo que todo Paladin cumple con gusto, para
+nosotros no es un desastre caer en nuestra lucha contra el mal. Potenciamos la
+individualidad y la libertad de pensamiento de nuestros hermanos, así como el
+trabajo en equipo. Nuestra familia existe sobre la reputación y la buena
+voluntad, así que dependemos de cada miembro para que actúe con discreción -
+porque no somos esclavos ni ayudantes de ninguno de los gusanos que quieran abusar de nuestra buena voluntad.
+Ser incluido en nuestra Familia no es tarea fácil, pero vale la pena si eres
+noble, sin ambiciones y lleno del 'espíritu de Paladine'. Es nuestro deseo más
+profundo que si eliges ser paladin lo hagas de por vida.
+~
+
+0 'CLAN PETRIA'~
+{CE{cl {wClan Petria{c está integralmente compuesto por los inmortales de Petria, y solo es accesible voluntariamente para los inmortales y dioses. 
+{CE{cn ocasiones se reclutan jugadores como forma de castigo, ya que quien este en este clan podra ser atacado por cualquier rango de nivel.{x
+~
+
+0 'CLAN ROSANEGRA' 'ROSANEGRA'~
+Al inicio de los tiempos, el clan RosaNegra fue creado para mantener el orden 
+en las calles, Gominola es nuestra Diosa protectora, a la cual esperamos 
+algunos con gran paciencia, sabiendo que volverá y restaurará la paz en Petria.
+Preocupados por el bienestar de los demás, hemos participado, tanto directamente como indirectamente en las guerras que se han dado en Petria, y sabemos que esas guerras no llevan a nada, son guerras eternas como las que siempre han existido.
+Dice la leyenda, que los demonios volverán a salir de su encierro y azotarán a 
+Petria, y para esto, estaremos ahí, esperamos el regreso de los demonios a la 
+tierra, para regresarlos a donde pertenecen...
+~
+
+1 'TIENDAS'~
+{CHay dos tipos de tiendas las tiendas proporcionadas por el mud y las tiendas controladas por los Jugadores.{x
+
+
+{C- Las tiendas del Mud, tienen los comandos Lista (para ver la lista de objetos que se venden en la tienda) y comprar <objeto> (para comprar un objeto de la tienda), si se quiere comprar más de un objeto se puede hacer con comprar 5*objeto y si la tienda tiene mas de un objeto con el mismo nombre se puede conseguir con comprar 5.objeto. La primera compra 5 objetos iguales y con la segunda se compra el objeto que esta en la posicion 5 del mismo nombre.{x
+
+
+{C- Las tiendas especiales, son las que están controladas por los jugadores que pertenecen a alguna Familia/Casa, son de carácter arrendatario (o sea que pueden ser alquiladas por un tiempo determinado).{x
+{CEn el caso de una tienda alquilada, el arrendatario podrá hacer todas las tareas de mantenimiento y control de la tienda (poner a la venta objetos, retirarlos, valorarlos, etc...) y además le aparecerá la opción de poder depositar y reintegrar Cupones del Probador  en el Banco Familiar con los comandos FDepositar <valor> cupones y FReintegrar <valor> cupones. Si se pierde la concesión de una Tienda, solo se podra FReintegrar cupones del probador y no FDepositar.{x
+
+
+{CComandos de tiendas especiales para cualquier jugador en una Familia:{x
+{C - {WTienda lista{x
+{C - {WTienda ver <{yobjeto{W>{x
+{C - {WTienda comprar <{yobjeto{W>{x
+{C - {WTienda alquilar{x
+{C   + {Wtienda alquilar SI{x
+
+
+{CComandos de tiendas especiales, solo del arrendatario:{x
+{C - {WTienda vender <{yobjeto{W>{x
+{C - {WTienda valorar <{yobjeto{W> <{yvalor{W> <{ytipo{W>{x
+{C   + {Wtienda valorar <{yobjeto{W> <{yvalor{W> plata{x
+{C   + {Wtienda valorar <{yobjeto{W> <{yvalor{W> cupones{x
+{C   + {Wtienda valorar <{yobjeto{W> <{yvalor{W> puntos{x
+{C - {WTienda retirar <{yobjeto{W>{x
+{C - {WTienda saldo{x
+{C   + {Wtienda saldo recaudar{x
+{C - {WTienda realquilar{x
+   + {Wtienda realquilar SI{x
+~
+
+0 'ZONAS' 'ZONAS PODER' 'PK' 'RANKING' 'ZONA PK'~
+{CZONAS {cPODER {CRANKING {RPK
+{CA {cmedida que se hace PK se irán ganando puntos de ranking, cuantos más puntos mayor será el rango que se tendrá, los rangos de PK están divididos por zonas de poder y dependiendo de la zona de poder en la que luchen se ganara más o menos puntos, al igual que las perdidas de estos, así por ejemplo si un {wSeñor de la Guerra{c lucha contra un {wVasallo{c no ganará absolutamente ningún punto y en su contra puede perder una gran cantidad de ellos si pierde el combate.
+{CL{cos puntos de poder se podrán ganar de varias formas, por muerte del enemigo o por hacer huir del combate al contrincante (aproximadamente 1/3 que por muerte), si la lucha se realiza entre varios los puntos serán la mitad.
+
+
+{CL{cos rangos del pk por zonas son:
+
+
+{RZona 1         Zona 2             Zona 3          Zona 4{x
+{CVasallo        Soldado            Caballero       Comandante
+{wCamorrista     Mercenario         Noble           Señor de la Guerra
+{CCazador        Maestro de Armas   Campeón         Dios de la Guerra
+{wEscudero       Cuerpo de Elite
+
+
+{CS{colo se tendrá rango del pk si se es miembro de un {wClan{c, en el caso de
+abandorar un clan los puntos de Pk se perderán. {CL{cos jugadores {wRemort{c pasarán directamente al primer rango de la Zona 2. 
+{CE{cl rango de {wDios de la Guerra{c será el más alto galardón que puede conseguir un Pk, si un jugador llega a este rango y es mortal podrá pedir a los dioses el remort directo si así lo desea.{x
+~
+
+0 ATAQUE Y DEFENSA CENTAURO~
+{CL{cos Centauros aprovechan su envergadura y sus cuatro patas para alzarse sobre
+sus patas traseras y usar las delanteras para atacar o defenderse.{x
+
+
+{WD{wefensa Centauro{c - La capacidad de poder parar golpes con las patas delanteras,
+ha de estar alzado en esta posición, tiene una bonificación considerable en destreza
+y disminuye un poco en su fuerza.{x
+
+
+{WA{wtaque Centauro{c - Los centauros en esta posición son capaces de responder a un
+golpe recibido lanzando una Coz, en esta posición tiene una bonificación considerable{x
+{cde fuerza y pierden poco de destreza.{x
+
+
+{CE{cstas habilidades son excluyentes, o sea, no se puede usar a la vez, y 
+solo se pueden usar en medio de un combate.{x
+~
+
+-1 CLANES CLAN~
+{CU{cn {wclan{c es un conjunto de jugadores, en favor de una causa común. 
+{CC{cada clan tiene sus propias leyes y reglas.
+{CS{colamente los integrantes de un clan pueden matar a otros jugadores.
+{CP{cara ser miembro de un clan debes de ser nivel 10 o superior.
+{CC{comandos a disposición de los clanes:
+ {wAFILIAR <clan>: con este comando el jugador expresa su deseo de
+                   entrar en el clan seleccionado. Solo debes pedir
+				   a alguien de ese clan que te {CReclute
+ {cRECLUTAR: para alistar jugadores al clan. 
+ {wASCENDER: para subir de nivel dentro del clan. 
+ {cDEGRADAR: para castigar a los jugadores poco fieles. 
+ {wEXPULSAR: para echar fuera del clan a miembros mal vistos. 
+ {cCLAN: este es el canal de comunicación propio. 
+ {wCQUIEN: comando que permite ver qué miembros del clan están en línea
+ {cCREGRESAR: para ir a la habitación de regreso de cada clan.
+ {wCDONAR: para donar equipo al clan, cuidado no es gratis :)
+ {cRELEVAR: para que un líder de clan sea sustituido.
+
+{GLEYES DE LOS CLANES:{c
+{w1.-{cSi un jugador no quiere ingresar en un clan, se le debe dejar en paz.
+
+{w2.- {cEl estar en un clan es libre, si un jugador quiere abandonarlo hay que dejarle ir.
+
+{w3.- {cEl dejarse matar para dar puntos de exp. a otro jugador significará el borrado automático de ambos jugadores, del que mata y del que se deja matar.
+
+{w4.- {cAntes de ingresar hay que pensarlo bien, si después se reciben quejas por parte de algún jugador, la decisión que tomaremos será sacarlo del clan.
+
+{w5.- {cHay reglas importantes que seguir para hacer player killing, trata de usar tus personajes para matar y robar usando solo mecánicas del mud.
+
+No explotes bugs para destruir la diversión de los demás. Recuerda que todo queda grabado en el juego y que este tipo de castigos se pueden evitar, no uses objetos como pergaminos para molestar a los enemigos fuera de rango.
+
+Recuerda que la interpretación de las reglas es hecha entre personas, solicita revisión de tu caso a otros implementores, pero con respeto, solo estamos tratando de cumplir con un trabajo.
+
+Evita ser castigado solo por estar buscando los límites del reglamento. “No hagas cosas malas que parezcan buenas”, decía mi abuela.
+
+{w6.- {cPregunta en tu clan si hay algún reglamento interno, por ejemplo, si hay alguna alianza o acuerdo.
+
+{w7.- {cLos clanes tienen sus canales propios para evitar molestar a los demás.
+Berrear y canal PK, recuerda que puedes insultar a alguien, siempre y cuando los insultos no sean homofóbicos, racistas o que incluyan a familiares o asuntos personales.
+
+{w8.- {cNo amenazas externas al juego, no exponer datos personales del jugador referido. Esta última podria suponer el no volver acceder al mud.
+
+{w9.- {cPvP es un tema muy amplio, en resumidas cuentas, si tu haces acciones con dos o mas personajes contra un mismo personaje, es valido mientras lo hagas con uno solo dentro del mud, es decir, hayas abandonado con otro previamente. 
+Por ejemplo, summonear victima, abandonar, entrar con un personaje ladron y robar a la victima, todo esto ya deberia haber dado tiempo a la victima a reaccionar a tu ataque. 
+Esto no se puede hacer contra mobs. Los mobs no tienen como defenderse ante estas situaciones. 
+      
+Intenta ser un jugador modelo, sigue las reglas, sé cordial, recuerda que todos venimos a divertirnos y pasar un rato entretenido.
+
+Todos somos jugadores no importa si es tu rival de clan, siempre puedes echar una mano, sobre todo si son nuevos jugadores.
+
+{CP{cara información sobre cada clan, teclea {yAyuda <nombre del clan>
+{x
+~
+
+0 COFRADIA~
+{CL{cas cofradías son los lugares físicos en donde se agrupan los personajes de tu misma profesión.
+{CA{chí es donde debes ir para {wentrenar{c y {wpracticar{c tus habilidades y 
+hechizos que tienes, también es ese el lugar para poder hacer un {wgain{c y 
+canjear nuevas técnicas para el juego.{x
+~
+
+-1 COLABORACIONES COLABORADORES COLABORACION COLABORACIÓN~
+.
+                     {y   PANEL DE HONOR{w
+**************************************************************
+PETRIA V0.1 se realizó con la colaboración desinteresada, pero
+imprescindible de... (por orden aleatorio  :) )
+   {cPorao, Insomnia, Moonchild, Darkfall, Nilstar, Kermel, Aspirino y Berk{w
+
+
+{WPETRIA V1.01  
+{wActualmente, estos dioses llevan a cabo la labor de mantener el mundo a flote. 
+Todos conectados por la nostalgia.
+
+{wCódigo: {CKiko(Knight), Susje, Kasbeel y Ferenci
+{wServer: {CKiko
+{wÁreas: {CDanreu
+{wCastigos: {CNimRod
+{wRevisión, balance:{C Sammer
+{wWeb: {CGalaxia, Trowa 
+{wDiseño: {CGalaxia, Trowa
+{wAyudas a Novatos: {CSammer, NimRod, Rob {x
+
+{w                 AGRADECIMIENTO ESPECIAL 
+{YHabitantes de {GPetria{w que al final son los que mantendrán vivo este mundo de fantasía, 
+incluído por supuesto con nuestro eterno agradecimiento:
+{C                   >>>>>{YTU{C<<<<<{x
+~
+
+-1 COLOR COLORES~
+{CC{con el comando {w"color"{c lograrás ver en tu pantalla todos los colores
+que están en Petria además del típico verde musgo que siempre ves...
+{CL{cos códigos de {Cc{Ro{Yl{Bo{Mr  {cson los siguientes:{x
+
+
+      b ------> {bAzul{x            B ------> {BAzul intenso{x
+      c ------> {cCyan{x            C ------> {CCyan intenso{x
+      g ------> {gVerde{x           G ------> {GVerde intenso{x
+      m ------> {mMagenta{x         M ------> {MMagenta intenso{x
+      o ------> {oNaranja{x         O ------> {ONaranjo intenso{x
+      r ------> {rRojo{x            R ------> {RRojo intenso{x
+      y ------> {yMarrón{x          Y ------> {YAmarillo{x
+      w ------> {wBlanco{x          W ------> {WBlanco intenso{x
+      D ------> {DGris{x            x ------> Fin de cadena
+
+
+Por ejemplo, "{{RHola {{Gque {{Ytal{{x" dara como resultado "{RHola {Gque {Ytal{x". Recuerda terminar siempre una cadena de color con el código {{x.
+~
+
+0 CONDADOS~
+{CS{con las áreas o partes del Mundo conocido de Petria que pueden ser conquistados por los diferentes Clanes.
+{CP{cara poder conquistar estos condados es necesario que los integrantes del clan maten muchos {w"mobs"{c, entre más maten más aumentará el porcentaje de conquista, si existe alguna pelea de {w"pk"{c se multiplicará hasta por 10 la posibilidad de conquista con relación a la matanza de mobs.
+{x
+{CA{cl {wconquistar{c un condado ganas permanente un 10% más de experiencia en todos las criaturas
+que mates en ese condado, rebaja automática del precio en todas las compras de objetos que realicen dentro el condado dominado.
+{CA{cl ser {Rexpulsado{c de un condado, los tenderos no permitirán que sea regateado el precio de los objetos que tienen a la venta, y se vera reducida considerablemente la efectividad de los hechizos de Compuerta,
+Nexus, Portal y Summon a los personajes y criaturas que estén dentro del Condado que han sido expulsados.
+{CP{cara mas ayuda ver {w"ayuda condes"{c.{x
+~
+
+0 DAMROLL HITROLL~
+{CH{citroll y {CD{camroll son dos multiplicadores. {CS{ce usan para calcular el daño que un personaje o mob hace a otro durante cada uno de los asaltos del combate. 
+{CE{cjemplo: {CS{ci tienes {wHitroll 15 {cy {wDamroll 10{c, podrás quitar "hasta" 150 puntos de vida de un  solo golpe a tu rival. {CE{cl total de daño seria un número aleatorio entre 0 y 150, y tambien influyen datos como los relativos a tus armas, tu fuerza, tu destreza, la protección del rival, etc?
+
+
+{CO{cbviamente, cuanto mayor sean estos valores, mayor daño se le hará al rival, así que procura tenerlos los más altos que puedas siempre. 
+{CE{cstos valores se ven con el comando {w"estado" {co {w"score" {ca partir de cierto nivel.{x
+~
+
+0 DELAY~
+{CE{cl {wdelay{c es la "demora" que deja cada habilidad, hechizo, el recitar pergaminos, hacer zap con varitas, etc.
+{CE{cste delay no te dejará efectuar ningún acto mientras dure, y la duración de este dependerá de cada habilidad y hechizo, aunque también puede ser reducido por algunas habilidades como es el caso de {wmaestría{c.{x
+~
+
+-1 DIKU CREDITO CRÉDITO CREDITS CREADORES~
+.                    Idea Original, concepto y diseño:
+
+
+        {c  Katja Nyboe, Tom Madsen, Henrik Staerfeldt, Michael Seifert,               
+          y Sebastian Hammer               {x
+
+
+Programado por: {CDIKU{x -- Departamento de Ciencias de la Computacion
+                            de la Universidad de Copenague.
+
+
+{WPETRIA V0.1 {x
+                
+        Traduccion, optimizacion y depurado de areas:
+            Mariano Aznarez (Fray), Jordi Palet (Fryar).
+
+
+        Traduccion, programacion, optimizacion y depurado de codigo:
+         {c   Javier Torres F.(Petron), Mariano Aznarez (Fray). 
+{x
+
+        Traduccion, pagina web (original R.I.P.)y coordinacion:
+            Rafael Fernandez (Cactus), Arancha Fernanez (Gominola).
+{wGrandes creadores de contenido han desfilado por este gran e histórico mud.
+Con sus textos nos dieron vida, nos dieron mundos increíbles los
+cuales explorar y habitar. Personajes inolvidables los cuales
+algunos de ellos siguen con vida en sus respectivas areas o zonas
+del mundo
+
+
+Y la colaboración desinteresada de un excelente equipo de expertos
+mudderos... ESCRIBIR 'AYUDA COLABORACIÓN' PARA VER LA LISTA.
+~
+
+0 ELEMENTAL AGUA~
+{CL{cos elementales de agua son los que están especializados en el elemento de Agua, y su fuerza reside en ella.{x
+{CA{cl hacerse elemental de agua, gana una bonificación de +2 en elemento de Agua, pero pierde -1 en el elemento de Fuego.{x
+
+
+{CA{ctaque: las habilidades avanzadas son más poderosa contra elementales de Tierra (ganando daño * 2) y menos poderosa contra elementales de Aire (pierde daño /2).{x
+{CD{cefensas: las defensas contra habilidades avanzadas de los elementales de Agua son especialmente fuertes contra elementales de Fuego (reduciendo el daño al /2) pero muy débiles contra elementales de Aire (daño *2){x
+
+
+{CL{cas habilidades avanzadas de este tipo de elemental son:{x
+        {C-{w Lluvia Ácida{c (necesita un mínimo de 6 puntos de agua para que actue).{x
+                {c(daño/2 contra elemental de agua y daño*2 contra aire){x
+        {C-{w Marea del Océano{c (mínimo de 19 puntos de agua){x
+                {c(daño/2 contra agua y daño*2 contra aire){x
+
+
+{CO{ctras habilidades combinadas con otros elementos son:{x
+        {C-{w Barro negro{c (mínimo 10 de agua y 7 de tierra).{x
+                {c(daño/2 contra agua y daño*2 contra aire){x
+        {C-{w Ventisca{c (19 agua y 14 aire){x
+                {c(daño/2 contra agua y daño*2 contra aire){x
+        {C-{w Gaiser{c (14 fuego y 11 agua).{x
+                {c(daño/2 contra agua y daño*2 contra aire){x
+
+
+{CT{cienen la habilidad especial de sobrevivir sin problemas en aguas profundas.{x
+
+
+{CS{cus magias son encaminadas a la curación y regeneración, pudiendo tener tres grupos de hechizos:{x
+        {wAguas termales{c
+         (curar veneno, curar deslumbrar, curar enfermo, curar debilitar y curar mute)
+        {wEnergia vital{c
+         (clarividencia, curar critico, eliminar maldecir y sanar)
+        {wOndas Marinas{c
+         (crear fuente, summon, cancelación, curar aliento y  refrescar)
+{x
+~
+
+0 ELEMENTAL AIRE~
+{CL{cos elementales de aire son los que están especializados en el elemento de Aire, y su fuerza reside en ella.{x
+{CA{cl hacerse elemental de aire, gana una bonificación de +2 en elemento de aire pero pierde -1 en el elemento de tierra.{x
+
+
+{CA{ctaque: las habilidades avanzadas son más poderosa contra elementales de Agua (ganando daño * 2) y menos poderosa contra elementales de Fuego (pierde daño /2).{x
+{CD{cefensas: las defensas contra habilidades avanzadas de los elementales de Agua son especialmente fuertes contra elementales de Agua (reduciendo el daño al /2) pero muy débiles contra elementales de Fuego (daño *2){x
+
+
+{CL{cas habilidades avanzadas de este tipo de elemental son:{x
+        {C-{w Molino de Viento{c (necesita un mínimo de 4 puntos de aire para que actúe).{x
+                {c(daño/2 contra elemental de fuego y daño*2 contra agua){x
+        {C-{w Tundra{c (mínimo de 16 puntos de aire){x
+                {c(daño/2 contra fuego y daño*2 contra agua){x
+
+
+{CO{ctras habilidades combinadas con otros elementos son:{x
+        {C-{w Tormenta de Arena{c (mínimo 14 de aire y 11 de tierra).{x
+        {C-{w Cono de Gas{c (10 fuego y 7 aire){x
+        {C-{w Ventisca{c (19 agua y 14 aire).{x
+
+
+{CT{cienen la habilidad especial de {r(null){c.x
+
+
+{CD{cel aire recogen su fuerza y la encaminan para debilitar a sus víctimas, teniendo una gran variedad de hechizos malditos con lo que dejan a sus víctimas debilitadas para darles el golpe mortal, sus grupos de magias son:{x
+        {wVientos alíseos{c
+         (volar, traspasar, deslumbrar, aliento helado)
+        {wTormenta negra{c
+         (buen aura, veneno, plaga, paralizar, distraccion)
+        {wAires marchitos{c
+         (maldecir, relenti, debilitar, aliento gaseoso.
+{x
+~
+
+0 ELEMENTAL AVANZADO~
+{CH{cabilidades avanzadas.{x {CS{ce consiguen especializándose en un elemento en particular. Con el comando {welemental <agua|fuego|aire|tierra>{c y se precisa tener un mínimo de elemento para que la habilidad funcione como lo tienes planeado.
+{x
+{CL{cista de habilidades avanzadas de menor poder a mayor poder:{x
+        {wLluvia ácida - Llamarada - Molino de viento - Puño de granito{x
+        {wBarro negro - Cono de gas{x {c(combinados 2 elementos){x
+        {wGaiser - Tormenta de arena{x {c(combinados 2 elementos){x
+        {wVentisca - Magma{x {c(combinados 2 elementos){x
+        {wMarea del océano - Fusión - Tundra - Movimiento sísmico{x
+
+
+{CG{crupos de hechizos que se puede conseguir al especializarse en un elemento:{{x
+        {cElemental Agua   - {wAguas termales{c,  {wEnergía vital{c y {wOndas Marinas{x
+        {cElemental Fuego  - {wCaminos de fuego{c y {wPirognomia{c
+        {cElemental Aire   - {wVientos aliseos{c, {wTormenta negra{c y {wAires marchitos{c
+        {cElemental Tierra - {wCorteza terrestre{c, {wCorazas{c y {wTierra santa{c
+
+
+{CH{cechizos parte del grupo de magia {CElementales.{x
+        
+        {wEscudo de Hielo{c - Aplica protección a todo el inventario a la vez contra el fuego.{x
+        {wMarchitar{c       - Afecta a la víctima en determinadas partes del cuerpo dejándole inutilizado en esa zona.
+{x
+~
+
+0 ELEMENTAL BASICO~
+{CP{crofesión remort, que en su creación solo podrá acceder a un grupo limitado de habilidades y hasta que no se especializa en uno de los elementos (agua, fuego, aire y tierra) podrán obtener más habilidades y magias referidas a cada elemento.
+
+
+{CH{cabilidades básicas que debe de tener cualquier elemental son:x
+{wRevertir{c, {wIntimidar{c, {wSuccionar{c, {wAtaduras{c, {wSofocar Ira{c, {wTorpeza{c, {wSortilegio{c, {wBurbuja{c, {wCalmar Impetu{c, {wCongelar{c y {wViaje{x.
+~
+
+0 ELEMENTAL FUEGO~
+{CL{cos elementales de fuego son los que estan especializados en el elemento de fuego, y su fuerza reside en ella.{x
+{CA{cl hacerse elemental de fuego, gana una bonificación de +2 en elemento de fuego, pero pierde -1 en el elemento de agua.{x
+
+
+{CA{ctaque: son bastante polivalentes con daños potenciados contra elementales de aire y fuego dependiendo de la habilidad que se use.{x
+{CD{cefensas: son especialmente vulnerables a los ataques de los elementales de tierra y con buenas defensas a los ataques de elementales de aire.{x
+
+
+{CL{cas habilidades avanzadas de este tipo de elemental son:{x
+        {C-{w Llamarada{c (necesita un mínimo de 6 puntos de fuego para que actue).{x
+                {c(daño/2 contra elemental de tierra y daño*2 contra aire){x
+        {C-{w Fusion{c (mínimo de 19 puntos de fuego){x
+                {c(daño/2 contra tierra y daño*2 contra aire){x
+
+
+{CO{ctras habilidades combinadas con otros elementos son:{x
+        {C-{w Cono de Gas{c (mínimo 10 de fuego y 7 de aire).{x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+        {C-{w Gaiser{c (14 fuego y 11 agua){x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+        {C-{w Magma{c (19 tierra y 14 fuego).{x
+                {c(daño/2 contra tierra y daño*2 contra aire){x
+
+
+{CT{cienen la habilidad especial de regenerar el movimiento con el fuego.{x
+
+
+{CL{ca magia de este tipo de Elementales residen en el fuego, siendo los mas agresivos y letales, pero con limitadas capacidades para la defensa, los grupos de hechizos que pueden tener son:{x
+        {wCaminos de fuego{c
+         (antifuego, delirar, metal rojo, bendecir y acelerar)
+        {wPirognomia{c
+         (pira, general purpose, abrasar, high explosive, demonfuego y aliento fogoso)
+{x
+~
+
+0 ELEMENTAL TIERRA~
+{CL{cos elementales de tierra son los que están especializados en el elemento de Tierra, y su fuerza reside en ella.{x
+{CA{cl hacerse elemental de tierra, gana una bonificación de +2 en elemento de Tierra, pero pierde -1 en el elemento de Aire.{x
+
+
+{CA{ctaque: las habilidades avanzadas son más poderosa contra elementales de Fuego (ganando daño * 2) y menos poderosa contra elementales de Agua (pierde daño /2).{x
+{CD{cefensas: las defensas contra habilidades avanzadas de los elementales de Tierra son especialmente fuertes contra elementales de Fuego (reduciendo el daño al /2) pero muy débiles contra elementales de Agua (daño *2){x
+
+
+{CL{cas habilidades avanzadas de este tipo de elemental son:{x
+        {C-{w Puño de Granito{c (necesita un mínimo de 6 puntos de tierra para que actúe).{x
+                {c(daño/2 contra elemental de agua y daño*2 contra fuego){x
+        {C-{w Movimiento Sísmico{c (mínimo de 19 puntos de tierra){x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+
+
+{CO{ctras habilidades combinadas con otros elementos son:{x
+        {C-{w Barro negro{c (mínimo 10 de tierra y 7 de tierra).{x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+        {C-{w Magma{c (19 tierra y 14 fuego){x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+        {C-{w Tormenta de Arena{c (14 aire y 11 tierra).{x
+                {c(daño/2 contra agua y daño*2 contra fuego){x
+
+
+{CT{cienen la ventaja sobre el resto de elementales al necesitar menos puntos de elemento de aire en las dos habilidades avanzadas propias de este elemento.{x
+
+
+{CU{cn Elemental de Tierra siempre intentará usar la protección al ataque directo, juntando para sí todas las protecciones que puede extraer de la tierra, los grupos de magias son:{c
+        {wCorteza terrestre{c
+         (Curar critico, compuerta, fuerza colosal, terremoto)
+        {wCorazas{c
+         (antifuego, protección, protección infernal, escudo y piel de piedra)
+        {wTierra santa{c
+         (Protección divina, mente fuerte, palabras de regresar, refrescar y santuario)
+{x
+~
+
+0 EXPERIENCIA NIVEL EXPERIENCE LEVEL XP~
+{CA{c medida que vas ganando experiencia vas siendo más poderoso. {CN{cecesitas una cantidad concreta para subir de nivel y esta depende de tus puntos de creación.
+
+
+{CG{canarás experiencia:
+
+
+    {wformando parte de un grupo y matando monstruos, o matándolos por tu cuenta.
+      Subiendo el porcentaje de alguna habilidad o hechizo (estando practicándola).
+
+
+{CP{cerderás experiencia:
+
+
+  {w - Huyendo de los combates.
+    - Regresando cuando estás en un combate.
+    - Siendo el objetivo de determinados hechizos.
+    - Muriendo.
+
+
+{CL{ca {wexperiencia {cque consigues luchando depende de varios factores: del número de jugadores que tenga tu grupo, del nivel que tú tengas con respecto al del monstruo que mataste, de tu alineacion con respecto a la del monstruo, de la cantidad de monstruos que hayas matado recientemente, y de alguna otra variable aleatoria.{x
+~
+
+-1 FUERZA DESTREZA SABIDURIA CONSTITUCION INTELIGENCIA~
+{CE{cstas son las caracteristicas de cada personaje o mob:
+{CFue {w(strength){c: {CF{cuerza. {CA{cfecta al peso que puede llevar tu personaje (objetos en el inventario y en el equipamiento), al daño que harán tus 
+golpes a tu enemigo, etc. 
+{CI{cnt {w(intelligence){c: {CI{cnteligencia. {CA{cfecta a las prácticas 
+que necesitaras para aprender conjuros y habilidades.
+{CSab {w(wisdom){c: {CS{cabiduria. {CA{cfecta a las prácticas que ganaras con cada nivel que subas.
+{CY {centre mas alto, menos te demoraras en aprender las habilidades y hechizos.
+{CDes {w(dexterity){c: {CD{cestreza. {CA{cfecta a tu habilidad en el manejo de las armas.
+{CC{cuanto más alto sea este valor, más acertaras con tus golpes a tus rivales. 
+{CCon {w(constitution){c: {CC{constitución. {CA{cfecta a los puntos de vida, mana y movimiento que ganaras con cada nivel que subas. 
+{CT{cambien afecta a lo rápido que te recuperaras
+cuando descanses, duermas o estes de pie. {CO{cbviamente, cuanto mas altos sean estos valores
+más poderoso será tu personaje.{x
+~
+
+0 GRADAS~
+{CS{cintaxis:{w gradas <personaje>
+
+
+{CL{cas gradas de Petria, son el lugar indicado para ver desde una pelea de práctica en la arena, hasta una feroz batalla en disputa por el 1er lugar del Torneo Petriano.
+{CP{cara entrar debes pagar 10 coins de oro al cobrador en la entrada, y allí podrás ver el estado de los participantes y lo que ocurre segundo a segundo con el comando {wgradas{c seguido del nombre del {wpersonaje{c.{x
+~
+
+1 HIDALGO~
+{CS{cintaxis:{w familia hidalgo{x
+
+
+{CS{colo disponible para Familias, y el rango de Dragón será el mínimo exigido.{x
+{CP{cara poseer el {WTítulo de Hidalgo{c, hay que superar todas las pruebas de Hidalguía.
+{CL{cas pruebas se dividen en tres tipos, {WPosesiones de Alcaldías{c, {WManejo de Tesorerías{c y la tercera de {WBatallas{c.{x
+
+
+{CL{cas pruebas hay que ir desbloqueándolas mediante {WPuntos de Familia{c, a medida que se avanza en las pruebas, estas incrementan su dificultad y costo.{x
+{CC{comando:{w familia hidalgo desbloquear{x
+
+
+{CL{cos títulos de Alcaldía o/y Tesorería van por niveles, para poder tener un título de nivel superior, hay que poseer el título anterior.{x
+{CLas pruebas de Batallas dan acceso a {WMedallas de Hidalguia{c.{x
+
+
+{CP{cara saber las pruebas que hay activas usar el {CC{comando:{w familia hidalgo info{c tambien se pueden ver con el {CC{ccomando:{w familia estadisticas{x
+~
+
+-1 LAG~
+{CE{cl {wlag{c es la cosa que más puede odiar un navegante de internet, y en 
+nuestro caso, un jugador de mud. 
+{CN{cunca has estado varios minutos viendo como las órdenes que mandas
+al mud no salen en pantalla, y de repente, te salen líneas y líneas
+de palabras en 2 segundos??
+{CP{cues eso es el lag.
+{w(para una definición más técnica, consultar un diccionario de internet){x
+~
+
+-1 MAP MAPS MAPA MAPAS~
+{CE{cxisten algunos mapas de ciertas zonas del mud, que os podrán ser
+de gran utilidad. {CE{cl encontrarlos... es tu tarea ;).{x
+~
+
+0 MASCOTA MASCOTAS PET PETS~
+{CE{cs posible adquirir mascotas en la tienda. {CS{cólo podrás llevar una mascota cada vez, tendrás que esperar a que muera para reemplazarla por otra nueva, o escribir la palabra {w"noseguir"{c una vez para hacer que te deje y si quieres otra nueva teclearla de nuevo para aceptar seguidores nuevamente y comprar tu nueva fiel mascota (más info. {wayuda ordenar){c.{x
+~
+
+-1 MIDGAARD MIDGARD~
+{CM{cidgaard es la capital de Petria, una ya mítica ciudad construida en los inicios de la creación de este mundo fantástico.
+{CE{cn el centro de ella podrás encontrar el {wTemplo de Mota{c y {wLa Escuela del Mud{c, así como los poderosos clanes y cofradías. 
+{CP{cor supuesto, cuenta con un comercio digno de una capital, con las tiendas y tabernas más renombradas en todo el mundo, y el {wbanco central{c.
+{CS{cin embargo, una de la cosa más atrayente de Midgaard es la presencia del Dios Probador, aquel ser tan amado como odiado que prueba a los mortales con dificultosas pruebas y tareas.
+{CT{codos ustedes mortales, han sido atraídos a esta enorme ciudad en busca de aventuras y recompensas sin par. Ademas de que aqui se encuentran las mejores escuelas y sobre todo, las escuelas de tu profesión.
+
+{CD{cesde Midgaard podrás dirigirte a cualquier lugar de Petria, dado
+que las carreteras del norte, sur, este y oeste nacen en esta ciudad.
+
+
+{CA{crea creada por:{w Diku{c.
+{CP{cara niveles: {wtodos{c.{x
+~
+
+0 MUERTE DEATH~
+{CC{cuando tu personaje muere, te reencarnas en el {w"Altar del Templo de Midgaard"{c. 
+{CC{cualquier hechizo que tuvieses en ese momento queda anulado.
+{CA{cl morir pierdes puntos de experiencia, concretamente dos tercios de la experiencia que tienes acumulada desde que subiste de nivel hasta el momento en que mueres.
+{CL{cos cadáveres permanecen 30h (15 min reales) y luego desaparecen junto con todo el equipo.
+
+
+{CD{cebes entrar en las {rcatacumbas{c y adentrarte en el tedioso laberinto con la esperanza de llegar pronto al {w"Salon de los Cadaveres"{c, donde yace tu cuerpo con todo el equipo. {CP{cara llegar a las catacumbas, ve al sanador y baja.
+
+
+{CC{cuando perteneces a un {wclan{c, tu cuerpo aparece en la {w"Morgue del clan"{c y tú en el curandero del mismo.{x
+~
+
+0 MÉDICO SANADOR CURANDERO MEDICO HEALER~
+{CE{cl sanador es una persona que en un principio pasaba consulta gratis, en la cuál curaba a los jugadores de todos sus males, pero un día decidió que ante
+la afluencia de público que tenía, si cobraba se haría multimillonario, y así
+lo hizo. {CA {clos únicos jugadores a los que atiende gratis es a aquellos de 
+niveles inferiores al 20, ya que al ser relativamente nuevos, no es plan
+dejarles sin su poco dinero.
+
+
+{CE{cntonces ya sabes, si quieres recibir los servicios del sanador, pon {w'SANAR'{c para ver la lista de servicios, y luego {w'CURAR <servicio>' {cpara que te cure.{x
+~
+
+-1 NEWBIE INFO NOVATO~
+¡{CH{cola amigo Novato! Tenemos una ayuda especial para tí, si en algún
+momento durante el juego te sientes perdido, o que te vendría bien una
+mano, visítanos en:
+     
+{C     ********{GWhatsapp{C********
+
+{G   https://www.petriamud.com/nuevos {x
+
+      {CE{cn la liga encontrarás siempre 
+   alguien dispuesto a resolver tus dudas.
+~
+
+-1 HISTORIA~
+{CV{cer la página web:{Y http://www.petriamud.com
+{CG{crupo de ayuda para newbies:{Y https://www.petriamud.com/nuevos
+{CD{ciscord: {Y https://discord.gg/bbQkyVXRaQ {x
+~
+
+-1 ORO PLATA DINERO MONEDAS GOLD SILVER MONEY COINS~
+{CE{cn Petria, para cualquier transacción económica, se usan monedas de oro y de plata. 
+{CU{cna moneda de {Yoro{c equivale a 100 monedas de {yplata{c, y pesa 4 veces mas.
+{CL{cas piedras preciosas pueden venderse en la joyería.
+ {CP{cetria posee además un {wbanco{c propio, de forma que puedes mantener tu dinero a salvo de ladrones, recuerda, además, que debes viajar ligero, asi los tesoros que encuentres en tu camino los puedas transportar contigo.
+{x
+~
+
+-1 PROBADOR QUESTMAN QUEST PRUEBA~
+{CL{clevando a cabo las pruebas que te propone el dios Probador iras ganando
+dinero y acumulando cupones canjeables por diferentes trofeos.
+{CA{c la hora de realizar un quest tienes disponibles las siguientes órdenes:
+
+
+* {CP{cRUEBA PEDIR:     {wpara solicitar quest, el premio será oro y cupones.{x
+* {CP{cRUEBA COMPLETA:  {wpara indicarle al dios Probador que has acabado.{x
+* {CP{cRUEBA TIEMPO:    {wpara ver el tiempo del que aún dispones.{x
+* {CP{cRUEBA INFO:      {wte recuerda cuál es la misión encomendada.{x
+* {CP{cRUEBA PUNTOS:    {wpara ver cuantos cupones llevas acumulados.{x
+* {CP{cRUEBA LISTA:     {wmuestra la lista de trofeos canjeables por cupones.{x
+* {CP{cRUEBA COMPRAR <trofeo>: {wpara llevar a cabo el canje.{x
+* {CP{cRUEBA ABANDONAR: {wpara cancelar un quest en curso.{x
+
+
+{CE{cs necesario tener {Rnivel {C5{c para solicitar pruebas al dios Probador,
+y los comandos prueba {w<tiempo/info/puntos>{x podrás verlos en cualquier parte, el resto debe ser en presencia del gran Dios Probador.{x
+~
+
+-1 PROTECCION SAVES SAVE~
+{CL{ca {wprotección{c significa el cuánto estas o no protegido frente a los golpes y magias, esta protección está definida en números negativos, esto significa que entre más protección tengas, más negativo el número, y entre menos protegido más positivo es este. 
+{CE{cjemplo: {CA{clguien muy protegido tendría estos números en sus protecciones (visto en score)
+{warmadura:{C -420 {wgolpe:{C -420 {wcuchillo: {C-420 {wmagia:{C -412
+{CL{cuego, alguien poco protegido tendría números como estos:
+{warmadura:{C -20 {wgolpe:{C -20 {wcuchillo: {C-10 {wmagia:{C -10
+
+
+{CL{cos {wsaves{c son las protecciones que tienes contra la magia, y entre mejor estén estos números será más fácil que un conjuro lanzado tenga éxito, al igual que las {wprotecciones{c se ven en números negativos, por lo que tener en los saves -40 
+sería mucho mejor que tener los saves en 0.{x
+~
+
+0 RASTRILLO~
+{CA{cquí es donde llegan todos los objetos {wdonados{c por toda la gente, y se
+encuentran ordenados por niveles, solo debes llegar ahí y aprovechar de la buena disposición de todos los jugadores ;).{x
+~
+
+-1 RESUMEN SUMARIO SUMMARY~
+{CMOVIMIENTO                          {R  GRUPO
+{w____________________________________________________________________________
+{cnorte sur este oeste arriba abajo     seguir grupo gcontar
+{wsalidas, regresar, otear, ojear              
+{cdormir despertar descansar            matrimonio divorcio
+{wlevantarse visible
+
+
+{COBJETOS                             {R  INFORMACION / COMUNICACION
+{w____________________________________________________________________________
+{ccoger poner tirar dar sacrificar      ayuda comandos áreas raza afectado
+{wdonar llevar blandir sostener         estado report hora tiempo donde quien
+{wrecitar tragar ZAP portar             descripción password título scroll
+{cbloquear desbloquear abrir cerrar     nota idea bug typo 
+{wforzar comer beber llenar             canales gritar decir contar
+{cinventario equipo mirar comparar      emote nota frase sociales
+{wequipmin secundaria                   habilidades hechizos
+{clista comprar vender valorar          ignorar borrar    
+
+
+{CCOMBATE                               {ROTROS
+{w____________________________________________________________________________
+{cmatar huir patada rescatar            ! grabar abandonar
+{wdesarmar contragolpe conjurar         practicar entrenar gain 
+{cpk mascotas ordenar
+{whuida considerar              
+
+
+{CP{cara más información sobre cualquier comando, habilidad o hechizo teclear
+{w'ayuda <tema>'
+{CT{cambien hay información disponible sobre: muerte, experiencia, tick, wizlist.{x
+~
+
+0 SPAM FLOOD~
+{CF{clood es el comando o comandos rápidamente sucedidos e innecesarios, 
+es decir repetir comandos muy rápidamente.
+
+
+{CS{cpam es la repetición continuada de comando o comandos innecesariamente entrados. Es decir, repetir muchas veces los comandos... no importa el tiempo en los que se use.
+
+
+{CD{cebes recordar que cualquiera de estos dos son constituyentes de {Rpenas {ca las que no estas excento por no saber anteriormente que son delito.{x
+~
+
+0 TICK ~
+{CM{cuchas de las acciones del juego están basadas en intervalos de tiempo, como
+los combates, las acciones de los monstruos autónomos, la recuperación de 
+vida, mana y movimiento, la duración de los hechizos, el tiempo...
+{CE{cl tiempo de recuperación de vida, mana y movimiento es vulgarmente conocido como {wTick{c. 
+{CE{cl promedio de un tick es de 30 segundos de tiempo real, aunque puede
+oscilar aleatoriamente entre 15 y 45 segundos.
+
+
+{CE{cl {w"AREA RESSETING" {c(momento en que el área se regenera y los mobs vuelven
+a la vida) tiene lugar cada 3 minutos si no hay nadie en ese área, y con
+frecuencia menor (15 min) si hay alguien.{C T{cen en cuenta que los objetos que hay en el suelo no se regeneraran si no hay nadie en el área cuando se produce el RESSETING.{x
+~
+
+0 $~
+
+#$

@@ -1,0 +1,1116 @@
+#HELPS
+0 !~
+{CS{cintaxis:{w !
+
+{C! {crepite el ultimo comando tecleado.{x
+~
+
+0 'APOSTAR'~
+{CS{cintaxis:{w apostar <personaje> <cantidad de oro>.
+
+
+{CS{colo se podrá apostar si hay un combate en el coliseo con normas
+de Torneo y los luchadores estén en la sala de preparación de
+gladiadores, al salir cualquiera de estos de esa sala, las apuestas
+se cerrarán.
+{cL{cas apuestas podrán ser desde {w500 {ca{w 5000{c.
+{CC{cualquier personaje (que no sean los propios luchadores) podrá realizar
+{wuna{c sola apuesta por combate y lo podrá hacer desde cualquier lugar 
+de Petria, aunque si no realiza la apuesta desde la zona de las Gradas
+se le cobrará un pequeño {wimpuesto{c por el envío de la apuesta hasta
+el cobrador que está en las Gradas.
+{CA{cl terminar el combate, el ganador de la lucha se llevará un % del
+total apostado y el resto se repartirá a los ganadores de las apuestas,
+el reparto será de forma proporcional a lo apostado (el que más 
+dinero apuesta más ganancias podrá tener).
+
+
+{CN{cota: {CS{ci todos apuestan por el {wmismo{c contendiente también se les
+deducirá de las ganancias la parte que va a luchador, con lo que 
+en este caso perderán coins.
+{x
+~
+
+0 'APOSTAR'~
+{CS{cintaxis:{w apostar <personaje> <cantidad de oro>.
+
+
+{CS{colo se podrá apostar si hay un combate en el coliseo con normas
+de Torneo y los luchadores estén en la sala de preparación de
+gladiadores, al salir cualquiera de estos de esa sala, las apuestas
+se cerrarán.
+{cL{cas apuestas podrán ser desde {w500 {ca{w 5000{c.
+{CC{cualquier personaje (que no sean los propios luchadores) podrá realizar
+{wuna{c sola apuesta por combate y lo podrá hacer desde cualquier lugar 
+de Petria, aunque si no realiza la apuesta desde la zona de las Gradas
+se le cobrará un pequeño {wimpuesto{c por el envío de la apuesta hasta
+el cobrador que está en las Gradas.
+{CA{cl terminar el combate, el ganador de la lucha se llevará un % del
+total apostado y el resto se repartirá a los ganadores de las apuestas,
+el reparto será de forma proporcional a lo apostado (el que más 
+dinero apuesta más ganancias podrá tener).
+
+
+{CN{cota: {CS{ci todos apuestan por el {wmismo{c contendiente también se les
+deducirá de las ganancias la parte que va a luchador, con lo que 
+en este caso perderán coins.
+{x
+~
+
+-1 'CANALES DEL MUD:' GRITAR SUBASTAR MÚSICA PREGUNTAR DECLAMAR CHILLAR BERREAR GCONTAR~
+{CC{cANALES DEL MUD
+
+
+{CE{cn Petria existen varios canales a través de los cuales es posible
+comunicarse con los demás jugadores.
+{CH{cay algunos que son específicos de determinados jugadores y otros que son comunes a todos. 
+{CA{cntes de nivel 3 solo se podrá usar el canal {w"preguntar"{c,{w "gcontar"{c y
+la orden {w"decir"{c.
+
+
+{CS{cintaxis:  {wcanal <mensaje>
+{CE{cjemplo:   {wgritar Hola :){x
+
+
+{CC{canales comunes:
+{Cgritar{c        - con esta orden te oirán en toda Petria. (.)
+{wchillar{c       - canal similar al gritar.
+{Ccontestar{c     - canal similar al gritar.
+{wsubastar{c      - canal para ofrecer a los demás artículos con los que comerciar.
+{Cmusica{c        - para cuando te creas todo un Federico Mercurio.
+{wpreguntar{c     - canal a través del cual se pueden hacer consultas a los demás.
+{Cdeclamar{c      - este canal también es para cuando te sientas un poeta.
+{wberrear{c       - canal reservado para las peleas entre clanes. Hay que utilizar
+                    este canal en vez del "gritar" en dichas situaciones.
+
+
+{CNota: S{ci no se quiere recibir mensajes por alguna de estas vías, basta con
+desactivarlas (modo off). 
+{CP{cara desactivar o activar un canal, solo hay que escribir el nombre del mismo.
+
+
+{CC{cANALES ESPECÍFICOS:
+{Cclan{c          - canal que te permite hablar con los miembros de tu clan.
+{wgcontar{c       - sirve para comunicarse con lo demás componentes del grupo.
+{Cimmtalk{c       - este es el canal de comunicación exclusivo de los inmortales.
+{wtpareja{c       - para comunicarte exclusivamente con tu pareja.
+~
+
+10 'MINERIA' 'EXCAVAR' 'MINA' 'FUNDIR' 'ALQUIMIA' 'FORJAR'~
+{CL{ca minería es la conjunción de varias habilidades cuyo fin es conseguir hacer armas más poderosas.
+{CL{cas habilidades asociadas son: {wexcavar mina{c, {wfundir{c, {walquima{c y {wforjar{c.
+
+
+  {CE{cXCAVAR MINA - Para poder excavar una mina primero hay que comprar la habilidad {wexcavar{c, localizar una {wMina{c y para excavarla hay que hacer EXCAVAR MINA. Solo excavando minas se pueden conseguir los {wORES{c.
+
+
+  {CF{cUNDIR - Es la habilidad de fundir ores para conseguir {wMINERALES{c, que más tarde se usaran o bien para fundir o para la alquimia. También se podrán fundir dos minerales para conseguir un mineral distinto que será más poderoso.
+
+
+  {CA{cLQUIMIA - Es la habilidad de transformar los minerales fundidos en otros {wMINERALES MÁS RAROS{c que no se puede conseguir de otra forma, y que cuando sean forjados en algún arma la hará mucho más poderosa.
+
+
+  {CF{cORJAR - Es la habilidad de forjar minerales en las armas, para ello se ha de tener la cantidad exacta del mineral y el arma que se quiera forjar. La mejoras de las armas serán en {wHIT{c y {wDAM{c con minerales básicos y minerales mezclados, y con minerales raros podrá subir la {wMedia del Arma{c también.
+
+
+{CC{comandos:
+  {wExcavar  {y<mina>
+  {wFundir   {y<cantidad> <ore> 
+  {co {wFundir {y<cantidad> <mineral> <cantidad> <mineral>
+  {wAlquimia {y<cantidad> <mineral> <cantidad> <mineral>
+  {wForjar   {y<cantidad> <mineral> <arma>{x
+
+
+{CS{colo se podrán conseguir las habilidades de fundir, alquimia y forjar mediante {wQuest de Familias{c.
+
+
+{CL{ca habilidad excavar también se puede usar para {wexcavar salidas{c enterradas, o {wexcavar objetos{c enterrados.{x
+~
+
+0 'PIZARRA' 'PIZARRAS'~
+{CS{cintaxis:   {wconsultar {rranking_arena
+                {wconsultar {rcombates_arena
+                {wconsultar {rranking_pk
+                {wconsultar {rmi_ranking
+                {wconsultar {rclanes_lista
+                {wconsultar {rzonas
+                {wconsultar {rcondados
+
+
+{CL{ca pizarra se encuentra en {w"La Sala de los Rankings"{c y es de valiosa utilidad para cualquier jugador que quiera ver estadísticas o resultados. 
+{CE{cs este el lugar en donde puedes revisar quien va ganando en las batallas PK, que Reino es el que lleva la delantera y muchas otras cosas.
+
+
+{CL{cos datos de los rankings se {Re{rliminarán {cde las pizarras si el jugador no hace pk en 45 días,
+si pasado ese tiempo el jugador vuelve a hacer pk se actualizarán las pizarras con el ranking que tenga dicho personaje.{x
+~
+
+0 ABANDONAR GRABAR QUIT RENT SAVE~
+{CS{cintaxis:{w abandonar/quit
+{CS{cintaxis:{w grabar/save
+
+
+{CG{crabar (save), salva tu personaje y su equipo. 
+{CE{cl juego automáticamente graba cada 15 minutos.
+ {CA{cl teclear el comando {wgrabar{c, bloquearás el resto de los comandos durante 20 segundos. 
+{CU{csalo con prudencia para evitar que haya lag.
+
+
+{CA{clgunos objetos como las llaves no se podrán grabar.
+
+
+{CA{cbandonar (quit), comando para grabar y salir del juego. 
+{CC{cuando regreses al juego de nuevo, te encontrarás en la misma habitación.
+{CS{ci recién has terminado una pelea debes esperar que pase el efecto de la {w"adrenalina"
+{cpara poder abandonar el juego {w(ayuda adrenalina).
+{CA{cl abandonar el juego {w"SE SALVA" {cautomáticamente, luego no debes preocuparte.
+~
+
+0 ABRIR CERRAR BLOQUEAR DESBLOQUEAR FORZAR OPEN CLOSE LOCK UNLOCK PICK~
+{CS{cintaxis:{w Abrir         <objeto|dirección>
+{CS{cintaxis:{w cerrar        <objeto|dirección>
+{CS{cintaxis:{w bloquear      <objeto|dirección>
+{CS{cintaxis:{w desbloquerar  <objeto|dirección>
+{CS{cintaxis:{w forzar        <objeto|dirección>
+
+
+{CA{cbrir y {CC{cerrar, abren y cierran un objeto o una puerta.
+
+
+{CB{cloquear y {CD{cesbloquear, sirven para abrir o cerrar un objeto o una puerta
+con {wLlave{c. {CD{cebes de tener la llave apropiada para poder hacerlo.
+
+
+{CF{corzar, sirve para abrir una cerradura sin tener la llave.{C P{cara que esta operación tenga éxito, debes practicar dicha habilidad.{x
+~
+
+0 AFECTADO AFFECTS AFFECT~
+{CC{con esta orden podrás conocer todos los hechizos que afectan a tu personaje.
+{CM{cientras seas nivel bajo solo verás el nombre del hechizo, cuando alcances determinado nivel serás capaz de conocer los efectos del hechizo,
+así como su duración.
+{CA{cl ocupar el comando {w"show"{c podrás ver tus affects en el score.{x
+~
+
+-1 AFK~
+{CAFK {w(Away From Keyboard) 
+{CE{cste comando es interesante para situaciones en las que te tengas que ausentar 5 o 10 minutos, ya que todos los mensajes que te envíen se irán almacenando y podrás leerlos activando la opción {wREPRODUCIR{c.{x
+~
+
+0 AREAS~
+{CS{cintaxis : {Wareas {c<argumento>
+
+{CC{comando que nos arroja un listado de las diferentes áreas de Petria, la ruta
+de como llegar, los niveles sugeridos para visitarla, su creador para Petria 
+y una pequeña ayuda de cómo visitar la zona. 
+
+{CS{ci añades un {wargumento{c, se realiza una búsqueda por si deseas informacion
+de un área específica. 
+{CE{cjemplo: {Wareas galaxia
+{w║ 20     ║ 30     ║ Doctor  ║ Galaxia            ║ 3s13ws2w2sws3wnw2n  ║{x|
+
+{CS{ci no sabes traducir esos garabatos que dicen 3s13w ... En ese orden sería 
+{w3 veces Sur
+13 veces oeste (west) 
+{CY{c así hasta completar la línea.
+
+{CQ{cue te diviertas explorando {GP{getria.{x
+~
+
+0 ATERRIZAR~
+{CC{cualquier personaje que esté volando, podrá aterrizar y posarse en el suelo con el comando {wAterrizar{c.{x
+~
+
+-1 AUTO AUTOLISTA AUTOTITULO AUTOLOOT AUTOGOLD AUTOSAC AUTOEXIT AUTOASSIST AUTOSPLIT AUTODANYO~
+{CC{cOMANDOS AUTOMATICOS
+{CP{cetria dispone de unos comandos con los cuales ciertas acciones se realizarán de forma automática sin que te preocupes de nada.
+
+
+{CA{cUTOLISTA      (autolist) : {cenumera todas las acciones automáticas.
+{CA{cUTOROBO       (autoloot) : {wrecoge todo el equipo de mobs muertos.
+{CA{cUTOORO        (autogold) : {crecoge todas las monedas que tenga un cadáver.
+{CA{cUTOSACRIFICIO (autosac)  : {wsacrifica todos los cadáveres de mobs
+                              (si el autorobo esta activado, solo afectara a 
+                                cadaveres sin equipo)
+{CA{cUTOSALIDAS    (autoexit) : {cmuestra todas las salidas posibles.
+{CA{cUTOREPARTO    (autosplit): {wreparte entre los miembros del grupo las ganancias
+                            despues del combate.
+{CA{cUTOASISTENCIA (autoassit): {cautomaticamente te incorporas a la lucha en cuanto
+                            lo hace alguien del grupo.
+{CA{cUTOTITULO                : {wsi tienes desactivada esta opción, conservarás el
+                            mismo título al subir de nivel.
+{CA{cUTODANYO                 : {cveras el daño realizado en combate. 
+(Debe ser nivel 25 o mayor)
+
+
+{CT{cecleando el comando, activarás la opción. 
+{CS{ci quieres desactivarla, teclea el comando de nuevo.{x
+~
+
+0 AYUDA HELP~
+{CS{cintaxis:{w ayuda
+{CS{cintaxis:{w ayuda <palabra>
+
+
+{CA{cyuda te muestra la lista de comandos usuales de juego.
+
+
+{CA{cyuda <palabra> te muestra toda la información disponible acerca
+de la palabra que has indicado. {CL{ca palabra puede ser un comando,
+un hechizo, una habilidad, etc.{x
+~
+
+-1 BANCO BANK~
+{y(recall 4s,e)
+{CS{ce encuentra al este del vertedero de Midgaard {c, te ayuda a cuidar 
+tu oro sin temor a que te lo roben y sin cobrarte intereses.
+
+{CE{cl Banco de Midgaard funciona de la siguiente forma, una vez llegado a
+ {w"La entrada del Banco"{c puedes usar los siguientes comandos:
+
+
+{CP{cara {Rguardar{c tu dinero pon:{w   INGRESAR <cantidad de monedas>
+{CP{cara {Rdisponer{c de tu dinero:{w   REINTEGRAR <cantidad de monedas>
+{CP{cara {Rcomprobar{c a cuanto ascienden tus ahorros:{w SALDO{x
+~
+
+0 BEBER COMER LLENAR VERTER DRINK EAT FILL POUR~
+{CS{cintaxis:{w beber  <objeto>
+{CS{cintaxis:{w comer  <objeto>
+{CS{cintaxis:{w llenar <objeto>
+{CS{cintaxis:{w verter <objeto> fuera
+{CS{cintaxis:{w verter <objeto> <objeto>
+{CS{cintaxis:{w verter <objeto> <caracter>
+
+
+{CS{ci tienes {wsed{c, pon {wBeber{c algo.
+{CQ{cue tienes {whambre??{c pues pon {wCOMER{c algo.
+
+
+{CL{clenar sirve para llenar un contenedor con agua.
+{CV{certer sirve para trasvasar líquido de un contenedor a otro.
+
+
+{CD{cebes preocuparte de {wcomer {cy {wbeber{c periódicamente, especialmente si te aparecen mensajes en la pantalla avisándote, ya que si no lo haces te
+disminuirá tu salud, movimiento y mana, temporalmente.{C A{c pesar de esto, en ningún momento llegarás a morir por no comer o beber.{x
+~
+
+-1 BEEP~
+{CS{cintaxis: {wbeep <nombre jugador>
+{CC{comando que envía un mensaje sonoro a un jugador, de esta forma lograras llamar su atención si está distraído. 
+{CS{ci envías la orden sin argumento la activaras/desactivaras.{x
+~
+
+-1 BREVE BRIEF COMPACT~
+{CT{cecleando la palabra {wBREVE {cconseguirás que el texto aparezca de
+forma más compacta, ajustándose a los márgenes de tu monitor y no verás las descripciones
+de las habitaciones.
+{CP{cara desactivar esta opción no tienes más que volver a escribir la palabra
+{wbreve de nuevo.{x
+~
+
+0 BUG TYPO~
+{CS{cintaxis:{w bug  <fallo>
+{CS{cintaxis:{w idea <mensaje>
+{CS{cintaxis:{w typo <fallo>
+
+
+{CE{cstos comandos grabarán tu mensaje en un fichero al que posteriormente
+tendrán acceso los implementadores.
+{CS{ci ves algún fallo del programa, hazlo saber a algún dios o solo escribe
+{wbug <fallo>{c y enter, este no funciona como las notas en que debes poner
+el asunto ni destinatario (igual pasa con typo).
+{CS{ci se te ocurre alguna idea para poner en el mud y así mejorarlo, pon 
+{widea <mensaje>{c (esta si necesita enviarse igual que las notas {w"ayuda nota"){c.
+{CS{ci encuentras alguna falta de ortografía o redacción en algún lugar u objeto del mud, pon {wtypo <fallo> y de esa manera será corregida con la mayor 
+brevedad posible.{x
+~
+
+0 COMPARAR COMPARE~
+{CS{cintaxis:{w comparar <objeto-1> <objeto-2>
+{CS{cintaxis:{w comparar <objeto>
+ 
+{CC{comparar, para comparar dos objetos del {winventario{c.{C S{ci estos son armas, entonces aparecerá un mensaje informándote cuál de las dos 
+armas hace más daño. 
+{CS{ci los dos objetos proporcionan protección, el mensaje te dirá
+cuál es más aconsejable de vestir.
+
+
+{CC{comparar <objeto>, establecerá una comparación entre un objeto de tu {winventario
+{cy el objeto que estés {wllevando{c en ese momento.{x
+ 
+{CÉ{cste comando no tiene en cuenta ninguna modificación especial que haya sufrido el objeto en cuestión.{x
+~
+
+0 COMPRAR LISTA VENDER VALORAR BUY LIST SELL VALUE~
+{CS{cintaxis:{w comprar <objeto>
+{CS{cintaxis:{w lista
+{CS{cintaxis:{w vender  <objeto>
+{CS{cintaxis:{w valorar <objeto>
+
+
+{CT{codos estos comandos sirven para desenvolverte con los vendedores de toda Petria
+
+
+{CC{comprar, sirve para adquirir cualquier objeto en las tiendas.
+{CA{cl poner {w"lista"{c aparecerán todos los objetos disponibles, si por ejemplo 
+hay dos espadas y quieres comprar la que aparece en segundo lugar debes escribir
+{w comprar 2.espada
+{CY{c si quieres comprar por ejemplo 5 espadas del segundo tipo, puedes escribir
+{w comprar 5*2.espada
+
+
+{CS{ci escribes {wlista <palabra>{c aparecerán únicamente los objetos que
+contengan esa palabra.
+
+
+{CV{cender, sirve para desprendernos de algún objeto a un módico precio.
+
+
+{CV{calorar, el tendero te informará sobre el precio de cualquier mercancía.
+{CC{con este comando al estar junto al herrero podrás {w"valorar"{c o saber cuanto te {pagará{c el herrero por un objeto probador.{x
+{CT{cen en cuenta que si tienes la habilidad de {w"regatear"{c te sera mucho mas
+económico todo, o te darán más plata por tus objetos en el herrero.{x
+~
+
+0 CONJURAR CAST~
+{CS{cintaxis:{w conjurar <hechizo> <objetivo>
+               conjurar <hechizo>
+
+
+{CA{cntes de conjurar un hechizo debes haberlo practicado previamente. {CC{cuanto más lo practiques mayor será la probabilidad de éxito cuando lo utilices. {CE{cl conjurar hechizos disminuye tu mana, y a medida que
+aumentas de nivel, el mana que se gasta con un hechizo es menor (depende 
+el hechizo, es el mana que necesita).
+
+
+{CE{cl <objetivo> es opcional. {CM{cuchos hechizos que necesitan objetivo elegirán uno apropiado por defecto, especialmente durante la pelea, el cual será tu rival.
+
+
+{CE{cl nombre del hechizo debe ir entre apóstrofes siempre que esté formado
+por más de una palabra. 
+{CE{cjemplo:{w conjurar 'curar critico' GloriaAPerro{c.
+
+
+{CC{cuando lances un hechizo ofensivo, la víctima tendrá generalmente una 
+oportunidad de reducir o eliminar el efecto del hechizo.{x
+~
+
+0 CONSIDERAR CONSIDER~
+{CS{cintaxis:{w considerar <enemigo>
+
+
+{CC{considerar, te informa sobre las posibilidades, de matar al enemigo, con 
+las que cuentas.
+{CN{co será nada fácil enfrentarte a alguien con el que serias un 
+bonito cadáver adornando la calle...{x
+~
+
+0 DEJAR TIRAR DAR COGER PONER DROP GET GIVE PUT TAKE~
+{CSintaxis:{w dejar <objeto>
+{wSintaxis:{w tirar <cantidad> coins
+{CSintaxis:{w coger <objeto>
+{wSintaxis:{w coger <objeto> <contenedor>
+{CSintaxis:{w dar   <objeto> <personaje>
+{wSintaxis:{w dar   <cantidad> <coins u oro> <personaje>
+{CSintaxis:{w poner <objeto> <contenedor>
+
+
+{CT{cirar, sirve para arrojar un objeto, monedas, etc. al suelo.
+{CC{coger, sirve para conseguir un objeto del suelo o de algún contenedor como puede ser una bolsa, o incluso de un cuerpo (si hay más de 1 contenedor con el mismo nombre o mas de 1 cuerpo puedes poner {w"coger <objeto o todo> <2.contenedor o 2.cuerpo>".
+{CD{car, con este comando podrás facilitar objetos o lo que se te ocurra,
+a otro personaje. {YDar 100 oro Destructor{c Darás 100 monedas de oro a tu amigo el destructor. Tienes que estar en la misma habitación para poder 
+compartir tus objetos.
+{CP{coner, sirve para introducir un objeto en un contenedor.
+
+
+{CC{con los comandos {wTIRAR{c,{w COGER{c y{w PONER{c es posible expresar la orden de 
+la siguiente forma, ej: coger todo bolsa.{x
+~
+
+0 DESCANSAR DORMIR LEVANTARSE DESPERTAR REST SLEEP STAND WAKE~
+{CS{cintaxis:{w descansar
+{CS{cintaxis:{w dormir
+{CS{cintaxis:{w levantarse
+{CS{cintaxis:{w despertar
+
+
+{CE{cstos comandos varían tu situación. {CC{cuando descansas o duermes 
+recuperarás los puntos de vida, mana y movimiento de forma más
+rápida. {CS{cin embargo, serás más vulnerable ante cualquier ataque,
+incluso si estás durmiendo no podrás oír nada de lo que ocurre
+a tu alrededor.
+
+
+{CU{ctiliza los comandos {wLEVANTARSE {cy {wDESPERTAR {cpara volver a la posición original. 
+{CT{cambién puedes levantar a otros personajes.{x
+~
+
+0 DESCRIPCION DESCRIPTION DESC DESCRIPCIÓN~
+{CS{cintaxis:{w descripcion <texto>
+{CS{cintaxis:{w descripcion + <texto>
+{CS{cintaxis:{w descripcion - 
+
+
+{CE{cstablece la descripción larga de tu personaje (lo que aparece cuando te 
+miran o miras al resto). {CS{ci el texto de la descripción comienza con {w'+'{c, el texto será añadido al que ya tuvieses en tu descripción, luego puedes crear una descripcion de más de una línea. 
+{CP{cuedes borrar líneas usando {w"descripcion -"{c.{x
+~
+
+0 DONDE WHERE~
+{CS{cintaxis:{w donde
+{CS{cintaxis:{w donde <personaje>
+
+
+{CD{conde sin ningún argumento te indica la situación de todos los jugadores
+visibles dentro del área en donde te encuentras.
+
+
+{CD{conde con algún argumento te indica la situación del personaje que has indicado, siempre que se encuentre dentro del área en donde estás,
+incluidos monstruos.{x
+~
+
+0 ENTRENAR TRAIN~
+{CS{cintaxis:{w entrenar <fue int sab des con vid mana>
+
+
+{CE{cntrenar, incrementa tus atributos. 
+{CC{cuando comienza el juego, tu personaje posee unos atributos estándar que son debidos a su {wclase{c y a las sesiones de entrenamiento iniciales. {CE{cs posible ir incrementándolos en los lugares que hay específicos para este fin (en tu cofradía).
+{CM{cejorar uno de tus atributos te cuesta una sesión de entrenamiento,
+y {waumentar la vida o mana en 10 cuesta una sesión.
+{CC{cada vez que subes de nivel recibes una sesión más.
+
+
+{CL{cas mejores alternativas a la hora de entrenar al empezar, son
+{wsabiduria {cy {wconstitución. 
+{CE{cntrenando {wCON{c te proporcionará más puntos de salud cada vez que subas de nivel, con {wSAB{c lograras más prácticas por nivel.
+{CT{cu personaje será más poderoso si entrenas {wSAB {cy {wCON{c hasta 18
+por lo menos, antes de entrenar cualquier otro atributo, aunque claro esta
+esta es solo una opción para principiantes, luego tú verás que te conviene más :D{x
+~
+
+-1 ENUMERAR USUARIOS COUNT~
+{CM{cuestra el número de jugadores que hay en el mud (los que puedes ver),
+también indica el número más alto que ha habido durante el día, si es que
+es mayor al actual.{x
+~
+
+0 EQUIPMIN OUTFIT~
+{CU{csando este comando milagroso y si eres nivel 5 o menos, conseguirás
+de nuevo un equipo (banda, arma, casco, escudo y chaleco)como cortesía
+de los Dioses del juego.{x
+~
+
+0 EQUIPO INVENTARIO EQUIPMENT INVENTORY~
+{CS{cintaxis:{w equipo
+{CS{cintaxis:{w inventario
+
+
+{CE{cquipo, muestra todo el equipo que llevas puesto.
+{CI{cnventario, muestra todas las cosas que vas conservando.{x
+~
+
+0 ESTADO COMANDOS HORA TIEMPO COMMANDS REPORT SCORE TIME~
+{CS{cintaxis:{w comandos
+{CS{cintaxis:{w reportar
+{CS{cintaxis:{w estado
+{CS{cintaxis:{w hora
+{CS{cintaxis:{w tiempo
+
+{CC{comandos, muestra la lista de comandos disponibles.
+
+{CR{ceportar, muestra tus actuales estadísticas e informa de las mismas a los demas.
+
+{CE{cstado {w(score){c, te muestra a ti únicamente y de forma más detallada tus estadísticas.
+
+{CH{cora {w(time){c, muestra la hora que es en el juego, así como la hora real. 
+ 
+{CT{ciempo {w(wheater){c, muestra el tiempo que hace por Petria.{x
+~
+
+0 EXAMINAR EXAMINE LOOK MIRAR~
+{CS{cintaxis:{w mirar
+{CS{cintaxis:{w mirar    <objeto>
+{CS{cintaxis:{w mirar    <personaje>
+{CS{cintaxis:{w mirar    <dirección>
+{CS{cintaxis:{w mirar    <palabra clave>
+{CS{cintaxis:{w mirar en <contenedor>
+{CS{cintaxis:{w mirar en <cuerpo>
+{CS{cintaxis:{w examinar <contenedor>
+{CS{cintaxis:{w examinar <cuerpo>
+
+
+{CM{cirar, para ver algo concreto que te interese.
+
+
+{CE{cxaminar, para investigar lo que contiene un objeto.{x
+~
+
+-1 FRASE EMOTE SOCIAL GOCIAL~
+{CS{cintaxis:{w emote <accion>
+{CS{cintaxis:{w frase
+
+
+{CE{cmote {w"," {ces utilizado para expresar emociones o acciones. 
+{CL{ca orden {CS{cocial posee docenas de comandos {w'sociales'{c como SONREIR, REIR, APLAUDIR? {CE{cscribe {wSociales{c para ver una lista detallada de estas acciones. 
+{CG{cocial es una orden (de las palabras General y Social, qué genios), que te permite ejecutar algún comando de la lista de SOCIALES que se ve en todo el mundo, Ejemplo {Wgocial oso probador{c Todo el mundo verá que estás dando un tremendo abrazo de oso al Dios Probador, por alguna razón o fijación tuya, medio raro si me preguntas.
+
+
+{CF{crase emite un mensaje aleatorio de una lista predeterminada,
+dependiendo de tu nivel y tu profesión.{x
+~
+
+0 GAIN~
+{CÉ{cste comando se emplea para aprender nuevos poderes, siempre y cuando hayas localizado a tu {wentrenador{c previamente. 
+{CT{cienes disponibles las siguientes opciones:
+
+
+{Cg{cain lista:      lista de todos los poderes que puedes aprender
+{wgain puntos:     disminuye tus puntos de creación en 1, cuesta 2 sesiones.
+                 Esta opción deja tu experiencia como si acabaras de subir
+                 de nivel.   
+{Cg{cain <nombre>:   para adquirir una habilidad o grupo de poderes al coste 
+ que aparece en la lista.
+
+
+{CG{cain puntos afecta a las sesiones de {wentrenamiento{c, no a las {wpracticas{c, y {wgain{c de habilidades o hechizos, primero afecta las sesiones de entrenamiento, luego cuando ya no tienes el sistema ocupa {w10 prácticas {cequivalentes a {w1 sesion de entrenamiento{c, pero solo para este tipo de {wgain{. 
+{CL{cas {whabilidades{c o {wgrupos{c de poderes adquiridos {RNO{c incrementan la experiencia necesaria para subir de nivel o el número total de puntos de creación.{x
+~
+
+0 HABILIDADES HECHIZOS SKILLS SPELLS~
+{CS{cintaxis:{w habilidades/skills
+{CS{cintaxis:{w habilidades <número de nivel>
+{CS{cintaxis:{w hechizos/spells
+{CS{cintaxis:{w hechizos <número de nivel>
+
+
+{CL{cos comandos {whechizos (spells) {cy{w habilidades (skills) {cte mostrarán 
+una lista de todos los poderes disponibles, ordenados por nivel, con el coste de
+mana si se trata de hechizos, o el porcentaje si son habilidades.
+
+
+{CS{ci estos comandos van seguidos de un número entre 0 y 111 veras las 
+habilidades o hechizos que tienes (o tendrás, en caso que aún no estes en ese nivel) hasta el número de nivel elegido, y para saber qué grupos de habilidades y hechizos tienes, escribe {winfo{c.{x
+~
+
+0 HUIDA WIMPY~
+{CS{cintaxis:{w huida
+{CS{cintaxis:{w huida <número>
+
+
+{CH{cuída {w(Wimpy){c es un comando que sirve para establecer un valor a los puntos de vida, de modo que si mientras luchas tus puntos de vida son inferiores a ese valor, intentarás huir automáticamente. 
+{CE{cso si, solo podrás huir si tu personaje no se encuentra en modo de espera (con delay), es decir, si no has usado algún comando de 
+combate como zancadilla o espinillazo.{x
+
+
+{CH{cuída sin ningún argumento establece el valor a un 20% del máximo de tus puntos de vida.{x
+~
+
+0 HUIR FLEE RESCATAR~
+{CS{cintaxis:{w huir
+{CS{cintaxis:{w rescatar <personaje>
+
+
+{CU{cna vez que comienzas una pelea no puedes abandonarla. 
+{CS{ci las cosas no marchan bien, puedes intentar {wHuir{c, u otro personaje puede {wRescatarte{c, existe una tercera posibilidad, poner {wRegresar{c, aunque no es seguro que vaya a funcionar y te supone perder más experiencia
+que si decides huir.
+{CS{ci pierdes la conexion durante la lucha, tu personaje continuará peleando,
+e intentará regresar de vez en cuando. 
+{CA{cunque las posibilidades de regresar son reducidas y perderás mucha más experiencia.{x
+~
+
+-1 ITEMS COMBINADOS COMBINAR~
+{CC{con la orden {wCOMBINAR {cseleccionarás el inventario detallado o combinado, donde podras ver agrupados los objetos iguales o uno a uno aunque sean iguales.{x
+~
+
+-1 MATAR PKILLING PKILLER 'PLAYER KILLING' PSTELING 'PLAYER STEALING'~
+{CS{cintaxis:{w matar <mob/char>
+          asesinar <char>
+
+
+{CE{cl comando {wMatar{c sirve para iniciar una pelea con un mob u otro jugador PK.
+{CS{ci usas {wAsesinar{c tu víctima pedirá ayuda exclamando.
+{CE{cl {r"{RP{rlayer {Rk{rilling"{c o matar a otros jugadores, y el {wrobo {cesta permitido a todos los miembros de algún clan, siempre que la víctima este dentro de una diferencia de 7 niveles. {CU{cn jugador que no respeta estas reglas, se convierte
+en {w"Asesino" {co {w"Ladrón"{c, y todos los guardias de la ciudad le atacarán.{x
+~
+
+-1 NOEXP~
+{CC{con el comando {RNOEXP{c activado {wno{c recibirás experiencia a matar una criatura o jugador.
+{CT{cen en cuenta que si huyes o mueres {wsi {cperderás experiencia.{x
+~
+
+-1 NORTE SUR ESTE OESTE NOROESTE NORESTE SURESTE SUROESTE ARRIBA ABAJO NORTH SOUTH EAST WEST UP DOWN~
+NORTE SUR ESTE OESTE NOROESTE NORESTE SURESTE SUROESTE ARRIBA ABAJO
+
+
+{CS{cintaxis:{w norte
+{CS{cintaxis:{w sur
+{CS{cintaxis:{w este
+{CS{cintaxis:{w oeste
+{CS{cintaxis:{w arriba
+{CS{cintaxis:{w abajo
+{CS{cintaxis:{w noroeste
+{CS{cintaxis:{w suroeste
+{CS{cintaxis:{w noreste
+{CS{cintaxis:{w sureste
+
+
+{CU{ctiliza estos comandos para moverte en la dirección que desees y puedas ir.{x
+~
+
+0 NOSUMMON~
+{CE{cl {wnosummon{c se refiere al comando que permite o bloquea la opción de que otro personaje te pueda afectar con el hechizo {wsummon{c (o sea te lleve donde esté él).
+{CR{cecuerda que es {Ri{rlegal{c summonear a un personaje {wno pk{c sin su aprobación.l
+
+
+{CS{cabras si estás en opción "protegido del summon" cuando al teclear {w"auto"{c te diga:
+{w--> NO te afecta el summon.
+
+
+{CY{c si estás en opción "desprotegido del summon":
+{w--> SI te afecta el summon.{x
+~
+
+-1 NOTA NOTICIAS NOTE NOTAS CAMBIO CAMBIOS PERSONAL NCLAN OFFTOPICS PENALTY IDEA UNREAD~
+{CL{cas notas constituyen un sistema de comunicación en PETRIA.
+{CP{cara leer una solo debes escribir el nombre del buzón, por ejemplo
+para leer una nota, solo debes escribir {w"nota"{c y lo mismo con el resto.
+{CP{cara escribir una nota, offtopic, idea, y otras (en el lugar de nota escribe
+la que quieras usar, como idea o personal) debes usar estos comandos:
+
+
+{CSintaxis:{c <nota> <para>   <(jugador,inmortal,todos)>
+{wSintaxis:{c <nota> <asunto> <título o asunto de la carta>
+{CSintaxis:{c <nota> <+>      línea  de texto 1
+          {c<nota> <+>      línea 2
+          {c<nota> <+>      línea 3 ....
+{wSintaxis:{c <nota> <->       Borra la última línea de la carta en curso.
+{CSintaxis:{c <nota> <mostrar> Muestra el aspecto de la carta en curso.
+{wSintaxis:{c <nota> <lista>   Da una lista de todos los mensajes que tienes.
+{CSintaxis:{c <nota> <borrar/remove/eliminar> <Num> Elimina el número de carta especificada.
+{wSintaxis:{c <nota> <enviar/post/mandar>  Envía el mensaje y lo graba.
+{CSintaxis:{c <nota> <leer> <número/todo/más> Para leer los mensajes.
+
+
+{CE{cjemplos:
+        {CV{cer si tienes correo:{w nota lista
+        {CM{candar un mensaje a pepe: 
+                                 {w 1o. nota para pepe
+                                 {w 2o. nota asunto Hola
+                                 {w 3o. nota + Hola amigo wnrqetc
+                                 {w 4o. nota + sigue otra línea..
+                                 {w 5o. nota mandar
+
+
+{CH{cay que dar por lo menos las órdenes {wPARA{c, {wASUNTO {cy {wMANDAR{c para poder
+enviar la carta. {CP{cara otro tipo de notas como ideas, etc... se usa el
+mismo método. {CE{cl comando {w"UNREAD" {cte indica si tienes correo.
+{CC{con el comando {w"Catch" {cpodrás dejar todo un buzón como leído.
+{CE{cjemplo:  Tienes 323 notas esperando. --> tecleas {w"nota catch"{c, y ya no aparecen
+por leer.
+
+
+{CE{cl Buzón {w"Nclan"{c es solo para participantes de algún clan, por lo que
+los demás jugadores no verán estas notas aunque el destinatario de ellas sea {w"todos"{c, ya que el todos, se referirá única y exclusivamente a la gente en
+clan que pueda leerlas.{x
+~
+
+-1 OJEAR ~
+{CC{con este comando, consigues dar un vistazo rápido a la habitación que te encuentras, diciendo el nombre de la habitación y sus posibles salidas. 
+{CP{cuedes usarlo para dar algún vistazo a aún enemigo, muy útil
+cuando quieres saber contra qué enemigo estabas peleando, pues te hará mención a su estado físico, Ejemplo:
+{ROJEAR DESTRUCTOR{x
+{x
+~
+
+0 ORDENAR ORDER~
+{CS{cintaxis:{w ordenar <personaje> comando
+{CS{cintaxis:{w ordenar todos comando
+
+
+{CO{crdenar, sirve para que uno o todos los personajes encantados
+y  tus mascotas ejecuten alguna acción determinada.
+{CL{ca mayoría de las criaturas encantadas pierden su naturaleza agresiva.
+{CS{ci tu criatura encantada se ve envuelta en un combate que tú no
+iniciaste, entonces se romperá el hechizo.{x
+~
+
+-1 ORDENES COMUNICACION: CONTAR DECIR CONTESTAR SILENCIO IGNORAR; REPLY SAY TELL EXCLAMAR COMUNICACIÓN~
+{CÓ{crdenes de Comunicación
+{CT{codos estos comandos sirven para comunicarse con otros jugadores.
+
+
+{CS{cintaxis: {wdecir  <mensaje>
+{CS{cintaxis: {wexclamar <mensaje>
+{CS{cintaxis: {wcontar <personaje> <mensaje>
+{CS{cintaxis: {wcontestar <mensaje>
+{CS{cintaxis: {wsilencio 
+{CS{cintaxis: {wignorar <personaje>
+
+
+{CS{ci tienes activada la opción {wafonico {c(modo on), al escribir de nuevo la 
+palabra se desactiva (modo off). {CI{cdem en el caso del {wsilencio{c. 
+
+
+{w1{c.- {CD{cecir {w(SAY){c, envía un mensaje a todos los jugadores que se encuentren en la misma habitación. {C"{W '{C " {cse puede utilizar en vez del comando.
+{CÉ{csta orden puede ser empleada por todos los jugadores de cualquier nivel.
+{CE{cjemplo: decir Hola :) será ---> Dices 'Hola :)'{x
+
+
+{w2{c.- {CE{cxclamar, envía un mensaje en el área exclusivamente.
+
+
+{w3{c.- {CC{contar {w(TELL){c, envía un mensaje a un personaje determinado con independencia de donde se encuentre. 
+{CE{cs posible mandar tells mientras se está dormido, solo es necesario poder ver al destinatario del mensaje (si está oculto no podrás enviárselo).
+{CE{cjemplo: contar Fercho que te demoras con las ayudas :)
+
+
+{w4{c.- {CR{cesponder, envia un mensaje al ultimo jugador que te mando un {wContar{c.
+{CF{cuncionara incluso si no puedes ver al jugador, sin revelar su identidad.
+{CE{csto es util para dirigirse a jugadores invisibles e inmortales ;).{x
+
+
+{w5{c.- {CS{cilencio, te aisla completamente, no escuchas nada, excepto decir y emotes.
+
+
+{w6{c.- {CI{cgnorar, con este comando dejas de recibir mensajes de comunicación de un personaje determinado.
+{CS{ce ignoran todos los mensajes de los canales públicos, los que llegan por el contar, decir, emotes y sociales. {CP{cara dejar de ignorar
+a alguien, hay que teclear {wignorar <personaje> {cde nuevo, y para ver a quienes
+estas ignorando, escribe {w"ignorar lista"{c.{x
+~
+
+0 PASSWORD~
+{CS{cintaxis:{w password <password-antigua> <password-nueva>
+
+
+{CP{cassword cambia el password de tu personaje. {CE{cl primer argumento debe de ser tu antiguo password. {CE{cl segundo es la nueva.{x
+
+
+{CE{cl comando {wPassword está protegido contra el espionaje. {CE{cs decir, no puede ser visto por ningún inmortal que esté usando contra ti el comando espiar.
+
+
+{CR{cecuerda que tanto el password como tus personajes son privados e intransferibles y de responsabilidad exclusiva de su propietario.{x
+~
+
+0 PORTAR TRAGAR RECITAR BRANDISH QUAFF RECITE ZAP~
+{CS{cintaxis:{w portar  <objetivo>
+{CS{cintaxis:{w tragar  <pocion>
+{CS{cintaxis:{w recitar <pergamino> <objetivo>
+{CS{cintaxis:{w zap     <objetivo>
+{CS{cintaxis:{w zap
+
+
+{CP{cortar, comando para usar bastones contra el objetivo, debes tener en
+cuenta que los todos los bastones tienen un efecto sobre todos los personajes
+y/o criaturas que se encuentren presentes en la habitación.
+
+
+{CT{cragar, comando para beber pociones.
+
+
+{CR{cecitar, comando para leer pergaminos mágicos y hacer uso de ellos.
+{CE{cl objetivo es opcional.
+
+
+{CZ{cap, para apuntar con una varita mágica al objetivo que puedes ser tu mismo, 
+un amigo o enemigo, si te encuentras luchando no es necesario que indiques el 
+objetivo si es que este es tu enemigo, ya que al estar en combate automáticamente
+se fija como objetivo a tu adversario, ojo que puedes usarlo aún cegado ;)
+
+
+{CR{cecuerda que previamente debes {wSOSTENER{c antes de usar cualquier bastón mágico o varita, y en inventario cualquier pergamino que quieras usar.
+
+
+{CL{cas {wpociones {cy {wpergaminos{c solo pueden ser usadas una vez, mientras que
+normalmente una {wvarita {co un {wbaston{c podrás conservarlo por varios usos.
+{Y {ccuando el objeto mágico deja de tener utilidad, se consume.
+
+
+{CP{cara poder usar estos comandos es necesario haber practicado previamente 
+con el objeto concreto, ver ayuda habilidades con pergaminos, bastones
+y varitas para más información.{x
+~
+
+0 PRACTICAR PRACTICE~
+{CS{cintaxis:{w practicar
+{CS{cintaxis:{w practicar <habilidad/hechizo>
+
+
+{CP{cracticar sin argumento, te informa sobre tu nivel en cada una de
+las habilidades y hechizos que posees. {CE{csto lo puedes comprobar en
+cualquier lugar de Petria.
+
+
+{CP{cracticar <habilidad/hechizo>, sirve para aprender el hechizo o 
+habilidad seleccionada. {CC{cuando aún no has practicado una habilidad
+aparece con {wporcentaje 1%{c, el máximo que se puede practicar es un
+{w75%{c. {CP{cara practicar debes dirigirte a tu cofradía.{x
+ 
+{CC{cuanto mayor sea tu {winteligencia{c, más aprenderás con cada sesión de
+práctica. {CY{c cuanto mayor sea tu {wsabiduría{c, obtendrás más sesiones de
+práctica a medida que subas de nivel.
+{CL{cas sesiones que no emplees se irán acumulando.{x
+~
+
+-1 PROMPT~
+{CS{cintaxis: {wprompt
+{CS{cintaxis: {wprompt mostrar (show o actual o ver)
+{CS{cintaxis: {wprompt todo (all)
+{CS{cintaxis: {wprompt <%*>
+ 
+{CP{cPROMPT activará o desactivará la barra de estado  (que es donde aparecen
+los puntos de vida, mana, movimiento...que tienes) y mostrara tu prompt actual. 
+{wPROMPT mostrar {co {wshow{c/{wactual{c/{wver {cte pondra el prompt actual configurado. Ej: --> Tu prompt actual es: {c<%hhp %mm %vmv> %b {x
+{wPROMPT TODO {cte pondra el prompt estandar:   {w"<vida mana movimiento> [%vida enemigo]"
+ 
+{CO{ctra posibilidad es escribir {wPROMPT <%*>{c, donde {w%*{c son distintas variables
+que puedes establecer:{x
+ 
+      {C%h :{c  muestra la vida que te queda. 
+      {w%H :{w  muestra la vida máxima.
+      {C%m :{c  muestra la cantidad de mana actual.
+      {w%M :{w  muestra la cantidad de mana máxima.
+      {C%v :{c  muestra la cantidad de movimiento que te queda.
+      {w%V :{w  muestra la cantidad de movimiento máximo.
+      {C%b :{c  muestra el % de vida que le queda a tu enemigo si luchas.
+      {w%x :{w  muestra la experiencia que tienes.
+      {C%X :{c  muestra la experiencia que falta para nivel.
+      {w%g :{w  muestra la cantidad de oro que llevas.
+      {C%s :{c  muestra la cantidad de plata que llevas.
+      {w%a :{w  muestra tu alineación.
+      {C%r :{c  muestra el número de la habitación donde te encuentras.
+      {w%e :{w  muestra las salidas de la habitación donde estas.
+      {C%c :{c  Realiza un salto de línea (para hacer prompts multilineas)
+      {w%R :{w  muestra el vnum
+      {C%z :{c  muestra el nombre del área donde estás (solo para inmortales)
+      {C%S :{w  muestra los estados de {CV{wolando {CO{wculto {CI{wnvisible {CD{wisimulando
+            {CG{wolpetazo {CH{wisteria {CM{waldito {CA{wdrenalina {cO si estas en condiciones
+            de poder utilizar tu {CU{wltimo aliento.
+      {C%W :{c  muestra Elemento de Agua (Elementales)
+      {C%F :{w  muestra Elemento de Fuego (Elementales)
+      {C%A :{c  muestra Elemento de Aire (Elementales)
+      {C%L :{w  muestra Elemento de Tierra (Elementales)
+ 
+{CE{cjemplo: {wPROMPT <%hhp %mm %vmv>
+{CA{cparecera lo siguiente{x "<20hp 100m 100mv>"
+{CR{cecuerda que puedes ponerle colores a tu prompt {w(ayuda color).{x
+~
+
+0 QUIEN WHO~
+{CS{cintaxis:{w quien
+{CS{cintaxis:{w quien <nivel-rango>
+{CS{cintaxis:{w quien <clase o raza>
+{CS{cintaxis:{w quien <nombre clan>
+{CS{cintaxis:{w quien <clase o raza> <nivel-rango> <nombre clan>
+{CS{cintaxis:{w quien hombres
+{CS{cintaxis:{w quien mujeres
+
+
+{CQ{cuien, muestra la relacion de personajes que están jugando en el mud.
+{CA{clgunos podrán optar por permanecer invisibles y no aparecerán.{x
+
+
+{CE{cste comando puede ir acompañado de argumentos:
+
+
+{Cq{cuien{w 10            aparecen todos los jugadores de nivel 10 o más.
+{Cq{cuien{D 15 20         aparecen todos los jugadores de nivel entre 15 y 20
+{Cq{cuien{w clerigo       aparecen todos los clérigos que están jugando
+{Cq{cuien{D inmortal      aparecen todos los inmortales que están jugando
+{Cq{cuien{w clerigo 1 5   aparecen todos los clérigos de nivel entre 1 y 5
+{Cq{cuien{D elfo clerigo  aparecen todos los elfos y clérigos
+{Cq{cuien{D mujeres       aparecen todos los jugadores de sexo femenino
+
+
+{CL{cas clases y las razas pueden abreviarse.{x
+~
+
+0 QUIEN_ES WHO_IS~
+{CS{cintaxis:{w quien_es <nombre>
+
+
+{CQ{cuien_es te muestra los personajes que encajen con el nombre que has
+introducido. 
+
+
+{CE{cjemplo:{w Quien_es a{c, te muestra todos los personajes cuyo nombre comience
+por {wA{c.{x
+~
+
+-1 RETAR RETOS ARENA TORNEOS~
+{CS{cintaxis:{w RETAR <personaje> <arena|cancelar|aceptar|rechazar> [torneo].
+
+
+{CE{cjemplo:
+{wRETAR <personaje> {WCANCELAR{w -> cancela el reto (solo el que hizo el reto).
+{cRETAR <personaje> {CACEPTAR{c  -> aceptar el reto (solo el que fue retado).
+{wRETAR <personaje> {WRECHAZAR{w -> cancelar un reto (solo el que fue retado).
+{cRETAR <personaje> {CTORNEO{c   -> para retar a con normas de torneo.
+
+
+{CL{ca propia arena irá comprobando si hay algún reto pendiente de ser
+aceptado, si se encuentra que aún está pendiente de aceptar lo cancelara 
+automáticamente.
+{CC{cuando se ha aceptado un reto se va directamente a la arena de los retos,
+Allí hay un curandero por si se necesita curarse, si se sale al norte de ese
+sé irá directamente a la zona de combates, no se podrá salir de la arena
+hasta que no se haya completado el reto.
+
+
+{CR{cetar <personaje> {wTORNEO{c   -> para retar a otro personaje con normas de torneo (máximo 2 huidas,10 pergaminos y 10 pociones).
+{CC{cuando se acepta un reto con normas de torneo, los contendientes son 
+cancelados y sanados automáticamente al ser enviados a la arena.
+
+
+{CD{cesde las {wGradas{c se podrán seguir los combates, están al norte de la calle de los clanes
+~
+
+0 SACRIFICAR INMOLAR INCINERAR SACRIFICE DONAR~
+{CS{cintaxis: {wsacrificar <cuerpo u objeto>
+
+
+{CS{cacrificar, sirve para ofrecer un cuerpo u objeto a Mota, quien te recompensara.
+{CL{ca naturaleza de la recompensa depende del cuerpo u objeto sacrificado.
+
+
+{CD{conar, con este comando envías un objeto al {wrastrillo{c, así otros jugadores
+podrán utilizarlo, debes de hacer esto en vez de tirarlos, así ayudas a los
+demás jugadores (mas info. {wayuda rastrillo{c).{x
+~
+
+0 SALIDAS EXITS OTEAR~
+{CS{cintaxis:{w salidas
+
+
+{CE{cste comando proporciona información sobre las salidas {wvisibles{c que existen
+en la habitación en la que te encuentras. {CDebes tener en cuenta que no siempre
+todas son visibles,{c prueba a ir en todas direcciones y de esta forma descubrirás
+las posibles salidas escondidas.
+
+
+{CO{ctear te permite ver los {wamigos/enemigos{c que tienes en las habitaciones contiguas.{x
+~
+
+0 SEGUIR GRUPO FOLLOW GROUP NOSEGUIR~
+{CS{cintaxis:{w seguir <personaje>
+{CS{cintaxis:{w grupo
+{CS{cintaxis:{w grupo <personaje>
+{CS{cintaxis:{w noseguir
+
+
+{CS{ceguir, con este comando empezarás a seguir a otro jugador, para dejar
+de seguirle solo tienes que seguirte a ti mismo.
+{CN{coseguir, con este comando podrás evitar que te sigan, al volver a teclearlo
+te podrán volver a seguir.
+
+
+{CG{crupo <personaje>, de esta forma aceptas en tu grupo a alguien que ha
+comenzado a seguirte y así compartirán la experiencia que vayan
+adquiriendo. {CS{ci alguien del grupo es atacado, tú automáticamente te unirás
+a la pelea.
+{CP{cara que un personaje deje de formar parte de tu grupo, solo tienes que
+volver a teclear {w"grupo <personaje>"{c.
+
+
+{CG{crupo, sin argumento, muestra la composición del grupo y sus estadísticas.
+
+
+{CU{únicamente podrás formar grupo con jugadores que no estén 5 niveles por encima o por debajo de ti.{x
+~
+
+0 SEGUNDO SECUNDARIA SECOND~
+{CS{cintaxis:{w segundo <arma>
+
+
+{CP{cara poder blandir dos armas al mismo tiempo es necesario que sepas la habilidad
+{w"ambidiestro"{c, para más información teclea {w"ayuda ambidiestro"{c.
+
+
+{CS{ci ya tienes ambidiestro y quieres llevar una segunda arma solo tienes
+que usar el comando {w"segundo"{c seguido del arma para blandirla, tal y como figura mas arriba.
+
+
+{CD{cebes tener presente que el arma {wprincipal{c ha de pesar mas del {wdoble {cque la
+{wsecundaria{c para que puedas llevar ambas a la vez.{x
+~
+
+1 SLIST~
+Sintaxis: {cslist <clase/skill/spell>{x
+
+slist <clase>: Te muestra todas las habilidades que están disponibles
+para esta clase, así como el nivel al que se adquieren.
+
+slist <skill/spell>: Muestra alguna información sobre el spell. Las clases
+que lo tienen disponible, el nivel, el costo, el delay en beats (4 beats
+son un segundo), y qué tan rápido lo pueden practicar.
+
+Ejemplos:
+
+{Wslist seguidores_de_oteren{x
+{Wslist terremoto{x
+~
+
+0 SOCIALES SOCIALS~
+{CS{cintaxis:{w sociales 
+
+
+{CÉ{cste comando te proporciona la lista completa de las órdenes sociales del Mud. Solo teclea el nombre del social y un objetivo opcional, ejemplo {Y sonreir {c{x
+~
+
+0 SUICIDIO SUICIDAR BORRAR SUICIDE DELETE~
+{CU{csa el comando {w'borrar'{c para eliminar tu personaje si no te gusta el que 
+has creado. 
+{CÉ{cste comando debe ser escrito dos veces, seguido de tu password o contraseña actual para que se ejecute, y no puedes ser forzado a teclearlo. 
+{C¡U{cna vez hecho no hay vuelta atrás!.{x
+~
+
+0 TITULO TITLE~
+{CS{cintaxis:{w titulo <texto>
+
+
+{CE{cstablece el título de tu personaje.
+{CE{cjemplo:{w XXXXX "el maestro de magia"
+
+
+{CE{cl juego, en principio, usa como títulos de personajes los que tiene 
+preestablecidos. {CS{cin embargo, lo puedes cambiar en cualquier momento.
+
+
+{CS{ci mantienes la opción {wAutotitulo{c en posición {woff{c, conservarás el mismo título cada vez que cambies de nivel.
+{CR{cecuerda que puedes agregar color a tus títulos {w(ver ayuda color).{x
+~
+
+0 VESTIR LLEVAR SOSTENER GUARDAR BLANDIR HOLD REMOVE WEAR WIELD~
+{CS{cintaxis:{w sostener <objecto>
+{CS{cintaxis:{w guardar  <objecto>
+{CS{cintaxis:{w llevar   <objecto>
+{CS{cintaxis:{w llevar todo
+{CS{cintaxis:{w blandir  <arma>
+
+
+{CS{costener, sirve para transportar luces, varitas y bastones.
+
+
+{CL{clevar y Vestir, son para ponerse el equipo.
+
+
+{CB{clandir, para sostener un arma en tu mano.
+
+
+{CL{clevar todo, implica sostener, blandir y llevar todo tu inventario.
+
+
+{CE{cs posible que no seas capaz de llevar algún objeto, debido a que su
+alineación no encaje con la tuya (ayuda {Yalineación{c), que pese demasiado,
+o que no tengas la experiencia suficiente aún.
+
+
+{CG{cuardar, sirve para poner algo de tu equipo en el inventario, así mismo 
+con la frase {w"guardar todo" dejarás de usar todo el equipo.{x
+~
+
+0 VISIBLE~
+{CV{cisible, este comando es muy útil para cuando ya no deseas seguir oculto.{x
+~
+
+0 $~
+
+#$
