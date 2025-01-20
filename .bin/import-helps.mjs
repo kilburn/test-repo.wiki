@@ -43,14 +43,14 @@ function parseHelpContents(contents) {
       } else if (line.startsWith("{CS{cintaxis:{w ")) {
         examples.push(line);
       } else {
-        doc += line + "\n";
+        doc += line + " \n";
       }
     });
 
     if (commands.length > 0) {
       result.push({
         commands,
-        examples: examples.join("\n"),
+        examples: examples.join(" \n"),
         doc: doc.trim(),
       });
     } else {
