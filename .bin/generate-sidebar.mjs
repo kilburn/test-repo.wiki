@@ -9,6 +9,7 @@ async function fetchToC(contentDir) {
   return files
     .filter((file) => path.extname(file) === ".md")
     .filter((file) => !file.startsWith('_'))
+    .toSorted();
 }
 
 function generateSidebarContents(baseUrl) {
