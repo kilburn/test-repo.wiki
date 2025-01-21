@@ -1,13 +1,3 @@
-```yaml
-keywords: llave mística
-tipo: hechizo
-grupo: unknown
-cooldown: x
-sintaxis:
-  - conjurar 'llave mística' <contenedor|puerta|portal>
-mensaje: La llave mágica se invoca con un resplandor brillante, toma la forma exacta de la cerradura que necesita abrir y desaparece tras cumplir su propósito.
-```
-
 El hechizo `Llave Mística` conjura una llave creada a partir de pura energía mágica. La llave es capaz de abrir cerraduras físicas y mágicas, ya sean puertas, portales o contenedores cerrados.
 
 Este hechizo es capaz de abrir cerraduras cerradas con llave, incluso aquellas protegidas contra métodos convencionales.
@@ -26,3 +16,15 @@ Este hechizo es capaz de abrir cerraduras cerradas con llave, incluso aquellas p
 - La llave mística no puede desbloquear cerraduras protegidas con pruebas mágicas avanzadas.
 
 ¡Explora el mundo con nuevas posibilidades y supera cualquier obstáculo con la Llave Mística!
+
+## Metadatos
+
+```yaml
+keywords: llave mística
+tipo: hechizo
+grupo: unknown
+cooldown: x
+sintaxis:
+  - conjurar 'llave mística' <contenedor|puerta|portal>
+mensaje: La llave mágica se invoca con un resplandor brillante, toma la forma exacta de la cerradura que necesita abrir y desaparece tras cumplir su propósito.
+```
