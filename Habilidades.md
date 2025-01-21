@@ -35,7 +35,7 @@
 ## Afilar
 
 ```syntax
-Sintaxis: afilar <arma></span>
+Sintaxis: afilar <arma>
 ```
 
 Habilidad que permite afilar una arma para que haga más daño. Para poder usar esta habilidad se neceista estar sosteniendo una piedra   
@@ -46,7 +46,7 @@ Sólo se puede usar en armas de filo.
 ## Apunyalar, Apuñalar
 
 ```syntax
-Sintaxis: apunyalar <personaje o mob></span>
+Sintaxis: apunyalar <personaje o mob>
 ```
 
 Los astutos peleadores tienen esta mortífera habilidad para empezar un combate.   
@@ -74,7 +74,7 @@ niveles por encima o tres niveles por debajo.
 ## Cocear
 
 ```syntax
-Sintaxis: cocear <víctima></span>
+Sintaxis: cocear <víctima>
 ```
 
 Habilidad de ataque muy parecido a la patada normal, pero que hace mayor daño.  
@@ -94,7 +94,7 @@ habilidad, al igual que si la víctima está afectada por Piel Demonica verá qu
 ## Contrataque
 
 ```syntax
-Sintaxis: Es automático.</span>
+Sintaxis: Es automático.
 ```
 
 Habilidad que permite parar algunos golpes y devolverlos haciendo parte  
@@ -105,7 +105,7 @@ del daño original.
 ## Disfrazar
 
 ```syntax
-Sintaxis: disfrazar</span>
+Sintaxis: disfrazar
 ```
 
 Cuando un ladron o asesino posee un disfraz (lo lleva en su inventario), mediante esta habilidad puede disfrazarse de manera que cuando otros jugadores van andando a su alrededor no le ven a él, sino al disfraz. Por ejemplo, si te disfrazas de guardia de la ciudad en vez de:  
@@ -127,7 +127,7 @@ El disfraz se pierde cuando se lucha, se usa el comando visible o se abandona el
 
 ```syntax
 Sintaxis: automática al apuñalar  
-Sintaxis: automática al empalar</span>
+Sintaxis: automática al empalar
 ```
 
 La habilidad de emboscar permite a un ladrón o un asesino apunyalar o empalar a su víctima no solo cuando se encuentra al máximo de vida, sino también mientras se encuentre a mas de 3/4 de su vida.
@@ -136,7 +136,7 @@ La habilidad de emboscar permite a un ladrón o un asesino apunyalar o empalar a
 ## Empalar
 
 ```syntax
-Sintaxis: empalar <personaje o mob></span>
+Sintaxis: empalar <personaje o mob>
 ```
 
 Solo los más avezados luchadores tienen esta potente habilidad para empezar un combate.  
@@ -198,7 +198,7 @@ Solo se consigue desbloqueando Logros de Pk.
 ## Fase
 
 ```syntax
-Sintaxis: Es automático.</span>
+Sintaxis: Es automático.
 ```
 
 Habilidad que hace que el cuerpo entre en fase cuando está a punto de  
@@ -209,7 +209,7 @@ recibir algún golpe, con lo que no recibirá ningun daño.
 ## Golpe, Escudo
 
 Habilidad con la que se usa el escudo para propinar un potente golpe.  
-Esta habilidad es automática.</span>
+Esta habilidad es automática.
 
 
 ## Golpe mortal
@@ -235,7 +235,7 @@ Con este grupo adquieres la habilidad de usar todo tipo de armas.
 ## Mordedura, Mordisco
 
 ```syntax
-Sintaxis: mordedura <víctima></span>
+Sintaxis: mordedura <víctima>
 ```
 
 La mordedura es una habilidad especial solo asociada a la Raza Draconianos, que  
@@ -253,7 +253,7 @@ Sintaxis: patada_frontal <víctima>
 Sintaxis: patada_lateral <víctima>  
 Sintaxis: patada_doble <víctima>  
 Sintaxis: patada_giratoria <víctima>  
-Sintaxis: patada_aerea <víctima></span>
+Sintaxis: patada_aerea <víctima>
 ```
 
 Habilidad de ataque, ordenadas de menor a mayor daño.   
@@ -265,7 +265,7 @@ El resto de las patadas funcionan igual que una patada normal pero con mayor pod
 ## Recitar, Recitar pergamino
 
 ```syntax
-Sintaxis: recitar <pergamino></span>
+Sintaxis: recitar <pergamino>
 ```
 
 recitar <pergamino> <objetivo>  
@@ -278,7 +278,7 @@ Estos pueden ser defensivos, de ataque o de alguna utilidad.
 ## Regresar, Recall
 
 ```syntax
-Sintaxis: regresar/recall</span>
+Sintaxis: regresar/recall
 ```
 
 Regresar (recall), con este comando rogarás a Mota que te transporte desde el  
@@ -299,7 +299,7 @@ posible utilizarlo, debido a que los Dioses no podrán escuchar tus súplicas.
 ## Rendicion
 
 ```syntax
-Sintaxis: rendicion</span>
+Sintaxis: rendicion
 ```
 
 Los personajes ruines y cobardes, son capaces de recurrir a cualquier cosa con tal de salvar su vida.  
@@ -317,7 +317,7 @@ Habilidad ofensiva de los Elementales que provoca un daño moderado y consigue d
 
 ```syntax
 Sintaxis: robar coins <personaje>  
-Sintaxis: robar <objeto> <personaje></span>
+Sintaxis: robar <objeto> <personaje>
 ```
 
 Robar, intenta extraer monedas u otros objetos del inventario del personaje seleccionado.  
@@ -329,7 +329,7 @@ del robo, primero debes practicar y así puede que no seas detectado ;).
 
 ```syntax
 Sintaxis: scroll  
-Sintaxis: scroll <número></span>
+Sintaxis: scroll <número>
 ```
 
 Este comando sirve para variar el número de líneas que aparecen en la pagina  
@@ -341,7 +341,7 @@ Este comando sirve para variar el número de líneas que aparecen en la pagina
 Sintaxis: Sed de sangre  
 Skill disponible solo para algunas clases, asesinos, ladrones y guerreros  
 tienen la capacidad de acelerar y mejorar los daños causados por armas que causan   
-hemorragias.</span>
+hemorragias.
 
 
 ## Sofocar

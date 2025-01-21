@@ -63,7 +63,7 @@ function ansiToMarkdown(text, includeTags = false) {
     }
   }
 
-  if (openTag) {
+  if (openTag && includeTags) {
     result += "</span>";
   }
 

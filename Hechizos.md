@@ -92,7 +92,7 @@
 ## Abrasar, Flamestrike
 
 ```syntax
-Sintaxis: conjurar 'abrasar' <víctima></span>
+Sintaxis: conjurar 'abrasar' <víctima>
 ```
 
 Este hechizo causa daño a la víctima elegida.
@@ -105,7 +105,7 @@ Sintaxis: conjurar 'aliento acido' <víctima>
 Sintaxis: conjurar 'aliento fogoso' <víctima>  
 Sintaxis: conjurar 'aliento helado' <víctima>  
 Sintaxis: conjurar 'aliento gaseoso'  
-Sintaxis: conjurar 'aliento tormentoso' <víctima></span>
+Sintaxis: conjurar 'aliento tormentoso' <víctima>
 ```
 
 Estos hechizos se usan imitando a los dragones. Ten cuidado cuando uses Aliento   
@@ -118,7 +118,7 @@ puede danyar la proteccion.
 ## Alineacion, Know alignment
 
 ```syntax
-Sintaxis: conjurar 'alineacion' <personaje></span>
+Sintaxis: conjurar 'alineacion' <personaje>
 ```
 
 Con este hechizo podrás ver la alineación de cualquier otro personaje.  
@@ -140,7 +140,7 @@ sobre otro jugador.
 
 ```syntax
 Sintaxis: conjurar bendecir <personaje>  
-Sintaxis: conjurar bendecir <objeto></span>
+Sintaxis: conjurar bendecir <objeto>
 ```
 
 Este hechizo se puede emplear tanto con personajes como con objetos.  
@@ -151,7 +151,7 @@ en algunos hechizos.
 ## Bendita niebla, Faerie fog
 
 ```syntax
-Sintaxis: conjurar 'bendita niebla'</span>
+Sintaxis: conjurar 'bendita niebla'
 ```
 
 Este hechizo te revela quienes son todos los personajes ocultos, escondidos o invisibles, que haya en la habitación.
@@ -164,13 +164,13 @@ Cuando adquieres este grupo, adquieres los siguientes spells:
   
 Mana              >>> Recuperar energía para conjurar hechizos a cambio de movimiento.                 
 Escudo de fe      >>> Convierte parte del daño recibido, en energía que golpea al enemigo.       
-Rayo de sinceridad>>> Ofrece un ataque poderoso contra enemigos malignos.</span>
+Rayo de sinceridad>>> Ofrece un ataque poderoso contra enemigos malignos.
 
 
 ## Buen aura, Faerie fire
 
 ```syntax
-Sintaxis: conjurar 'buen aura' <víctima></span>
+Sintaxis: conjurar 'buen aura' <víctima>
 ```
 
 Este hechizo incrementa (o disminuye) el "armor class" de la víctima.   
@@ -183,7 +183,7 @@ Por cada nivel del personaje que lanza el hechizo, el armor class de la víctima
 Sintaxis: conjurar 'causar leve'   <víctima>  
 Sintaxis: conjurar 'causar serio'  <víctima>  
 Sintaxis: conjurar 'causar critico'<víctima>  
-Sintaxis: conjurar 'porrazo'       <víctima></span>
+Sintaxis: conjurar 'porrazo'       <víctima>
 ```
 
 Estos hechizos dañan a la víctima, entre más nivel tenga el hechizo, su efecto es mas dañino.
@@ -192,7 +192,7 @@ Estos hechizos dañan a la víctima, entre más nivel tenga el hechizo, su efect
 ## Chupar energia, Energy drain
 
 ```syntax
-Sintaxis: conjurar 'chupar energia' <víctima></span>
+Sintaxis: conjurar 'chupar energia' <víctima>
 ```
 
 Este hechizo extrae los puntos de experiencia, mana y movimiento de la víctima. Debes cuidar que este hechizo te vuelve un poco mas malo cada vez que lo usas.  
@@ -218,7 +218,7 @@ Si perteneces a algún clan, solo los tus compañeros serán capaces de llegar a
 ## Control animal
 
 ```syntax
-Sintaxis: conjurar 'control animal' <animal></span>
+Sintaxis: conjurar 'control animal' <animal>
 ```
 
 Este hechizo permite controlar a cualquier mob del tipo animal, que no   
@@ -229,7 +229,7 @@ te supere por mas de 5 niveles.
 
 ```syntax
 Sintaxis: conjurar 'control tiempo' mejor  
-Sintaxis: conjurar 'control tiempo' peor</span>
+Sintaxis: conjurar 'control tiempo' peor
 ```
 
 Este hechizo hace que el tiempo mejore o empeore.
@@ -238,7 +238,7 @@ Este hechizo hace que el tiempo mejore o empeore.
 ## Crear agua, Create water
 
 ```syntax
-Sintaxis: conjurar 'crear agua' <contenedor de liquidos></span>
+Sintaxis: conjurar 'crear agua' <contenedor de liquidos>
 ```
 
 Este hechizo llena de agua un contenedor.
@@ -247,7 +247,7 @@ Este hechizo llena de agua un contenedor.
 ## Crear comida, Create food
 
 ```syntax
-Sintaxis: conjurar 'crear comida'</span>
+Sintaxis: conjurar 'crear comida'
 ```
 
 Este hechizo crea un champiñón mágico (seta) para comer.
@@ -256,7 +256,7 @@ Este hechizo crea un champiñón mágico (seta) para comer.
 ## Crear fuente, Create spring
 
 ```syntax
-Sintaxis: conjurar 'crear fuente'</span>
+Sintaxis: conjurar 'crear fuente'
 ```
 
 Este hechizo hace surgir del suelo un pozo mágico con las mismas propiedades que una fuente de agua.
@@ -265,7 +265,7 @@ Este hechizo hace surgir del suelo un pozo mágico con las mismas propiedades qu
 ## Crear zombie
 
 ```syntax
-Sintaxis: conjurar 'crear zombie' <objeto></span>
+Sintaxis: conjurar 'crear zombie' <objeto>
 ```
 
 Este hechizo insufla vida a un cadaver, convirtiendole en un zombie  
@@ -277,7 +277,7 @@ que lanza el conjuro.
 ## Curar deslumbrar, Cure blindness
 
 ```syntax
-Sintaxis: conjurar 'curar deslumbrar' <personaje></span>
+Sintaxis: conjurar 'curar deslumbrar' <personaje>
 ```
 
 Con este hechizo devolverás la visión al jugador que quedo cegado con  
@@ -287,7 +287,7 @@ el hechizo "deslumbrar".
 ## Curar enfermo
 
 ```syntax
-Sintaxis: conjurar 'curar enfermo' <personaje></span>
+Sintaxis: conjurar 'curar enfermo' <personaje>
 ```
 
 Este hechizo cura al personaje que ha sido infectado por terribles plagas.  
@@ -301,7 +301,7 @@ Este hechizo cura al personaje que ha sido infectado por terribles plagas.
 ```syntax
 Sintaxis: conjurar 'curar leve'    <personaje>  
 Sintaxis: conjurar 'curar critico' <personaje>  
-Sintaxis: conjurar 'sanar'         <personaje></span>
+Sintaxis: conjurar 'sanar'         <personaje>
 ```
 
 Estos hechizos curan el daño causado a los personajes.   
@@ -314,7 +314,7 @@ Si son de mayor nivel los efectos curativos también son mayores.
 ## Curar veneno, Cure poison
 
 ```syntax
-Sintaxis: conjurar 'curar veneno' <personaje></span>
+Sintaxis: conjurar 'curar veneno' <personaje>
 ```
 
 Este hechizo cura al personaje que ha sido envenenado.
@@ -323,7 +323,7 @@ Este hechizo cura al personaje que ha sido envenenado.
 ## Debilitar, Weaken
 
 ```syntax
-Sintaxis: conjurar 'debilitar' <víctima></span>
+Sintaxis: conjurar 'debilitar' <víctima>
 ```
 
 Este hechizo reduce la fuerza de la víctima en dos puntos.
@@ -346,7 +346,7 @@ Solo está disponible para familias que lleguen al Rango Hidalgo.
 ## Deslumbrar, Blindness
 
 ```syntax
-Sintaxis: conjurar deslumbrar <víctima></span>
+Sintaxis: conjurar deslumbrar <víctima>
 ```
 
 Este hechizo deslumbra a la víctima dejándola ciega, el tiempo en  
@@ -356,7 +356,7 @@ que se demore en curarse depende del nivel que tengas, aunque se puede eliminar 
 ## Destruir bondad
 
 ```syntax
-Sintaxis: conjurar 'destruir bondad' <víctima></span>
+Sintaxis: conjurar 'destruir bondad' <víctima>
 ```
 
 Hechizo de ataque, muy parecido al disipar bondad, pero mas potente.  
@@ -368,7 +368,7 @@ bajo.
 ## Destruir maldad
 
 ```syntax
-Sintaxis: conjurar 'destruir maldad' <víctima></span>
+Sintaxis: conjurar 'destruir maldad' <víctima>
 ```
 
 Hechizo de ataque, muy parecido al disipar maldad, pero mas potente.  
@@ -380,7 +380,7 @@ mas alto.
 ## Destruir nomuerto
 
 ```syntax
-Sintaxis: conjurar 'destruir nomuerto' <víctima></span>
+Sintaxis: conjurar 'destruir nomuerto' <víctima>
 ```
 
 Hechizo de ataque contra criaturas nomuertas, como vampiros o zombies.
@@ -389,7 +389,7 @@ Hechizo de ataque contra criaturas nomuertas, como vampiros o zombies.
 ## Detectar invisibilidad, Detect invis
 
 ```syntax
-Sintaxis: conjurar 'detectar invisibilidad'</span>
+Sintaxis: conjurar 'detectar invisibilidad'
 ```
 
 Este hechizo te permite ver los objetos y personajes invisibles.
@@ -398,7 +398,7 @@ Este hechizo te permite ver los objetos y personajes invisibles.
 ## Detectar magia, Detect magic
 
 ```syntax
-Sintaxis: conjurar 'detectar magia'</span>
+Sintaxis: conjurar 'detectar magia'
 ```
 
 Este objeto te capacita para detectar los objetos magicos.
@@ -407,7 +407,7 @@ Este objeto te capacita para detectar los objetos magicos.
 ## Detectar mal, Detect evil
 
 ```syntax
-Sintaxis: conjurar 'detectar mal'</span>
+Sintaxis: conjurar 'detectar mal'
 ```
 
 Este hechizo te capacita para detectar a los personajes malos, serás   
@@ -417,7 +417,7 @@ capaz de ver el (aura roja) que les rodea.
 ## Detectar oculto, Detect hidden
 
 ```syntax
-Sintaxis: conjurar 'detectar oculto'</span>
+Sintaxis: conjurar 'detectar oculto'
 ```
 
 Este hechizo te capacita para detectar a las criaturas ocultas.
@@ -426,7 +426,7 @@ Este hechizo te capacita para detectar a las criaturas ocultas.
 ## Detectar veneno, Detect poison
 
 ```syntax
-Sintaxis: conjurar 'detectar veneno' <objeto></span>
+Sintaxis: conjurar 'detectar veneno' <objeto>
 ```
 
 Este hechizo te avisa sobre la presencia de veneno en la comida o bebida.
@@ -435,7 +435,7 @@ Este hechizo te avisa sobre la presencia de veneno en la comida o bebida.
 ## Disipar magia, Cancelacion, Dispel magic, Cancellation
 
 ```syntax
-Sintaxis: conjurar 'disipar magia' <personaje></span>
+Sintaxis: conjurar 'disipar magia' <personaje>
 ```
 
 conjurar 'cancelacion' <personaje>  
@@ -454,7 +454,7 @@ permanentes, son muy difíciles de anular, y existen otros, como veneno y plaga,
 ## Disipar maldad, Dispel evil
 
 ```syntax
-Sintaxis: conjurar 'disipar maldad' <víctima></span>
+Sintaxis: conjurar 'disipar maldad' <víctima>
 ```
 
 Este hechizo invoca la ira de Mota sobre una víctima demoniaca. Puede resultar peligroso para personajes que no son puros de corazon.
@@ -463,7 +463,7 @@ Este hechizo invoca la ira de Mota sobre una víctima demoniaca. Puede resultar 
 ## Distraccion
 
 ```syntax
-Sintaxis: conjurar 'distraccion' <víctima></span>
+Sintaxis: conjurar 'distraccion' <víctima>
 ```
 
 Este hechizo hace que a la víctima le sea mas dificil concentrarse,  
@@ -473,7 +473,7 @@ reduciendo las posibilidades de que lanze un conjuro con exito.
 ## Dormir, Sleep
 
 ```syntax
-Sintaxis: conjurar 'dormir' <víctima></span>
+Sintaxis: conjurar 'dormir' <víctima>
 ```
 
 Este hechizo pone a dormir como un angelito a la víctima, con esto  
@@ -484,7 +484,7 @@ es más facil robarle y hacerle otro tipo de cosas *grin* :D.
 
 ```syntax
 Sintaxis: conjurar 'eliminar maldecir' <personaje>  
-Sintaxis: conjurar 'eliminar maldecir' <objeto></span>
+Sintaxis: conjurar 'eliminar maldecir' <objeto>
 ```
 
 Este hechizo anula la maldicion que recae sobre algun personaje u objeto.
@@ -493,7 +493,7 @@ Este hechizo anula la maldicion que recae sobre algun personaje u objeto.
 ## Encantar arma, Enchant weapon
 
 ```syntax
-Sintaxis: conjurar 'encantar arma' <arma></span>
+Sintaxis: conjurar 'encantar arma' <arma>
 ```
 
 Este hechizo sirve para encantar armas e incrementar el golpe, el daño  
@@ -505,7 +505,7 @@ ten cuidado porque lo puedes destruir. Si la diferencia de nivel con respecto al
 ## Encantar equipo, Enchant armor
 
 ```syntax
-Sintaxis: conjurar 'encantar equipo' <objeto></span>
+Sintaxis: conjurar 'encantar equipo' <objeto>
 ```
 
 Este hechizo proporciona una poderosa proteccion magica, el incremento por  
@@ -515,7 +515,7 @@ cada conjuro es de uno o dos puntos. Solo es valido si la diferencia de nivel no
 ## Encantar gente, Charm person
 
 ```syntax
-Sintaxis: conjurar 'encantar gente' <víctima></span>
+Sintaxis: conjurar 'encantar gente' <víctima>
 ```
 
 Con este hechizo conseguirás, si tienes éxito, que tu víctima te siga fielmente y haga todo lo que le ordenes.   
@@ -545,7 +545,7 @@ En rango de familia Dragón, se dará automáticamente disponibles del hechizo.
 
 ```syntax
 Sintaxis: conjurar 'escudo'  
-Sintaxis: conjurar 'piel de piedra'</span>
+Sintaxis: conjurar 'piel de piedra'
 ```
 
 Escudo, proporciona 20 puntos de proteccion.  
@@ -567,7 +567,7 @@ Solo se consigue con Quest especiales de Familia.
 ## Escudo de fe
 
 ```syntax
-Sintaxis: conjurar 'escudo de fe'</span>
+Sintaxis: conjurar 'escudo de fe'
 ```
 
 Adalid del bien y la fe, un paladin puede usar el poder de su fe para  
@@ -582,7 +582,7 @@ defendiendote y se disipara.
 ## Escudo luz
 
 ```syntax
-Sintaxis: conjurar 'escudo luz'</span>
+Sintaxis: conjurar 'escudo luz'
 ```
 
 Hechizo de proteccion que levanta un escudo de energia blanca alrededor  
@@ -592,7 +592,7 @@ tuyo. Da 25 puntos de armadura.
 ## Escudo negro
 
 ```syntax
-Sintaxis: conjurar 'escudo negro' <víctima></span>
+Sintaxis: conjurar 'escudo negro' <víctima>
 ```
 
 Hechizo de proteccion que levanta un escudo de energia negra alrededor  
@@ -602,7 +602,7 @@ tuyo. Da 15 puntos de armadura.
 ## Espiritu animal
 
 ```syntax
-Sintaxis: conjurar 'espiritu animal'</span>
+Sintaxis: conjurar 'espiritu animal'
 ```
 
 Este hechizo conjura a las fuerzas de la naturaleza, las cuales  
@@ -613,7 +613,7 @@ bajo su influencia.
 ## Fuerza oscura
 
 ```syntax
-Sintaxis: conjurar 'fuerza oscura'</span>
+Sintaxis: conjurar 'fuerza oscura'
 ```
 
 Hechizo que aumenta la fuerza desde 1 hasta 6, dependiendo del nivel  
@@ -624,7 +624,7 @@ malo o mas bajo, y sobre uno mismo.
 ## Gatovision, Infravision
 
 ```syntax
-Sintaxis: conjurar 'gatovision' <personaje></span>
+Sintaxis: conjurar 'gatovision' <personaje>
 ```
 
 Este hechizo permite ver a las criaturas de sangre caliente incluso en  
@@ -641,7 +641,7 @@ Sintaxis: conjurar 'meteorito'      <víctima>
 Sintaxis: conjurar 'rayo poderoso'  <víctima>  
 Sintaxis: conjurar 'misil magico'   <víctima>  
 Sintaxis: conjurar 'golpe de agarre'<víctima>  
-Sintaxis: conjurar 'rayo letal'     <víctima></span>
+Sintaxis: conjurar 'rayo letal'     <víctima>
 ```
 
 Estos son hechizos ofensivos, que dañan a la víctima. Cuanto mayor sea el nivel del hechizo, mayor es el daño que produce.  
@@ -653,7 +653,7 @@ Entre más inteligente es tu persona, es mayor el daño que produce cada uno de 
 ## Identificar, Identify
 
 ```syntax
-Sintaxis: conjurar 'identificar' <objeto></span>
+Sintaxis: conjurar 'identificar' <objeto>
 ```
 
 Este hechizo proporciona información detallada sobre un objeto.
@@ -662,7 +662,7 @@ Este hechizo proporciona información detallada sobre un objeto.
 ## Inspiracion demoniaca
 
 ```syntax
-Sintaxis: conjurar 'inspiracion demoniaca'</span>
+Sintaxis: conjurar 'inspiracion demoniaca'
 ```
 
 Hechizo que da mas hitroll a quien lo lance. Solo se puede lanzar si  
@@ -672,7 +672,7 @@ se tiene alineamiento malo o mas bajo, y sobre uno mismo.
 ## Inspiracion divina
 
 ```syntax
-Sintaxis: conjurar 'inspiracion divina'</span>
+Sintaxis: conjurar 'inspiracion divina'
 ```
 
 Hechizo que da mas hitroll a quien lo lance. Solo se puede lanzar si  
@@ -682,7 +682,7 @@ se tiene alineamiento bueno o mas alto y sobre uno mismo.
 ## Invocar rayo, Call lightning
 
 ```syntax
-Sintaxis: conjurar 'invocar rayo'</span>
+Sintaxis: conjurar 'invocar rayo'
 ```
 
 Este hechizo únicamente funciona en lugares abiertos (en habitaciones cerradas no), y solo cuando hace mal tiempo.  
@@ -697,7 +697,7 @@ Invoca a Mota para que lance poderosos relámpagos.
 ## Ira demoniaca
 
 ```syntax
-Sintaxis: conjurar 'ira demoniaca'</span>
+Sintaxis: conjurar 'ira demoniaca'
 ```
 
 Hechizo de ataque. Muy parecido al destruir bondad, pero hace mas daño  
@@ -708,7 +708,7 @@ malo o mas bajo.
 ## Ira divina
 
 ```syntax
-Sintaxis: conjurar 'ira divina'</span>
+Sintaxis: conjurar 'ira divina'
 ```
 
 Hechizo de ataque. Muy parecido al destruir maldad, pero hace mas daño  
@@ -719,7 +719,7 @@ bueno o mas alto.
 ## Localizar objeto, Locate object
 
 ```syntax
-Sintaxis: conjurar 'localizar objeto' <objeto></span>
+Sintaxis: conjurar 'localizar objeto' <objeto>
 ```
 
 Este hechizo revela el lugar donde está un objeto o los personajes   
@@ -730,7 +730,7 @@ y mobs que lo lleven.
 
 ```syntax
 Sintaxis: conjurar 'luz continua'  
-Sintaxis: conjurar 'luz continua' <objeto></span>
+Sintaxis: conjurar 'luz continua' <objeto>
 ```
 
 Este hechizo crea una bola de luz, la cual puedes llevar como fuente de  
@@ -741,7 +741,7 @@ Este objeto es susceptible de ser encantado.
 ## Luz protectora
 
 ```syntax
-Sintaxis: conjurar 'luz protectora'</span>
+Sintaxis: conjurar 'luz protectora'
 ```
 
 Hechizo de proteccion que te envuelve en luz semisolida,  
@@ -752,7 +752,7 @@ armadura.
 ## Maldecir, Curse
 
 ```syntax
-Sintaxis: conjurar 'maldecir' <personaje></span>
+Sintaxis: conjurar 'maldecir' <personaje>
 ```
 
 Este hechizo reduce la potencia de pelea de un personaje y su protección frente a otros hechizos.   
@@ -764,7 +764,7 @@ poderoso contra monstruos buenos.
 ## Mana
 
 ```syntax
-Sintaxis: conjurar 'mana' <objetivo></span>
+Sintaxis: conjurar 'mana' <objetivo>
 ```
 
 El mana es la energia necesaria por cualquier personaje para efectuar  
@@ -782,7 +782,7 @@ de otros. Pero cuidado, necesitaras un minimo de mana, para que funcione.
 ## Mente fuerte
 
 ```syntax
-Sintaxis: conjurar 'mente fuerte'</span>
+Sintaxis: conjurar 'mente fuerte'
 ```
 
 Hechizo que te protege contra los efectos del grupo mental de los Runk (dormir,  
@@ -793,7 +793,7 @@ Este conjuro no se puede cancelar.
 ## Miedo
 
 ```syntax
-Sintaxis: conjurar 'miedo' <víctima></span>
+Sintaxis: conjurar 'miedo' <víctima>
 ```
 
 Este hechizo hace entrar a la víctima en panico, haciendola huir del combate.
@@ -802,7 +802,7 @@ Este hechizo hace entrar a la víctima en panico, haciendola huir del combate.
 ## Mute
 
 ```syntax
-Sintaxis: conjurar 'mute' <objetivo></span>
+Sintaxis: conjurar 'mute' <objetivo>
 ```
 
 Si un personaje está afectado por mute, tendrá cortada la opción de poder lanzar hechizos, tanto por conjurar como mediante pergaminos, varitas o/y bastones.
@@ -811,7 +811,7 @@ Si un personaje está afectado por mute, tendrá cortada la opción de poder lan
 ## Necrofagia
 
 ```syntax
-Sintaxis: conjurar 'necrofagia' <objeto></span>
+Sintaxis: conjurar 'necrofagia' <objeto>
 ```
 
 Este hechizo permite al conjurador recuperar vida al comer cadaveres.
@@ -820,7 +820,7 @@ Este hechizo permite al conjurador recuperar vida al comer cadaveres.
 ## Operacion sexual, Change sex
 
 ```syntax
-Sintaxis: conjurar 'operacion sexual' <víctima></span>
+Sintaxis: conjurar 'operacion sexual' <víctima>
 ```
 
 Este hechizo cambia temporalmente de sexo a la víctima.
@@ -829,7 +829,7 @@ Este hechizo cambia temporalmente de sexo a la víctima.
 ## Palabras de regresar, Word of recall
 
 ```syntax
-Sintaxis: conjurar 'palabras de regresar'</span>
+Sintaxis: conjurar 'palabras de regresar'
 ```
 
 Este hechizo duplica el exito que tiene la habilidad de Regresar,  
@@ -839,7 +839,7 @@ y tiene su mismo efecto.
 ## Paralizar
 
 ```syntax
-Sintaxis: conjurar 'paralizar' <víctima></span>
+Sintaxis: conjurar 'paralizar' <víctima>
 ```
 
 Un brujo puede tratar de paralizar a una víctima, provocándole un shock que le deja aturdido durante unos instantes, en los que no puede realizar  
@@ -861,7 +861,7 @@ En rango de familia Dragón, el hechizo estará disponible.
 ## Piel de corteza
 
 ```syntax
-Sintaxis: conjurar 'piel de corteza'</span>
+Sintaxis: conjurar 'piel de corteza'
 ```
 
 Como los arboles que usan su corteza para defenderse, este hechizo  
@@ -871,7 +871,7 @@ brindara proteccion a quien lo use.
 ## Piel demoniaca
 
 ```syntax
-Sintaxis: conjurar 'piel demoniaca'</span>
+Sintaxis: conjurar 'piel demoniaca'
 ```
 
 Hechizo de proteccion que convierte tu piel en una piel de  
@@ -881,7 +881,7 @@ demonio muy resistente a los golpes. Da 15 puntos de armadura.
 ## Pira
 
 ```syntax
-Sintaxis: conjurar 'pira' <víctima></span>
+Sintaxis: conjurar 'pira' <víctima>
 ```
 
 Un brujo es capaz de quemar el poder mágico de sus víctimas.   
@@ -891,7 +891,7 @@ El conjuro de pira quita mana a la víctima.
 ## Proteccion, Armor
 
 ```syntax
-Sintaxis: conjurar proteccion <personaje></span>
+Sintaxis: conjurar proteccion <personaje>
 ```
 
 Este hechizo aumenta la proteccion del personaje en 20 puntos.
@@ -900,7 +900,7 @@ Este hechizo aumenta la proteccion del personaje en 20 puntos.
 ## Proteccion sagrada
 
 ```syntax
-Sintaxis: conjurar 'proteccion sagrada'</span>
+Sintaxis: conjurar 'proteccion sagrada'
 ```
 
 Hechizo de proteccion muy poderoso que te da una armadura extra  
@@ -910,7 +910,7 @@ bendecida por los propios dioses. Da 45 puntos de armadura.
 ## Raices
 
 ```syntax
-Sintaxis: conjurar raices <víctima></span>
+Sintaxis: conjurar raices <víctima>
 ```
 
 Con este conjuro un ranger puede inmovilizar a su víctima haciendo crecer raíces y zarzas a su alrededor, de manera que la víctima no puede moverse ni  
@@ -920,7 +920,7 @@ zafarse del combate, y pierde protección y ataques por culpa de las raíces.
 ## Rayo de corrupcion
 
 ```syntax
-Sintaxis: conjurar 'rayo de corrupcion' <víctima></span>
+Sintaxis: conjurar 'rayo de corrupcion' <víctima>
 ```
 
 Con este conjuro se crea una puerta a un plano de energía negativa, y el  
@@ -936,7 +936,7 @@ chorro de energía será tal que dañará a los seres bondadosos, aunque no afec
 Sintaxis: conjurar 'rayo negro' <víctima>  
 Sintaxis: conjurar 'bola negra' <víctima>  
 Sintaxis: conjurar 'sombras asesinas' <víctima>  
-Sintaxis: conjurar 'tentaculos averno' <víctima></span>
+Sintaxis: conjurar 'tentaculos averno' <víctima>
 ```
 
 Hechizos de ataque, ordenados de menor a mayor daño.  
@@ -947,7 +947,7 @@ los cuatro debastadores del averno.
 ## Refrescar, Refresh
 
 ```syntax
-Sintaxis: conjurar 'refrescar' <personaje></span>
+Sintaxis: conjurar 'refrescar' <personaje>
 ```
 
 Este hechizo incrementa los puntos de movimiento de quien lo recibe, la   
@@ -957,7 +957,7 @@ cantidad de estos últimos dependen del nivel de quien lanza el spell.
 ## Sacrificio ritual
 
 ```syntax
-Sintaxis: conjurar 'sacrificio ritual' <objeto></span>
+Sintaxis: conjurar 'sacrificio ritual' <objeto>
 ```
 
 Este hechizo permite al conjurador recuperar mana haciendo un sacrificio  
@@ -967,7 +967,7 @@ ritual con los cadaveres que encuentre.
 ## Santuario, Sanctuary
 
 ```syntax
-Sintaxis: conjurar 'santuario' <personaje></span>
+Sintaxis: conjurar 'santuario' <personaje>
 ```
 
 Santuario, te vuelve más resistente ante los golpes que puedas recibir  
@@ -977,7 +977,7 @@ en la pelea, haciendo que el daño que te causen sea la mitad.
 ## Sombra envolvente
 
 ```syntax
-Sintaxis: conjurar 'sombra envolvente'</span>
+Sintaxis: conjurar 'sombra envolvente'
 ```
 
 Hechizo de proteccion que te envuelve en sombras semisolidas.  
@@ -987,7 +987,7 @@ Da 30 puntos de armadura.
 ## Summon
 
 ```syntax
-Sintaxis: conjurar 'summon' <personaje o mobil></span>
+Sintaxis: conjurar 'summon' <personaje o mobil>
 ```
 
 Este hechizo te permite traer al lugar donde estás a cualquier  
@@ -1001,7 +1001,7 @@ en una habitación "no safe" donde se pueda pelear (banco, curandero y otros son
 ## Teleportar, Teleport
 
 ```syntax
-Sintaxis: conjurar <teleportar></span>
+Sintaxis: conjurar <teleportar>
 ```
 
 Este hechizo te transporta desde el lugar donde te encuentras a cualquier   
@@ -1011,7 +1011,7 @@ otro lugar de Petria elegido al azar.
 ## Terremoto, Earthquake
 
 ```syntax
-Sintaxis: conjurar 'terremoto'</span>
+Sintaxis: conjurar 'terremoto'
 ```
 
 Este hechizo afecta a cada enemigo que se encuentre en la misma   
@@ -1021,7 +1021,7 @@ habitación. Ten en cuenta que te pueden atacar como reacción al hechizo, y no 
 ## Toque frio, Chill touch
 
 ```syntax
-Sintaxis: conjurar 'toque frio' <víctima></span>
+Sintaxis: conjurar 'toque frio' <víctima>
 ```
 
 Este hechizo daña a la víctima y reduce un poco su fuerza.
@@ -1030,7 +1030,7 @@ Este hechizo daña a la víctima y reduce un poco su fuerza.
 ## Traspasar, Pass door
 
 ```syntax
-Sintaxis: conjurar 'traspasar'</span>
+Sintaxis: conjurar 'traspasar'
 ```
 
 Este hechizo te capacita para traspasar puertas cerradas.
@@ -1040,7 +1040,7 @@ Este hechizo te capacita para traspasar puertas cerradas.
 
 ```syntax
 Sintaxis: conjurar 'veneno' <víctima>  
-Sintaxis: conjurar 'veneno' <objeto></span>
+Sintaxis: conjurar 'veneno' <objeto>
 ```
 
 Este hechizo reduce la fuerza de la víctima a la mitad, al igual que ralentiza el proceso de regeneración.  
@@ -1050,7 +1050,7 @@ Se puede utilizar también con comida, bebida, e incluso armas, aunque reduce dr
 ## Ventrilocuo, Ventriloquate
 
 ```syntax
-Sintaxis: conjurar 'ventrilocuo' <portavoz> <mensaje></span>
+Sintaxis: conjurar 'ventrilocuo' <portavoz> <mensaje>
 ```
 
 Este hechizo te permite hacer que otros personajes u objetos digan  
@@ -1069,13 +1069,13 @@ mismo tiempo, en vez de tener que lanzar cada hechizo por separado
 (detectar magia, invis, etc.). Como este conjuro es más poderoso y  
 combina varios en uno mismo, cuesta un poco más de mana que los  
 detectivos normales. Este spell permite ver magia, bondad, maldad,  
-oculto, invisibilidad, y también permite ver en la oscuridad.</span>
+oculto, invisibilidad, y también permite ver en la oscuridad.
 
 
 ## Volar, Fly
 
 ```syntax
-Sintaxis: conjurar 'volar' <personaje></span>
+Sintaxis: conjurar 'volar' <personaje>
 ```
 
 Este hechizo capacita al personaje para volar.  
