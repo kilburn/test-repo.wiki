@@ -13,31 +13,44 @@ function capitalizeFirstLetter(string) {
 }
 
 const colorMap = {
-  '{w': '<span style="color:white">',
-  '{r': '<span style="color:red">',
-  '{g': '<span style="color:green">',
-  '{y': '<span style="color:yellow">',
-  '{b': '<span style="color:blue">',
-  '{m': '<span style="color:magenta">',
-  '{c': '<span style="color:cyan">',
-  '{x': '',
-  '{C': '',
-  '{c': ''
+  "{w": '<span style="color:white">',
+  "{W": '<span style="color:white">',
+  "{r": '<span style="color:darkred">',
+  "{R": '<span style="color:red">',
+  "{g": '<span style="color:darkgreen">',
+  "{G": '<span style="color:green">',
+  "{y": '<span style="color:gold">',
+  "{Y": '<span style="color:yellow">',
+  "{b": '<span style="color:darkblue">',
+  "{B": '<span style="color:blue">',
+  "{m": '<span style="color:darkmagenta">',
+  "{M": '<span style="color:magenta">',
+  "{c": '<span style="color:darkcyan">',
+  "{C": '<span style="color:cyan">',
+  "{o": '<span style="color:darkorange">',
+  "{O": '<span style="color:orange">',
+  "{D": '<span style="color:gray">',
+  "{x": "</span>",
+  "{X": "</span>",
 };
 
-function ansiToMarkdown(text) {
-  let result = '';
+function ansiToMarkdown(text, includeTags = false) {
+  let result = "";
   let openTag = false;
 
   for (let i = 0; i < text.length; i++) {
-    if (text[i] === '{' && colorMap[text.substring(i, i + 2)]) {
+    if (text[i] === "{" && colorMap[text.substring(i, i + 2)]) {
       if (openTag) {
-        result += '</span>';
+        if (includeTags) {
+          result += "</span>";
+        }
         openTag = false;
       }
       const colorCode = text.substring(i, i + 2);
-      if (colorCode !== '{x' && colorCode !== '{C' && colorCode !== '{c') {
-        result += colorMap[colorCode];
+      if (colorCode !== "{x" && colorCode !== "{X") {
+        if (includeTags) {
+          result += colorMap[colorCode];
+        }
         openTag = true;
       }
       i++;
@@ -47,7 +60,7 @@ function ansiToMarkdown(text) {
   }
 
   if (openTag) {
-    result += '</span>';
+    result += "</span>";
   }
 
   return result;
