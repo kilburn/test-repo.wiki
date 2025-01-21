@@ -146,6 +146,25 @@ ${ansiToMarkdown(help.examples)}
 }${ansiToMarkdown(help.doc)}`;
 }
 
+/**
+ *
+ * @param {Array<{commands: string[], examples: string, doc: string}>} help
+ * @returns {string}
+ */
+function formatPage(help) {
+  return '```yaml\n'
++ `tipo: ${help.tipo}\n`
++ (help.examples.length > 0 ? `sintaxis:
+` + help.examples.map(e => `  - ${e}`).join("\n") : "")
++ '\n\n'
++ (help.examples.length > 0 ? `\`\`\`syntax
+${ansiToMarkdown(help.examples)}
+\`\`\`
+
+` : ``)
+    + ansiToMarkdown(help.doc);
+}
+
 async function main() {
   await Promise.all(
     Object.keys(helpsMap).map(async (helpFile) => {
