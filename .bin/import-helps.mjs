@@ -5,7 +5,8 @@ import * as fs from "fs/promises";
 const HELPS_PATH = `${process.cwd()}/helps`;
 
 const helpsMap = {
-  "HelpSkill.txt": "Comandos",
+  "HelpSkill.txt": "Habilidades",
+  "HelpSpell.txt": "Hechizos"
 };
 
 function capitalizeFirstLetter(string) {
