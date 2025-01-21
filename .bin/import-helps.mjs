@@ -12,6 +12,47 @@ function capitalizeFirstLetter(string) {
   return string[0].toUpperCase() + string.slice(1).toLowerCase();
 }
 
+const colorMap = {
+  '{w': '<span style="color:white">',
+  '{r': '<span style="color:red">',
+  '{g': '<span style="color:green">',
+  '{y': '<span style="color:yellow">',
+  '{b': '<span style="color:blue">',
+  '{m': '<span style="color:magenta">',
+  '{c': '<span style="color:cyan">',
+  '{x': '',
+  '{C': '',
+  '{c': ''
+};
+
+function ansiToMarkdown(text) {
+  let result = '';
+  let openTag = false;
+
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] === '{' && colorMap[text.substring(i, i + 2)]) {
+      if (openTag) {
+        result += '</span>';
+        openTag = false;
+      }
+      const colorCode = text.substring(i, i + 2);
+      if (colorCode !== '{x' && colorCode !== '{C' && colorCode !== '{c') {
+        result += colorMap[colorCode];
+        openTag = true;
+      }
+      i++;
+    } else {
+      result += text[i];
+    }
+  }
+
+  if (openTag) {
+    result += '</span>';
+  }
+
+  return result;
+}
+
 /**
  * Parses the contents of a help file into an array of objects
  * @param {string} contents
@@ -80,12 +121,12 @@ function formatDetails(help) {
 ${
   help.examples.length
     ? `\`\`\`syntax
-${help.examples}
+${ansiToMarkdown(help.examples)}
 \`\`\`
 
 `
     : ``
-}${help.doc}`;
+}${ansiToMarkdown(help.doc)}`;
 }
 
 async function main() {
