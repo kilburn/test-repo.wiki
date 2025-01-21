@@ -1,3 +1,18 @@
+---
+tipo: hechizo
+grupo: unknown
+cooldown: x
+sintaxis:
+  - conjurar 'llave mística' <contenedor>
+  - conjurar 'llave mística' <puerta>
+  - conjurar 'llave mística' <portal>
+clases:
+  - mago
+  - runk
+  - brujo
+mensaje: La llave mágica se invoca con un resplandor brillante, toma la forma exacta de la cerradura que necesita abrir y desaparece tras cumplir su propósito.
+---
+
 ```syntax
 conjurar 'llave mística' <contenedor>
 conjurar 'llave mística' <puerta>
@@ -22,15 +37,3 @@ Este hechizo es capaz de abrir cerraduras cerradas con llave, incluso aquellas p
 - La llave mística no puede desbloquear cerraduras protegidas con pruebas mágicas avanzadas.
 
 ¡Explora el mundo con nuevas posibilidades y supera cualquier obstáculo con la Llave Mística!
-
-## Detailles
-
-```yaml
-mensaje: La llave mágica se invoca con un resplandor brillante, toma la forma exacta de la cerradura que necesita abrir y desaparece tras cumplir su propósito.
-clases:
-  - mago
-  - runk
-  - brujo
-grupo: unknown
-cooldown: x
-```
