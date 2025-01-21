@@ -6,11 +6,14 @@ const HELPS_PATH = `${process.cwd()}/helps`;
 
 const helpsMap = {
   "HelpSkill.txt": "Habilidades",
-  "HelpSpell.txt": "Hechizos"
+  "HelpSpell.txt": "Hechizos",
 };
 
 function capitalizeFirstLetter(string) {
   return string[0].toUpperCase() + string.slice(1).toLowerCase();
+}
+function toLowerCase(string) {
+  return string.toLowerCase();
 }
 
 const colorMap = {
@@ -151,10 +154,11 @@ async function main() {
       const index = helps
         .map((help) => {
           const firstCommand = capitalizeFirstLetter(help.commands[0]);
-          return `[${firstCommand}](${indexFile}#${firstCommand.replaceAll(
-            /\s+/g,
-            "-"
-          )})`;
+          return `[${firstCommand}](${indexFile}#${help.commands
+            .map(toLowerCase)
+            .join(", ")
+            .replaceAll(/[^0-9\p{L} ]/gu, "")
+            .replaceAll(/\s/g, "-")})`;
         })
         .join("\n| ");
       const contents =
