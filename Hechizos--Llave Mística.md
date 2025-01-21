@@ -1,5 +1,7 @@
-```
-Sintaxis: conjurar 'llave mística' <contenedor/puerta/portal>
+```syntax
+conjurar 'llave mística' <contenedor>
+conjurar 'llave mística' <puerta>
+conjurar 'llave mística' <portal>
 ```
 
 El hechizo `Llave Mística` conjura una llave creada a partir de pura energía mágica. La llave es capaz de abrir cerraduras físicas y mágicas, ya sean puertas, portales o contenedores cerrados.
